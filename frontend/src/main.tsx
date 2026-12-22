@@ -7,7 +7,7 @@ import {lazy,Suspense} from 'react'
 const Viewer=lazy(()=>import('./Viewer'))
 import SearchPanel from './SearchPanel'
 function App(){
- const [target,setTarget]=useState<{page:number;version:string}>()
+ const [target,setTarget]=useState<api.Location & {version:string}>()
  const [doc,setDoc]=useState<api.DocumentInfo|null>(null)
  const [busy,setBusy]=useState('')
  const [error,setError]=useState('')
@@ -102,7 +102,7 @@ function App(){
        <button className="drop" onClick={pick}><span>⇧</span><p>Drop a document here</p><small>or use Choose PDF to browse</small></button>}
       {doc&&!busy&&<Suspense fallback={<p>Opening viewer…</p>}><Viewer target={target?.version===doc.version?target:undefined} key={doc.version} version={doc.version}/></Suspense>}
      </div>
-     {doc&&!busy?<SearchPanel key={doc.version} doc={doc} onPage={page=>setTarget({page,version:doc.version})}/>:<div className="panel question-panel">
+     {doc&&!busy?<SearchPanel key={doc.version} doc={doc} onPage={hit=>setTarget(hit?{...hit,version:doc.version}:undefined)}/>:<div className="panel question-panel">
       <div className="panel-title"><h3>Session notes</h3></div>
       <p>One PDF stays active for up to 30 minutes. Replacing or removing it clears its citations. Your original file stays on your device.</p>
       <p>Uploading alone sends nothing to Gemini. Chat sends your question and up to five passages to Google.</p>
@@ -116,4 +116,3 @@ function App(){
 }
 createRoot(document.getElementById('root')!).render(<App/>)
 import './newsprint.css'
-

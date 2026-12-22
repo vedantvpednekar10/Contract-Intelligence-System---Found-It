@@ -6,6 +6,7 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from app.services.exact_search import find_exact
 from app.session import manager
+from app.services.highlights import highlights
 
 router = APIRouter()
 
@@ -21,6 +22,8 @@ class SearchQuery(BaseModel):
 
 class Hit(BaseModel):
     page: int
+    match_offset: int
+    boxes: list[tuple[float, float, float, float]]
     match: str
     snippet: str
 
@@ -37,6 +40,7 @@ class Passage(BaseModel):
     page: int
     snippet: str
     score: float
+    boxes: list[tuple[float, float, float, float]] = Field(default_factory=list)
 
 
 class RankedResults(BaseModel):
@@ -103,12 +107,20 @@ async def retrieve(body: SearchQuery, request: Request, response: Response, *, c
             check()
             if not chat:
                 session.last_ranking = (key_fields, results)
+        visible = []
+        for hit in results[body.offset:body.offset + body.limit]:
+            start = hit.get("word_start")
+            if not chat and start is not None:
+                page = session.pages[hit["page"] - 1]
+                end = start + len(hit["snippet"].split(" "))
+                hit = dict(hit, boxes=highlights(page, start, end))
+            visible.append(hit)
         return RankedResults(mode=body.mode, reranked=body.rerank,
                              reranked_count=min(30, len(results)) if body.rerank else 0,
                              total_passages=len(results),
                              indexed_pages=len({hit["page"] for hit in results}),
                              filename=session.filename, generation=generation,
-                             results=results[body.offset:body.offset + body.limit])
+                             results=visible)
 
     total, hits = await to_thread(find_exact, session.pages, body.query, body.limit, body.offset)
     check()

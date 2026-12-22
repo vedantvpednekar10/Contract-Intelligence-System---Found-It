@@ -1,10 +1,10 @@
 import {useEffect,useRef,useState} from 'react'
 import {Search,ArrowUpLeft} from 'lucide-react'
-import {search,type Mode,type Results,type DocumentInfo} from './api'
+import {search,type Mode,type Location,type Results,type DocumentInfo} from './api'
 import './search.css'
 
 const modes={exact:'Exact',semantic:'Semantic',hybrid:'Hybrid'}
-export default function SearchPanel({doc,onPage}:{doc:DocumentInfo;onPage:(page:number)=>void}){
+export default function SearchPanel({doc,onPage}:{doc:DocumentInfo;onPage:(hit?:Location)=>void}){
  const [query,setQuery]=useState('')
  const [mode,setMode]=useState<Mode>('exact')
  const [rerank,setRerank]=useState(true)
@@ -17,6 +17,7 @@ export default function SearchPanel({doc,onPage}:{doc:DocumentInfo;onPage:(page:
  useEffect(()=>()=>task.current?.abort(),[])
  function clear(){
    task.current?.abort()
+   onPage()
    setData(undefined)
    setLoading(false)
    setSelected(-1)
@@ -75,9 +76,9 @@ export default function SearchPanel({doc,onPage}:{doc:DocumentInfo;onPage:(page:
    {data&&!!data.reranked_count&&<small>Top {data.reranked_count} reranked. Later passages use hybrid order.</small>}
    <div className="hits" key={offset}>
      {data?.results.map((hit,i)=>{
-       const pos=hit.match?hit.snippet.indexOf(hit.match):-1
+       const pos=hit.match_offset??-1
        return <button type="button" className="hit" key={i} aria-pressed={selected===i}
-        onClick={()=>{setSelected(i);onPage(hit.page)}}>
+        onClick={()=>{setSelected(i);onPage(hit)}}>
          <strong>Page {hit.page}<ArrowUpLeft size={15}/></strong>
          {hit.match&&pos>=0?<>{hit.snippet.slice(0,pos)}<mark>{hit.match}</mark>{hit.snippet.slice(pos+hit.match.length)}</>:hit.snippet}
        </button>

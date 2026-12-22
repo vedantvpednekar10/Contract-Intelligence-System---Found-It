@@ -131,8 +131,17 @@ test('search modes and page links', async ({page})=>{
  await hit.click()
  await expect(page.getByLabel('Page number')).toHaveValue(file?'7':'1')
  await expect(page.getByLabel(file?'PDF page 7':'PDF page 1',{exact:true})).toBeVisible()
+ const mark=page.locator('.evidence span').first()
+ await expect(mark).toBeInViewport()
+ const before=await mark.boundingBox()
+ await page.getByLabel('Zoom in').click()
+ await expect.poll(async()=> (await mark.boundingBox())?.width||0).toBeGreaterThan(before.width*1.3)
+ await page.getByRole('button',{name:'Fit width'}).click()
+ await hit.click()
+ await expect(mark).toBeInViewport()
  await page.locator('.desk').screenshot({path:'test-results/search.png'})
  await field.fill('xyzunknownword')
+ await expect(mark).toHaveCount(0)
  await field.press('Enter')
  await expect(page.locator('.summary')).toContainText('No matches')
  for(const mode of ['Semantic','Hybrid']){
@@ -155,6 +164,9 @@ test('search modes and page links', async ({page})=>{
    const number=(await hit.locator('strong').innerText()).match(/[0-9]+/)[0]
    await hit.click()
    await expect(page.getByLabel('Page number')).toHaveValue(number)
+   await expect(mark).toBeInViewport()
+   await expect(page.getByLabel('PDF page '+number,{exact:true})).toBeVisible()
+   await page.locator('.sheet-view').screenshot({path:'test-results/'+mode+'.png'})
  }
  await page.getByLabel('Rerank results').uncheck()
  await expect(hit).toHaveCount(0)

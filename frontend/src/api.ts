@@ -29,13 +29,14 @@ export const remove = () => request('current',{method:'DELETE'})
 
 
 export type Mode='exact'|'semantic'|'hybrid'
+export type Location={page:number;boxes:[number,number,number,number][]}
 export type Results={
   generation:number
   total_matches?:number
   total_passages?:number
   indexed_pages?:number
   reranked_count?:number
-  results:{page:number;snippet:string;match?:string}[]
+  results:(Location & {snippet:string;match?:string;match_offset?:number})[]
 }
 
 export async function search(doc:DocumentInfo,query:string,mode:Mode,rerank:boolean,signal:AbortSignal,offset=0){

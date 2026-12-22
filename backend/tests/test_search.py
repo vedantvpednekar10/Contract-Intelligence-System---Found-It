@@ -199,3 +199,15 @@ class Search(unittest.IsolatedAsyncioTestCase):
             if rerank:
                 self.assertEqual(data["reranked_count"], 30)
                 self.assertEqual(hits[30:], original[30:])
+
+    async def test_highlight_locations(self):
+        await self.upload("rent rent")
+        first, second = (await self.search("rent")).json()["results"]
+        self.assertGreater(second["boxes"][0][0], first["boxes"][0][0])
+        self.assertEqual(second["match_offset"], 5)
+        self.assertEqual(len((await self.search("rent rent")).json()["results"][0]["boxes"]), 2)
+        from app.services.highlights import highlights
+        from app.services.parser import Page
+        rotated = Page(100, 200, 90, "word", ((10, 20, 30, 60, "word"),))
+        for actual, expected in zip(highlights(rotated, 0, 1)[0], (.7, .1, .2, .2)):
+            self.assertAlmostEqual(actual, expected)

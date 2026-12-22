@@ -21,3 +21,6 @@
 .pdf-leaf{position:absolute;background:white;box-shadow:0 2px 9px #0002}
 .bitmap,.sheet-view .bitmap canvas{width:100%;height:100%;box-shadow:none}
 .viewer-tip{display:block;color:var(--muted);margin-top:9px}
+.evidence{position:absolute;inset:0;pointer-events:none;overflow:hidden;mix-blend-mode:multiply}
+.evidence span{position:absolute;background:#ffdc38bf;box-shadow:0 0 0 1px #ffdc3866;border-radius:2px}
+.pdf-leaf{isolation:isolate}

@@ -1,5 +1,6 @@
 import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react'
 import {getDocument,GlobalWorkerOptions,type PDFDocumentProxy,type RenderTask} from 'pdfjs-dist'
+import type {Location} from './api'
 import worker from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 import {ChevronLeft,ChevronRight,Minus,Plus,MoveHorizontal} from 'lucide-react'
 import './viewer.css'
@@ -36,7 +37,7 @@ function Sheet({pdf,number,scale}:{pdf:PDFDocumentProxy;number:number;scale:numb
  return <><div className="bitmap" ref={host}/>{failed&&<p role="alert">Unable to draw page {number}.</p>}</>
 }
 
-export default function Viewer({version,target}:{version:string;target?:{page:number}}){
+export default function Viewer({version,target}:{version:string;target?:Location}){
  const [pdf,setPdf]=useState<PDFDocumentProxy>()
  const [page,setPage]=useState(1)
  const [zoom,setZoom]=useState<number|null>(null)
@@ -94,8 +95,19 @@ export default function Viewer({version,target}:{version:string;target?:{page:nu
  }
  useEffect(()=>{
    if(!target||!pdf)return
-   jump(target.page)
-   frame.current?.closest('.viewer')?.scrollIntoView({block:'nearest'})
+   const box=frame.current!
+   const p=pages[target.page-1]
+   if(!p||!target.boxes?.length){jump(target.page);return}
+   const left=Math.min(...target.boxes.map(b=>b[0]))*p.w
+   const right=Math.max(...target.boxes.map(b=>b[0]+b[2]))*p.w
+   const start=Math.min(...target.boxes.map(b=>b[1]))*p.h
+   const end=Math.max(...target.boxes.map(b=>b[1]+b[3]))*p.h
+   // Center short passages. For long ones, reveal the beginning.
+   const x=Math.min(left-24,(left+right-box.clientWidth)/2)
+   const y=Math.min(start-38,(start+end-box.clientHeight)/2)
+   box.scrollTo(Math.max(0,12+p.x+x),p.y+Math.max(0,y+12))
+   setPage(target.page)
+   box.scrollIntoView({block:'nearest'})
  },[target,pdf])
  function resize(value:number|null,event?:WheelEvent){
    const box=frame.current!
@@ -175,6 +187,11 @@ export default function Viewer({version,target}:{version:string;target?:{page:nu
        {pages.filter(p=>p.y+p.h>=top-350&&p.y<=top+height+350).map(p=>
          <div className="pdf-leaf" key={p.index} style={{left:p.x,top:p.y,width:p.w,height:p.h}}>
            <Sheet pdf={pdf} number={p.index+1} scale={scale}/>
+           {target?.page===p.index+1&&<div className="evidence" aria-hidden="true">
+             {target.boxes?.map(([x,y,w,h],i)=><span key={i} style={{
+               left:x*100+'%',top:y*100+'%',width:w*100+'%',height:h*100+'%'
+             }}/>)}
+           </div>}
          </div>)}
       </div>}
    </div>
