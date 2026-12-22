@@ -5,7 +5,7 @@ import * as api from './api'
 
 import {lazy,Suspense} from 'react'
 const Viewer=lazy(()=>import('./Viewer'))
-import SearchPanel from './SearchPanel'
+import Tools from './Tools'
 function App(){
  const [target,setTarget]=useState<api.Location & {version:string}>()
  const [doc,setDoc]=useState<api.DocumentInfo|null>(null)
@@ -97,12 +97,14 @@ function App(){
        <button className="small" disabled={!!busy} onClick={pick}>{doc?'Replace PDF':'Choose PDF'}</button></div>
       {busy?<p role="status">{busy}</p>:doc?<div className="active"><h3>{doc.filename}</h3>
        <p>{doc.page_count.toLocaleString()} {doc.page_count===1?'page':'pages'} · {doc.word_count.toLocaleString()} {doc.word_count===1?'word':'words'}</p>
-       {!doc.word_count&&<p>No text detected. Scanned pages need OCR.</p>}
+       {!doc.word_count&&<p>No searchable text detected.</p>}
+       {doc.ocrPages&&<details className="scan"><summary>Text recognized on {doc.ocrPages.split(',').length} scanned page(s)</summary>Check the original for errors on pages {doc.ocrPages.split(',').join(', ')}.</details>}
+       {doc.incompletePages&&<details className="scan"><summary>Some text may be missing</summary>Scan recognition was incomplete on pages {doc.incompletePages.split(',').join(', ')}. Check these pages manually.</details>}
        <button className="small" onClick={()=>change('remove')}>Remove</button></div>:
        <button className="drop" onClick={pick}><span>⇧</span><p>Drop a document here</p><small>or use Choose PDF to browse</small></button>}
       {doc&&!busy&&<Suspense fallback={<p>Opening viewer…</p>}><Viewer target={target?.version===doc.version?target:undefined} key={doc.version} version={doc.version}/></Suspense>}
      </div>
-     {doc&&!busy?<SearchPanel key={doc.version} doc={doc} onPage={hit=>setTarget(hit?{...hit,version:doc.version}:undefined)}/>:<div className="panel question-panel">
+     {doc?<Tools key={doc.version} doc={doc} onPage={hit=>setTarget(hit?{...hit,version:doc.version}:undefined)}/>:<div className="panel question-panel">
       <div className="panel-title"><h3>Session notes</h3></div>
       <p>One PDF stays active for up to 30 minutes. Replacing or removing it clears its citations. Your original file stays on your device.</p>
       <p>Uploading alone sends nothing to Gemini. Chat sends your question and up to five passages to Google.</p>

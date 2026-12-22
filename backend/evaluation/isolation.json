@@ -1,0 +1,137 @@
+{
+  "checks": [
+    [
+      "Parallel users",
+      true
+    ],
+    [
+      "Foreign citation blocked",
+      true
+    ],
+    [
+      "Cleared vectors, ranking and citations",
+      true
+    ],
+    [
+      "Old PDF blocked",
+      true
+    ],
+    [
+      "Old citation invalidated",
+      true
+    ],
+    [
+      "Old question context blocked",
+      true
+    ],
+    [
+      "Old evidence absent in exact",
+      true
+    ],
+    [
+      "Old evidence absent in semantic",
+      true
+    ],
+    [
+      "Old evidence absent in hybrid",
+      true
+    ],
+    [
+      "New answer only",
+      true
+    ],
+    [
+      "Session removed",
+      true
+    ],
+    [
+      "Deleted document inaccessible",
+      true
+    ],
+    [
+      "No spool rollover through 1.2 MB",
+      true
+    ],
+    [
+      "Sentinel absent from captured Python logs",
+      true
+    ]
+  ],
+  "timings": [
+    [
+      "1 page",
+      2.267100033350289,
+      7.963799987919629
+    ],
+    [
+      "1 page",
+      1.7918000230565667,
+      6.900199921801686
+    ],
+    [
+      "1 page",
+      1.8415000522509217,
+      6.961500039324164
+    ],
+    [
+      "10 pages",
+      3.158999956212938,
+      23.096199962310493
+    ],
+    [
+      "10 pages",
+      2.8472000267356634,
+      20.44910006225109
+    ],
+    [
+      "10 pages",
+      3.5450999857857823,
+      21.396900061517954
+    ],
+    [
+      "10 mixed",
+      13.110399944707751,
+      26.1426999932155
+    ],
+    [
+      "10 mixed",
+      13.6473000748083,
+      27.63360005337745
+    ],
+    [
+      "10 mixed",
+      14.364599948748946,
+      27.07019995432347
+    ],
+    [
+      "100 pages",
+      8.91179998870939,
+      84.02559999376535
+    ],
+    [
+      "100 pages",
+      8.023499976843596,
+      80.36879997234792
+    ],
+    [
+      "100 pages",
+      7.904900005087256,
+      83.82199995685369
+    ],
+    [
+      "306 pages",
+      21.040000021457672,
+      238.5092000477016
+    ],
+    [
+      "306 pages",
+      19.466000027023256,
+      222.64259995426983
+    ],
+    [
+      "306 pages",
+      19.045399967581034,
+      219.54950003419071
+    ]
+  ]
+}

@@ -206,3 +206,39 @@ test('full document navigation',async({page})=>{
  await page.getByRole('button',{name:'Next',exact:true}).click()
  await expect(page.locator('.hit')).toHaveCount(file?78:6)
 })
+
+test('chat sources and session history',async ({page})=>{
+ test.setTimeout(120000)
+ await page.goto('/')
+ await page.getByText('Try a sample',{exact:false}).click()
+ await page.getByRole('button',{name:'Chat',exact:true}).click()
+ const question=page.getByLabel('Question',{exact:true})
+ if(!process.env.LIVE_CHAT){
+   await page.route('**/api/chat',route=>route.fulfill({json:{
+     generation:1,answer:'The room opens on 12 September.',
+     citations:[{id:'example',page:1,snippet:'The community reading room opens on 12 September.'}]
+   }}))
+   await page.route('**/api/citations/example',route=>route.fulfill({json:{
+     generation:1,page:1,width:595,height:842,rotation:0,words:[{x0:60,y0:200,x1:400,y1:220}]
+   }}))
+ }
+ await question.fill('When does the community reading room open?')
+ await question.press('Enter')
+ await expect(page.locator('.answer, .chat [role=alert]')).toBeVisible({timeout:95000})
+ await expect(page.locator('.answer')).toContainText(/September/i)
+ await page.locator('.sources button').first().click()
+ await expect(page.locator('.chat blockquote')).toContainText(/September/i)
+ await expect(page.locator('.evidence span').first()).toBeInViewport()
+ await page.locator('.desk').screenshot({path:'test-results/chat.png'})
+ await page.locator('.tool-switch').getByText('Search').click()
+ await expect(page.getByRole('searchbox')).toBeVisible()
+ await page.locator('.tool-switch').getByText('Chat').click()
+ await expect(page.locator('.answer')).toBeVisible()
+ await page.setViewportSize({width:375,height:760})
+ await page.locator('.tools-panel').screenshot({path:'test-results/mobile-chat.png'})
+ await page.locator('input[type=file]').setInputFiles('public/reading-room.pdf')
+ await expect(page.getByText('reading-room.pdf',{exact:true})).toBeVisible()
+ await page.locator('.tool-switch').getByText('Chat').click()
+ await expect(page.locator('.answer')).toHaveCount(0)
+ await expect(page.locator('.evidence')).toHaveCount(0)
+})

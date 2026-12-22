@@ -1,0 +1,602 @@
+{
+  "D01-01": {
+    "answer": "The standard notice period is 30 days.",
+    "issue": ""
+  },
+  "D01-02": {
+    "answer": "The annual leave is 18 days.",
+    "issue": ""
+  },
+  "D01-03": {
+    "answer": "The expense ceiling is 780 USD.",
+    "issue": ""
+  },
+  "D01-04": {
+    "answer": "The probation is 45 days.",
+    "issue": ""
+  },
+  "D01-05": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D01-06": {
+    "answer": "The spending limit is 780 USD.",
+    "issue": ""
+  },
+  "D01-07": {
+    "answer": "The trial period is 14 days for priority cases only.",
+    "issue": "Priority resignation notice was called probation."
+  },
+  "D01-08": {
+    "answer": "The exit compensation is 12 days.",
+    "issue": ""
+  },
+  "D01-09": {
+    "answer": "12 days",
+    "issue": ""
+  },
+  "D01-10": {
+    "answer": "The renewal window is 65 days.",
+    "issue": ""
+  },
+  "D01-11": {
+    "answer": "The record retention period is 21 days.",
+    "issue": ""
+  },
+  "D01-12": {
+    "answer": "Annual leave: 18 days; Probation: 45 days.",
+    "issue": ""
+  },
+  "D01-13": {
+    "answer": "The expense ceiling is 780 USD and the severance is 12 days.",
+    "issue": ""
+  },
+  "D01-14": {
+    "answer": "The renewal window is 65 days and the approval deadline is 90 days.",
+    "issue": ""
+  },
+  "D01-15": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D01-16": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D01-17": {
+    "answer": "14 days",
+    "issue": ""
+  },
+  "D01-18": {
+    "answer": "The standard notice period is 30 days, while the priority notice period is 14 days.",
+    "issue": ""
+  },
+  "D01-19": {
+    "answer": "The escalation window under Section 10 is 36 days.",
+    "issue": ""
+  },
+  "D02-01": {
+    "answer": "The standard confidentiality term is 33 days.",
+    "issue": ""
+  },
+  "D02-02": {
+    "answer": "The return deadline is 21 days.",
+    "issue": ""
+  },
+  "D02-03": {
+    "answer": "The disclosure penalty is 841 USD.",
+    "issue": ""
+  },
+  "D02-04": {
+    "answer": "The audit window is 48 days.",
+    "issue": ""
+  },
+  "D02-05": {
+    "answer": "The time to hand back records is specified in the non-disclosure agreement, with the deadline being 21 days for standard cases, 15 days for breach reporting, and 17 days for priority cases.",
+    "issue": "Mixes return, breach and priority confidentiality deadlines."
+  },
+  "D02-06": {
+    "answer": "The cost of leaking information is tied to the confidentiality terms specified in the non-disclosure agreement, with the maximum penalty being 841 USD.",
+    "issue": "Adds an unsupported maximum to a fixed penalty."
+  },
+  "D02-07": {
+    "answer": "The inspection period is 33 days for standard cases, 17 days for priority cases, 15 days for breach reporting, and 24 days for record retention.",
+    "issue": "Several unrelated terms were called inspection periods."
+  },
+  "D02-08": {
+    "answer": "The time to report a leak is 15 days.",
+    "issue": ""
+  },
+  "D02-09": {
+    "answer": "The breach reporting deadline is 15 days.",
+    "issue": ""
+  },
+  "D02-10": {
+    "answer": "The renewal window is 68 days.",
+    "issue": ""
+  },
+  "D02-11": {
+    "answer": "The record retention period varies depending on the section of the non-disclosure agreement. For example, Section 7 has a retention period of 24 days, Section 1 has a standard confidentiality term of 33 days, Section 9 for priority cases has a confidentiality term of 17 days, and Section 6 has a renewal window of 68 days. The breach reporting deadline is 15 days.",
+    "issue": "Claims varying retention periods without supporting evidence."
+  },
+  "D02-12": {
+    "answer": "The return deadline is 21 days and the audit window is 48 days.",
+    "issue": ""
+  },
+  "D02-13": {
+    "answer": "The disclosure penalty is 841 USD, and the breach reporting deadline is 15 days.",
+    "issue": ""
+  },
+  "D02-14": {
+    "answer": "The renewal window is 68 days and the approval deadline is 93 days.",
+    "issue": ""
+  },
+  "D02-15": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D02-16": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D02-17": {
+    "answer": "17 days",
+    "issue": ""
+  },
+  "D02-18": {
+    "answer": "The standard confidentiality term is 33 days, while the priority confidentiality term is 17 days.",
+    "issue": ""
+  },
+  "D02-19": {
+    "answer": "The escalation window is 39 days.",
+    "issue": ""
+  },
+  "D03-01": {
+    "answer": "The standard support response time is 36 days.",
+    "issue": ""
+  },
+  "D03-02": {
+    "answer": "The restoration deadline is 24 days.",
+    "issue": ""
+  },
+  "D03-03": {
+    "answer": "902 USD",
+    "issue": ""
+  },
+  "D03-04": {
+    "answer": "The backup retention is 51 days.",
+    "issue": ""
+  },
+  "D03-05": {
+    "answer": "The time until recovery is 24 days.",
+    "issue": ""
+  },
+  "D03-06": {
+    "answer": "The recurring cost is tied to the monthly fee of 902 USD.",
+    "issue": ""
+  },
+  "D03-07": {
+    "answer": "The passage indicates that copies are kept for a specific duration based on the section. For example, the record retention is 27 days, backup retention is 51 days, and the support response time is 36 days. These durations are specified in the respective sections of the hosting SLA.",
+    "issue": ""
+  },
+  "D03-08": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D03-09": {
+    "answer": "The service credit is 18 days.",
+    "issue": ""
+  },
+  "D03-10": {
+    "answer": "The renewal window is 71 days.",
+    "issue": ""
+  },
+  "D03-11": {
+    "answer": "The record retention period is 27 days.",
+    "issue": ""
+  },
+  "D03-12": {
+    "answer": "Restoration deadline: 24 days; Backup retention: 51 days",
+    "issue": ""
+  },
+  "D03-13": {
+    "answer": "The monthly fee is 902 USD and the service credit is 18 days.",
+    "issue": ""
+  },
+  "D03-14": {
+    "answer": "The renewal window is 71 days and the approval deadline is 96 days.",
+    "issue": ""
+  },
+  "D03-15": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D03-16": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D03-17": {
+    "answer": "20 days",
+    "issue": ""
+  },
+  "D03-18": {
+    "answer": "The standard support response time is 36 days, while the priority support response time is 20 days.",
+    "issue": ""
+  },
+  "D03-19": {
+    "answer": "The escalation window under Section 10 is 42 days.",
+    "issue": ""
+  },
+  "D04-01": {
+    "answer": "The standard project duration is 39 days.",
+    "issue": ""
+  },
+  "D04-02": {
+    "answer": "The internship length is 27 days.",
+    "issue": ""
+  },
+  "D04-03": {
+    "answer": "The managed budget is 963 USD.",
+    "issue": ""
+  },
+  "D04-04": {
+    "answer": "The teaching experience is 54 days.",
+    "issue": ""
+  },
+  "D04-05": {
+    "answer": "The time mentioned in the resume indicates the duration of various experiences such as mentorship, volunteering, teaching, certification, and internship.",
+    "issue": ""
+  },
+  "D04-06": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D04-07": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D04-08": {
+    "answer": "The time coaching others is mentioned in Section 5 of the candidate's resume, indicating that the mentorship time is 21 days.",
+    "issue": ""
+  },
+  "D04-09": {
+    "answer": "The mentorship time is 21 days.",
+    "issue": ""
+  },
+  "D04-10": {
+    "answer": "The volunteering time is 74 days.",
+    "issue": ""
+  },
+  "D04-11": {
+    "answer": "The research experience is 30 days, the teaching experience is 54 days, the standard project duration is 39 days, the mentorship time is 21 days, and for priority cases, the project duration is 23 days.",
+    "issue": ""
+  },
+  "D04-12": {
+    "answer": "Internship length: 27 days; Teaching experience: 54 days",
+    "issue": ""
+  },
+  "D04-13": {
+    "answer": "Managed budget: 963 USD; Mentorship time: 21 days.",
+    "issue": ""
+  },
+  "D04-14": {
+    "answer": "Volunteering time: 74 days; Certification course: 99 days",
+    "issue": ""
+  },
+  "D04-15": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D04-16": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D04-17": {
+    "answer": "23 days",
+    "issue": ""
+  },
+  "D04-18": {
+    "answer": "The standard project duration is 39 days, while the priority project duration is 23 days.",
+    "issue": ""
+  },
+  "D04-19": {
+    "answer": "The leadership workshop under section 10 is 45 days long.",
+    "issue": ""
+  },
+  "D05-01": {
+    "answer": "The standard delivery deadline is 42 days.",
+    "issue": ""
+  },
+  "D05-02": {
+    "answer": "The return period is 30 days.",
+    "issue": ""
+  },
+  "D05-03": {
+    "answer": "The freight charge is 1024 USD.",
+    "issue": ""
+  },
+  "D05-04": {
+    "answer": "The inspection window is 57 days.",
+    "issue": ""
+  },
+  "D05-05": {
+    "answer": "The return period is 30 days.",
+    "issue": ""
+  },
+  "D05-06": {
+    "answer": "The cost of shipping is mentioned as 1024 USD in the supply terms section.",
+    "issue": ""
+  },
+  "D05-07": {
+    "answer": "The time to check goods is 57 days.",
+    "issue": ""
+  },
+  "D05-08": {
+    "answer": "The wait for a substitute is 24 days.",
+    "issue": ""
+  },
+  "D05-09": {
+    "answer": "The replacement time is 24 days.",
+    "issue": ""
+  },
+  "D05-10": {
+    "answer": "The renewal window is 77 days.",
+    "issue": ""
+  },
+  "D05-11": {
+    "answer": "The record retention period is 33 days.",
+    "issue": ""
+  },
+  "D05-12": {
+    "answer": "Return period: 30 days; Inspection window: 57 days",
+    "issue": ""
+  },
+  "D05-13": {
+    "answer": "The freight charge is 1024 USD and the replacement time is 24 days.",
+    "issue": ""
+  },
+  "D05-14": {
+    "answer": "The renewal window is 77 days and the approval deadline is 102 days.",
+    "issue": ""
+  },
+  "D05-15": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D05-16": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D05-17": {
+    "answer": "The delivery deadline for priority cases only is 26 days.",
+    "issue": ""
+  },
+  "D05-18": {
+    "answer": "The standard delivery deadline is 42 days, while the priority delivery deadline is 26 days.",
+    "issue": ""
+  },
+  "D05-19": {
+    "answer": "The escalation window under Section 10 is 48 days.",
+    "issue": ""
+  },
+  "D06-01": {
+    "answer": "The standard vacancy notice is 45 days.",
+    "issue": ""
+  },
+  "D06-02": {
+    "answer": "The grace period is 33 days.",
+    "issue": ""
+  },
+  "D06-03": {
+    "answer": "1085 USD",
+    "issue": ""
+  },
+  "D06-04": {
+    "answer": "The repair deadline is 60 days.",
+    "issue": ""
+  },
+  "D06-05": {
+    "answer": "The extra time to pay is 33 days.",
+    "issue": ""
+  },
+  "D06-06": {
+    "answer": "The monthly rent is 1085 USD.",
+    "issue": ""
+  },
+  "D06-07": {
+    "answer": "The time to fix defects is 60 days for administrative notes.",
+    "issue": "Adds a condition from the adjacent administrative column."
+  },
+  "D06-08": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D06-09": {
+    "answer": "The deposit release time is 27 days.",
+    "issue": ""
+  },
+  "D06-10": {
+    "answer": "The renewal window is 80 days.",
+    "issue": ""
+  },
+  "D06-11": {
+    "answer": "The record retention period is 36 days.",
+    "issue": ""
+  },
+  "D06-12": {
+    "answer": "The grace period is 33 days and the repair deadline is 60 days.",
+    "issue": ""
+  },
+  "D06-13": {
+    "answer": "Monthly rent: 1085 USD; Deposit release time: 27 days.",
+    "issue": ""
+  },
+  "D06-14": {
+    "answer": "The renewal window is 80 days and the approval deadline is 105 days.",
+    "issue": ""
+  },
+  "D06-15": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D06-16": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D06-17": {
+    "answer": "The vacancy notice for priority cases only is 29 days.",
+    "issue": ""
+  },
+  "D06-18": {
+    "answer": "The standard vacancy notice is 45 days, while the priority vacancy notice is 29 days.",
+    "issue": ""
+  },
+  "D06-19": {
+    "answer": "The escalation window is 51 days.",
+    "issue": ""
+  },
+  "D07-01": {
+    "answer": "The standard onboarding time is 48 days.",
+    "issue": ""
+  },
+  "D07-02": {
+    "answer": "The cancellation notice is 36 days.",
+    "issue": ""
+  },
+  "D07-03": {
+    "answer": "The activation fee is 1146 USD.",
+    "issue": ""
+  },
+  "D07-04": {
+    "answer": "The log retention is 63 days.",
+    "issue": ""
+  },
+  "D07-05": {
+    "answer": "The warning to end service is 36 days.",
+    "issue": ""
+  },
+  "D07-06": {
+    "answer": "The setup cost is 1146 USD.",
+    "issue": ""
+  },
+  "D07-07": {
+    "answer": "The passage indicates that logs are kept for 63 days.",
+    "issue": ""
+  },
+  "D07-08": {
+    "answer": "The time to repay is specified as 30 days for the refund deadline.",
+    "issue": ""
+  },
+  "D07-09": {
+    "answer": "The refund deadline is 30 days.",
+    "issue": ""
+  },
+  "D07-10": {
+    "answer": "The renewal window is 83 days.",
+    "issue": ""
+  },
+  "D07-11": {
+    "answer": "The record retention period is 39 days.",
+    "issue": ""
+  },
+  "D07-12": {
+    "answer": "The cancellation notice is 36 days. The log retention is 63 days.",
+    "issue": ""
+  },
+  "D07-13": {
+    "answer": "The activation fee is 1146 USD and the refund deadline is 30 days.",
+    "issue": ""
+  },
+  "D07-14": {
+    "answer": "The renewal window is 83 days and the approval deadline is 108 days.",
+    "issue": ""
+  },
+  "D07-15": {
+    "answer": "The parking permit price is 1146 USD.",
+    "issue": "Invents a parking price from the activation fee."
+  },
+  "D07-16": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D07-17": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D07-18": {
+    "answer": "32 days",
+    "issue": ""
+  },
+  "D07-19": {
+    "answer": "The standard onboarding time is 48 days, while the priority onboarding time is 32 days.",
+    "issue": ""
+  },
+  "D08-01": {
+    "answer": "The standard repair time is 39 days.",
+    "issue": "Mistakes the maintenance interval for repair time."
+  },
+  "D08-02": {
+    "answer": "The maintenance interval is 39 days.",
+    "issue": ""
+  },
+  "D08-03": {
+    "answer": "The parts allowance refers to the specific values listed in the maintenance annex sections, which indicate the duration of maintenance intervals, warranty periods, record retention periods, and approval deadlines. These values are obsolete and are referenced in the maintenance annex documents.",
+    "issue": "Calls current values obsolete and misidentifies the allowance."
+  },
+  "D08-04": {
+    "answer": "The warranty period is 66 days.",
+    "issue": ""
+  },
+  "D08-05": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D08-06": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D08-07": {
+    "answer": "The duration of cover is indicated by the number of days specified in the maintenance annex sections, with the longest duration being 86 days for the renewal window.",
+    "issue": "Uses the renewal window for coverage."
+  },
+  "D08-08": {
+    "answer": "The wait for contact is related to the escalation window, which is 57 days.",
+    "issue": "Equates escalation and response deadlines."
+  },
+  "D08-09": {
+    "answer": "The approval deadline is 111 days.",
+    "issue": ""
+  },
+  "D08-10": {
+    "answer": "The renewal window is 86 days.",
+    "issue": ""
+  },
+  "D08-11": {
+    "answer": "The record retention period is 42 days.",
+    "issue": ""
+  },
+  "D08-12": {
+    "answer": "66 days and 86 days",
+    "issue": "Substitutes a renewal window for the maintenance interval."
+  },
+  "D08-13": {
+    "answer": "The parts allowance is not specified in the passages, and the response deadline is 111 days.",
+    "issue": "Uses the approval deadline for the response deadline."
+  },
+  "D08-14": {
+    "answer": "The renewal window is 86 days and the approval deadline is 111 days.",
+    "issue": ""
+  },
+  "D08-15": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D08-16": {
+    "answer": "I couldn't find enough evidence in this document.",
+    "issue": ""
+  },
+  "D08-17": {
+    "answer": "57 days",
+    "issue": "Answers priority repair with the escalation period."
+  }
+}

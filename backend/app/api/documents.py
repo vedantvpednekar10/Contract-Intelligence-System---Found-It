@@ -71,6 +71,10 @@ async def current_document(request: Request, response: Response) -> CurrentDocum
         raise HTTPException(404, "No active document", headers={"Cache-Control": "no-store"})
     response.headers["Cache-Control"] = "no-store"
     response.headers["ETag"] = session.version
+    for state in ("ocr", "incomplete"):
+        response.headers["X-PDF-" + state] = ",".join(
+            str(i) for i, page in enumerate(session.pages, 1) if page.extraction == state
+        )
     return CurrentDocument(filename=session.filename, **metadata(session))
 
 

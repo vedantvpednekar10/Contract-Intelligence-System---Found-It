@@ -28,16 +28,27 @@ class Chat(unittest.IsolatedAsyncioTestCase):
         self.post.return_value = httpx.Response(200, json={"candidates": [{
             "finishReason": "STOP", "content": {"parts": [{"text": text}]}}]})
 
-    async def upload(self):
+    async def upload(self, text="Rent is due on Friday."):
         with pymupdf.open() as pdf:
             pdf.new_page()
-            pdf.new_page().insert_text((72, 72), "Rent is due on Friday.")
+            pdf.new_page().insert_text((72, 72), text)
             result = await self.client.post("/api/documents/upload",
                 files={"file": ("private.pdf", pdf.tobytes())})
             self.assertEqual(result.status_code, 200)
 
     async def ask(self):
         return await self.client.post("/api/chat", json=QUESTION)
+
+    async def test_sentence_coordinates(self):
+        await self.upload("Pets are welcome. Rent is due on Friday. Parking is separate.")
+        citation, = (await self.ask()).json()["citations"]
+        self.assertEqual(citation["snippet"], "Rent is due on Friday.")
+        data = (await self.client.get("/api/citations/" + citation["id"])).json()
+        self.assertEqual([w["text"] for w in data["words"]], citation["snippet"].split())
+
+    async def test_wrong_day(self):
+        await self.upload("Rent is due on Monday.")
+        self.assertEqual((await self.ask()).json()["citations"], [])
 
     async def test_citations(self):
         await self.upload()
@@ -86,7 +97,14 @@ class Chat(unittest.IsolatedAsyncioTestCase):
                 page.insert_text((32, 30 + line*20), "Rent " * 10)
             page.set_rotation(90)
             await self.client.post("/api/documents/upload", files={"file": ("a.pdf", pdf.tobytes())})
+        # Exercise location mapping independently of the model: these two
+        # identical spans contain only the word Rent, not a factual answer.
+        from app.services.evidence import Span
         self.reply([1, 2])
+        def duplicate(q, a, passages, ids):
+            return [Span(i, 1, p.word_start, p.word_start+100, p.snippet)
+                    for i, p in enumerate(passages, 1)]
+        self.enterContext(patch("app.api.chat.verifier")).return_value.verify.side_effect = duplicate
         refs = (await self.ask()).json()["citations"]
         self.assertEqual(len(refs), 2)
         self.assertEqual(refs[0]["snippet"], refs[1]["snippet"])
@@ -105,6 +123,12 @@ class Chat(unittest.IsolatedAsyncioTestCase):
         from fastapi import HTTPException
         with patch.object(answer_engine, "settings", side_effect=HTTPException(503)):
             self.assertEqual((await self.ask()).status_code, 503)
+        self.post.assert_not_called()
+
+    async def test_stale_browser(self):
+        await self.upload()
+        result = await self.client.post("/api/chat", json=QUESTION, headers={"If-Match": "stale"})
+        self.assertEqual(result.status_code, 409)
         self.post.assert_not_called()
 
     async def test_replacement(self):

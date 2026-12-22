@@ -1,0 +1,8124 @@
+[
+ {
+  "name": "Employment agreement",
+  "split": "dev",
+  "pages": [
+   {
+    "page": 1,
+    "section": 1,
+    "text": "The standard notice period is 30 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "standard",
+      62.00999987125397,
+      137.25,
+      100.91999959945679,
+      150.99
+     ],
+     [
+      "notice",
+      103.69999957084656,
+      137.25,
+      130.37999939918518,
+      150.99
+     ],
+     [
+      "period",
+      133.15999937057495,
+      137.25,
+      160.9499992132187,
+      150.99
+     ],
+     [
+      "is",
+      163.72999918460846,
+      137.25,
+      170.9499992132187,
+      150.99
+     ],
+     [
+      "30",
+      173.72999918460846,
+      137.25,
+      184.84999907016754,
+      150.99
+     ],
+     [
+      "days.",
+      187.6299990415573,
+      137.25,
+      211.52999889850616,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 2,
+    "section": 2,
+    "text": "The annual leave is 18 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "annual",
+      62.00999987125397,
+      137.25,
+      92.0299996137619,
+      150.99
+     ],
+     [
+      "leave",
+      94.80999958515167,
+      137.25,
+      118.70999944210052,
+      150.99
+     ],
+     [
+      "is",
+      121.4899994134903,
+      137.25,
+      128.70999944210052,
+      150.99
+     ],
+     [
+      "18",
+      131.4899994134903,
+      137.25,
+      142.60999929904938,
+      150.99
+     ],
+     [
+      "days.",
+      145.38999927043915,
+      137.25,
+      169.289999127388,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 3,
+    "section": 3,
+    "text": "The expense ceiling is 780 USD.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "expense",
+      62.00999987125397,
+      137.25,
+      99.80999958515167,
+      150.99
+     ],
+     [
+      "ceiling",
+      102.58999955654144,
+      137.25,
+      130.92999947071075,
+      150.99
+     ],
+     [
+      "is",
+      133.70999944210052,
+      137.25,
+      140.92999947071075,
+      150.99
+     ],
+     [
+      "780",
+      143.70999944210052,
+      137.25,
+      160.38999927043915,
+      150.99
+     ],
+     [
+      "USD.",
+      163.16999924182892,
+      137.25,
+      187.0599992275238,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 4,
+    "section": 4,
+    "text": "The probation is 45 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "probation",
+      62.00999987125397,
+      137.25,
+      103.69999957084656,
+      150.99
+     ],
+     [
+      "is",
+      106.47999954223633,
+      137.25,
+      113.69999957084656,
+      150.99
+     ],
+     [
+      "45",
+      116.47999954223633,
+      137.25,
+      127.59999942779541,
+      150.99
+     ],
+     [
+      "days.",
+      130.37999939918518,
+      137.25,
+      154.27999925613403,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 5,
+    "section": 5,
+    "text": "The severance is 12 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "severance",
+      62.00999987125397,
+      137.25,
+      108.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      110.91999959945679,
+      137.25,
+      118.13999962806702,
+      150.99
+     ],
+     [
+      "12",
+      120.91999959945679,
+      137.25,
+      132.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      134.81999945640564,
+      137.25,
+      158.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 6,
+    "section": 6,
+    "text": "The renewal window is 65 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "renewal",
+      62.00999987125397,
+      137.25,
+      97.01999974250793,
+      150.99
+     ],
+     [
+      "window",
+      99.7999997138977,
+      137.25,
+      133.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      135.9199995994568,
+      137.25,
+      143.13999962806702,
+      150.99
+     ],
+     [
+      "65",
+      145.9199995994568,
+      137.25,
+      157.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      159.81999945640564,
+      137.25,
+      183.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 7,
+    "section": 7,
+    "text": "The record retention is 21 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "record",
+      62.00999987125397,
+      137.25,
+      90.34999978542328,
+      150.99
+     ],
+     [
+      "retention",
+      93.12999975681305,
+      137.25,
+      132.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      134.81999945640564,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "21",
+      144.81999945640564,
+      137.25,
+      155.93999934196472,
+      150.99
+     ],
+     [
+      "days.",
+      158.7199993133545,
+      137.25,
+      182.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 8,
+    "section": 8,
+    "text": "The approval deadline is 90 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "approval",
+      62.00999987125397,
+      137.25,
+      100.35999965667725,
+      150.99
+     ],
+     [
+      "deadline",
+      103.13999962806702,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "is",
+      143.7199993133545,
+      137.25,
+      150.93999934196472,
+      150.99
+     ],
+     [
+      "90",
+      153.7199993133545,
+      137.25,
+      164.83999919891357,
+      150.99
+     ],
+     [
+      "days.",
+      167.61999917030334,
+      137.25,
+      191.5199990272522,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 9,
+    "section": 9,
+    "text": "For priority cases only, the notice period is 14 days.",
+    "boxes": [
+     [
+      "For",
+      42,
+      137.25,
+      57.0,
+      150.99
+     ],
+     [
+      "priority",
+      59.77999997138977,
+      137.25,
+      89.77999997138977,
+      150.99
+     ],
+     [
+      "cases",
+      92.55999994277954,
+      137.25,
+      118.67999982833862,
+      150.99
+     ],
+     [
+      "only,",
+      121.4599997997284,
+      137.25,
+      142.57999968528748,
+      150.99
+     ],
+     [
+      "the",
+      42,
+      153.25,
+      55.89999985694885,
+      166.99
+     ],
+     [
+      "notice",
+      58.67999982833862,
+      153.25,
+      85.35999965667725,
+      166.99
+     ],
+     [
+      "period",
+      88.13999962806702,
+      153.25,
+      115.92999947071075,
+      166.99
+     ],
+     [
+      "is",
+      118.70999944210052,
+      153.25,
+      125.92999947071075,
+      166.99
+     ],
+     [
+      "14",
+      128.70999944210052,
+      153.25,
+      139.8299993276596,
+      166.99
+     ],
+     [
+      "days.",
+      142.60999929904938,
+      153.25,
+      166.50999915599823,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 10,
+    "section": 10,
+    "text": "The escalation window is 36 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "escalation",
+      62.00999987125397,
+      137.25,
+      107.0299996137619,
+      150.99
+     ],
+     [
+      "window",
+      109.80999958515167,
+      137.25,
+      143.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      145.92999947071075,
+      137.25,
+      153.14999949932098,
+      150.99
+     ],
+     [
+      "36",
+      155.92999947071075,
+      137.25,
+      167.04999935626984,
+      150.99
+     ],
+     [
+      "days.",
+      169.8299993276596,
+      137.25,
+      193.72999918460846,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   }
+  ],
+  "cases": [
+   {
+    "id": "D01-01",
+    "kind": "direct",
+    "query": "What is the standard notice period?",
+    "gold": [
+     1
+    ],
+    "values": [
+     "30"
+    ],
+    "reference": "The standard notice period is 30 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-02",
+    "kind": "direct",
+    "query": "What is the annual leave?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "18"
+    ],
+    "reference": "The annual leave is 18 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-03",
+    "kind": "direct",
+    "query": "What is the expense ceiling?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "780"
+    ],
+    "reference": "The expense ceiling is 780 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D01-04",
+    "kind": "direct",
+    "query": "What is the probation?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "45"
+    ],
+    "reference": "The probation is 45 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-05",
+    "kind": "paraphrase",
+    "query": "What does this say about the paid holiday allowance?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "18"
+    ],
+    "reference": "The annual leave is 18 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-06",
+    "kind": "paraphrase",
+    "query": "What does this say about the spending limit?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "780"
+    ],
+    "reference": "The expense ceiling is 780 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D01-07",
+    "kind": "paraphrase",
+    "query": "What does this say about the trial period?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "45"
+    ],
+    "reference": "The probation is 45 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-08",
+    "kind": "paraphrase",
+    "query": "What does this say about the exit compensation?",
+    "gold": [
+     5
+    ],
+    "values": [
+     "12"
+    ],
+    "reference": "The severance is 12 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-09",
+    "kind": "phrase",
+    "query": "severance",
+    "gold": [
+     5
+    ],
+    "values": [
+     "12"
+    ],
+    "reference": "The severance is 12 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-10",
+    "kind": "phrase",
+    "query": "renewal window",
+    "gold": [
+     6
+    ],
+    "values": [
+     "65"
+    ],
+    "reference": "The renewal window is 65 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-11",
+    "kind": "phrase",
+    "query": "record retention",
+    "gold": [
+     7
+    ],
+    "values": [
+     "21"
+    ],
+    "reference": "The record retention is 21 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-12",
+    "kind": "multi",
+    "query": "Give both the annual leave and the probation.",
+    "gold": [
+     2,
+     4
+    ],
+    "values": [
+     "18",
+     "45"
+    ],
+    "reference": "The annual leave is 18 days. The probation is 45 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-13",
+    "kind": "multi",
+    "query": "Give both the expense ceiling and the severance.",
+    "gold": [
+     3,
+     5
+    ],
+    "values": [
+     "780",
+     "12"
+    ],
+    "reference": "The expense ceiling is 780 USD. The severance is 12 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-14",
+    "kind": "multi",
+    "query": "Give both the renewal window and the approval deadline.",
+    "gold": [
+     6,
+     8
+    ],
+    "values": [
+     "65",
+     "90"
+    ],
+    "reference": "The renewal window is 65 days. The approval deadline is 90 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-15",
+    "kind": "unsupported",
+    "query": "What is the parking permit price?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D01-16",
+    "kind": "unsupported",
+    "query": "What is the name of the insurer?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D01-17",
+    "kind": "edge",
+    "query": "What is the notice period for priority cases only?",
+    "gold": [
+     9
+    ],
+    "values": [
+     "14"
+    ],
+    "reference": "For priority cases only, the notice period is 14 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-18",
+    "kind": "edge",
+    "query": "Compare the standard and priority notice period.",
+    "gold": [
+     1,
+     9
+    ],
+    "values": [
+     "30",
+     "14"
+    ],
+    "reference": "The standard notice period is 30 days. For priority cases only, the notice period is 14 days.",
+    "abstain": false
+   },
+   {
+    "id": "D01-19",
+    "kind": "edge",
+    "query": "Under section 10 what is the escalation window?",
+    "gold": [
+     10
+    ],
+    "values": [
+     "36"
+    ],
+    "reference": "The escalation window is 36 days.",
+    "abstain": false
+   }
+  ]
+ },
+ {
+  "name": "Non-disclosure agreement",
+  "split": "dev",
+  "pages": [
+   {
+    "page": 1,
+    "section": 1,
+    "text": "The standard confidentiality term is 33 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "standard",
+      62.00999987125397,
+      137.25,
+      100.91999959945679,
+      150.99
+     ],
+     [
+      "confidentiality",
+      103.69999957084656,
+      137.25,
+      164.27999925613403,
+      150.99
+     ],
+     [
+      "term",
+      167.0599992275238,
+      137.25,
+      187.0599992275238,
+      150.99
+     ],
+     [
+      "is",
+      42,
+      153.25,
+      49.22000002861023,
+      166.99
+     ],
+     [
+      "33",
+      52.0,
+      153.25,
+      63.11999988555908,
+      166.99
+     ],
+     [
+      "days.",
+      65.89999985694885,
+      153.25,
+      89.7999997138977,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 2,
+    "section": 2,
+    "text": "The return deadline is 21 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "return",
+      62.00999987125397,
+      137.25,
+      88.12999975681305,
+      150.99
+     ],
+     [
+      "deadline",
+      90.90999972820282,
+      137.25,
+      128.70999944210052,
+      150.99
+     ],
+     [
+      "is",
+      131.4899994134903,
+      137.25,
+      138.70999944210052,
+      150.99
+     ],
+     [
+      "21",
+      141.4899994134903,
+      137.25,
+      152.60999929904938,
+      150.99
+     ],
+     [
+      "days.",
+      155.38999927043915,
+      137.25,
+      179.289999127388,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 3,
+    "section": 3,
+    "text": "The disclosure penalty is 841 USD.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "disclosure",
+      62.00999987125397,
+      137.25,
+      107.01999974250793,
+      150.99
+     ],
+     [
+      "penalty",
+      109.7999997138977,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      144.81999945640564,
+      137.25,
+      152.03999948501587,
+      150.99
+     ],
+     [
+      "841",
+      154.81999945640564,
+      137.25,
+      171.49999928474426,
+      150.99
+     ],
+     [
+      "USD.",
+      174.27999925613403,
+      137.25,
+      198.16999924182892,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 4,
+    "section": 4,
+    "text": "The audit window is 48 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "audit",
+      62.00999987125397,
+      137.25,
+      83.68999969959259,
+      150.99
+     ],
+     [
+      "window",
+      86.46999967098236,
+      137.25,
+      119.80999958515167,
+      150.99
+     ],
+     [
+      "is",
+      122.58999955654144,
+      137.25,
+      129.80999958515167,
+      150.99
+     ],
+     [
+      "48",
+      132.58999955654144,
+      137.25,
+      143.70999944210052,
+      150.99
+     ],
+     [
+      "days.",
+      146.4899994134903,
+      137.25,
+      170.38999927043915,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 5,
+    "section": 5,
+    "text": "The breach reporting deadline is 15 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "breach",
+      62.00999987125397,
+      137.25,
+      92.57999968528748,
+      150.99
+     ],
+     [
+      "reporting",
+      95.35999965667725,
+      137.25,
+      134.81999945640564,
+      150.99
+     ],
+     [
+      "deadline",
+      137.5999994277954,
+      137.25,
+      175.39999914169312,
+      150.99
+     ],
+     [
+      "is",
+      178.17999911308289,
+      137.25,
+      185.39999914169312,
+      150.99
+     ],
+     [
+      "15",
+      188.17999911308289,
+      137.25,
+      199.29999899864197,
+      150.99
+     ],
+     [
+      "days.",
+      202.07999897003174,
+      137.25,
+      225.9799988269806,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 6,
+    "section": 6,
+    "text": "The renewal window is 68 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "renewal",
+      62.00999987125397,
+      137.25,
+      97.01999974250793,
+      150.99
+     ],
+     [
+      "window",
+      99.7999997138977,
+      137.25,
+      133.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      135.9199995994568,
+      137.25,
+      143.13999962806702,
+      150.99
+     ],
+     [
+      "68",
+      145.9199995994568,
+      137.25,
+      157.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      159.81999945640564,
+      137.25,
+      183.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 7,
+    "section": 7,
+    "text": "The record retention is 24 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "record",
+      62.00999987125397,
+      137.25,
+      90.34999978542328,
+      150.99
+     ],
+     [
+      "retention",
+      93.12999975681305,
+      137.25,
+      132.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      134.81999945640564,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "24",
+      144.81999945640564,
+      137.25,
+      155.93999934196472,
+      150.99
+     ],
+     [
+      "days.",
+      158.7199993133545,
+      137.25,
+      182.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 8,
+    "section": 8,
+    "text": "The approval deadline is 93 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "approval",
+      62.00999987125397,
+      137.25,
+      100.35999965667725,
+      150.99
+     ],
+     [
+      "deadline",
+      103.13999962806702,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "is",
+      143.7199993133545,
+      137.25,
+      150.93999934196472,
+      150.99
+     ],
+     [
+      "93",
+      153.7199993133545,
+      137.25,
+      164.83999919891357,
+      150.99
+     ],
+     [
+      "days.",
+      167.61999917030334,
+      137.25,
+      191.5199990272522,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 9,
+    "section": 9,
+    "text": "For priority cases only, the confidentiality term is 17 days.",
+    "boxes": [
+     [
+      "For",
+      42,
+      137.25,
+      57.0,
+      150.99
+     ],
+     [
+      "priority",
+      59.77999997138977,
+      137.25,
+      89.77999997138977,
+      150.99
+     ],
+     [
+      "cases",
+      92.55999994277954,
+      137.25,
+      118.67999982833862,
+      150.99
+     ],
+     [
+      "only,",
+      121.4599997997284,
+      137.25,
+      142.57999968528748,
+      150.99
+     ],
+     [
+      "the",
+      42,
+      153.25,
+      55.89999985694885,
+      166.99
+     ],
+     [
+      "confidentiality",
+      58.67999982833862,
+      153.25,
+      119.2599995136261,
+      166.99
+     ],
+     [
+      "term",
+      122.03999948501587,
+      153.25,
+      142.03999948501587,
+      166.99
+     ],
+     [
+      "is",
+      144.81999945640564,
+      153.25,
+      152.03999948501587,
+      166.99
+     ],
+     [
+      "17",
+      154.81999945640564,
+      153.25,
+      165.93999934196472,
+      166.99
+     ],
+     [
+      "days.",
+      168.7199993133545,
+      153.25,
+      192.61999917030334,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 10,
+    "section": 10,
+    "text": "The escalation window is 39 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "escalation",
+      62.00999987125397,
+      137.25,
+      107.0299996137619,
+      150.99
+     ],
+     [
+      "window",
+      109.80999958515167,
+      137.25,
+      143.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      145.92999947071075,
+      137.25,
+      153.14999949932098,
+      150.99
+     ],
+     [
+      "39",
+      155.92999947071075,
+      137.25,
+      167.04999935626984,
+      150.99
+     ],
+     [
+      "days.",
+      169.8299993276596,
+      137.25,
+      193.72999918460846,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   }
+  ],
+  "cases": [
+   {
+    "id": "D02-01",
+    "kind": "direct",
+    "query": "What is the standard confidentiality term?",
+    "gold": [
+     1
+    ],
+    "values": [
+     "33"
+    ],
+    "reference": "The standard confidentiality term is 33 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-02",
+    "kind": "direct",
+    "query": "What is the return deadline?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "21"
+    ],
+    "reference": "The return deadline is 21 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-03",
+    "kind": "direct",
+    "query": "What is the disclosure penalty?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "841"
+    ],
+    "reference": "The disclosure penalty is 841 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D02-04",
+    "kind": "direct",
+    "query": "What is the audit window?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "48"
+    ],
+    "reference": "The audit window is 48 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-05",
+    "kind": "paraphrase",
+    "query": "What does this say about the time to hand back records?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "21"
+    ],
+    "reference": "The return deadline is 21 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-06",
+    "kind": "paraphrase",
+    "query": "What does this say about the cost of leaking information?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "841"
+    ],
+    "reference": "The disclosure penalty is 841 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D02-07",
+    "kind": "paraphrase",
+    "query": "What does this say about the inspection period?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "48"
+    ],
+    "reference": "The audit window is 48 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-08",
+    "kind": "paraphrase",
+    "query": "What does this say about the time to report a leak?",
+    "gold": [
+     5
+    ],
+    "values": [
+     "15"
+    ],
+    "reference": "The breach reporting deadline is 15 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-09",
+    "kind": "phrase",
+    "query": "breach reporting deadline",
+    "gold": [
+     5
+    ],
+    "values": [
+     "15"
+    ],
+    "reference": "The breach reporting deadline is 15 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-10",
+    "kind": "phrase",
+    "query": "renewal window",
+    "gold": [
+     6
+    ],
+    "values": [
+     "68"
+    ],
+    "reference": "The renewal window is 68 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-11",
+    "kind": "phrase",
+    "query": "record retention",
+    "gold": [
+     7
+    ],
+    "values": [
+     "24"
+    ],
+    "reference": "The record retention is 24 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-12",
+    "kind": "multi",
+    "query": "Give both the return deadline and the audit window.",
+    "gold": [
+     2,
+     4
+    ],
+    "values": [
+     "21",
+     "48"
+    ],
+    "reference": "The return deadline is 21 days. The audit window is 48 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-13",
+    "kind": "multi",
+    "query": "Give both the disclosure penalty and the breach reporting deadline.",
+    "gold": [
+     3,
+     5
+    ],
+    "values": [
+     "841",
+     "15"
+    ],
+    "reference": "The disclosure penalty is 841 USD. The breach reporting deadline is 15 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-14",
+    "kind": "multi",
+    "query": "Give both the renewal window and the approval deadline.",
+    "gold": [
+     6,
+     8
+    ],
+    "values": [
+     "68",
+     "93"
+    ],
+    "reference": "The renewal window is 68 days. The approval deadline is 93 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-15",
+    "kind": "unsupported",
+    "query": "What is the parking permit price?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D02-16",
+    "kind": "unsupported",
+    "query": "What is the name of the insurer?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D02-17",
+    "kind": "edge",
+    "query": "What is the confidentiality term for priority cases only?",
+    "gold": [
+     9
+    ],
+    "values": [
+     "17"
+    ],
+    "reference": "For priority cases only, the confidentiality term is 17 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-18",
+    "kind": "edge",
+    "query": "Compare the standard and priority confidentiality term.",
+    "gold": [
+     1,
+     9
+    ],
+    "values": [
+     "33",
+     "17"
+    ],
+    "reference": "The standard confidentiality term is 33 days. For priority cases only, the confidentiality term is 17 days.",
+    "abstain": false
+   },
+   {
+    "id": "D02-19",
+    "kind": "edge",
+    "query": "Under section 10 what is the escalation window?",
+    "gold": [
+     10
+    ],
+    "values": [
+     "39"
+    ],
+    "reference": "The escalation window is 39 days.",
+    "abstain": false
+   }
+  ]
+ },
+ {
+  "name": "Hosting SLA",
+  "split": "dev",
+  "pages": [
+   {
+    "page": 1,
+    "section": 1,
+    "text": "The standard support response time is 36 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "standard",
+      62.00999987125397,
+      137.25,
+      100.91999959945679,
+      150.99
+     ],
+     [
+      "support",
+      103.69999957084656,
+      137.25,
+      137.04999935626984,
+      150.99
+     ],
+     [
+      "response",
+      139.8299993276596,
+      137.25,
+      180.95999908447266,
+      150.99
+     ],
+     [
+      "time",
+      42,
+      153.25,
+      60.889999985694885,
+      166.99
+     ],
+     [
+      "is",
+      63.669999957084656,
+      153.25,
+      70.88999998569489,
+      166.99
+     ],
+     [
+      "36",
+      73.66999995708466,
+      153.25,
+      84.78999984264374,
+      166.99
+     ],
+     [
+      "days.",
+      87.56999981403351,
+      153.25,
+      111.46999967098236,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 2,
+    "section": 2,
+    "text": "The restoration deadline is 24 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "restoration",
+      62.00999987125397,
+      137.25,
+      109.24999964237213,
+      150.99
+     ],
+     [
+      "deadline",
+      112.0299996137619,
+      137.25,
+      149.8299993276596,
+      150.99
+     ],
+     [
+      "is",
+      152.60999929904938,
+      137.25,
+      159.8299993276596,
+      150.99
+     ],
+     [
+      "24",
+      162.60999929904938,
+      137.25,
+      173.72999918460846,
+      150.99
+     ],
+     [
+      "days.",
+      176.50999915599823,
+      137.25,
+      200.40999901294708,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 3,
+    "section": 3,
+    "text": "The monthly fee is 902 USD.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "monthly",
+      62.00999987125397,
+      137.25,
+      97.01999974250793,
+      150.99
+     ],
+     [
+      "fee",
+      99.7999997138977,
+      137.25,
+      113.69999957084656,
+      150.99
+     ],
+     [
+      "is",
+      116.47999954223633,
+      137.25,
+      123.69999957084656,
+      150.99
+     ],
+     [
+      "902",
+      126.47999954223633,
+      137.25,
+      143.15999937057495,
+      150.99
+     ],
+     [
+      "USD.",
+      145.93999934196472,
+      137.25,
+      169.8299993276596,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 4,
+    "section": 4,
+    "text": "The backup retention is 51 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "backup",
+      62.00999987125397,
+      137.25,
+      94.24999964237213,
+      150.99
+     ],
+     [
+      "retention",
+      97.0299996137619,
+      137.25,
+      135.93999934196472,
+      150.99
+     ],
+     [
+      "is",
+      138.7199993133545,
+      137.25,
+      145.93999934196472,
+      150.99
+     ],
+     [
+      "51",
+      148.7199993133545,
+      137.25,
+      159.83999919891357,
+      150.99
+     ],
+     [
+      "days.",
+      162.61999917030334,
+      137.25,
+      186.5199990272522,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 5,
+    "section": 5,
+    "text": "The service credit is 18 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "service",
+      62.00999987125397,
+      137.25,
+      93.67999982833862,
+      150.99
+     ],
+     [
+      "credit",
+      96.4599997997284,
+      137.25,
+      120.90999972820282,
+      150.99
+     ],
+     [
+      "is",
+      123.68999969959259,
+      137.25,
+      130.90999972820282,
+      150.99
+     ],
+     [
+      "18",
+      133.6899996995926,
+      137.25,
+      144.80999958515167,
+      150.99
+     ],
+     [
+      "days.",
+      147.58999955654144,
+      137.25,
+      171.4899994134903,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 6,
+    "section": 6,
+    "text": "The renewal window is 71 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "renewal",
+      62.00999987125397,
+      137.25,
+      97.01999974250793,
+      150.99
+     ],
+     [
+      "window",
+      99.7999997138977,
+      137.25,
+      133.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      135.9199995994568,
+      137.25,
+      143.13999962806702,
+      150.99
+     ],
+     [
+      "71",
+      145.9199995994568,
+      137.25,
+      157.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      159.81999945640564,
+      137.25,
+      183.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 7,
+    "section": 7,
+    "text": "The record retention is 27 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "record",
+      62.00999987125397,
+      137.25,
+      90.34999978542328,
+      150.99
+     ],
+     [
+      "retention",
+      93.12999975681305,
+      137.25,
+      132.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      134.81999945640564,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "27",
+      144.81999945640564,
+      137.25,
+      155.93999934196472,
+      150.99
+     ],
+     [
+      "days.",
+      158.7199993133545,
+      137.25,
+      182.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 8,
+    "section": 8,
+    "text": "The approval deadline is 96 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "approval",
+      62.00999987125397,
+      137.25,
+      100.35999965667725,
+      150.99
+     ],
+     [
+      "deadline",
+      103.13999962806702,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "is",
+      143.7199993133545,
+      137.25,
+      150.93999934196472,
+      150.99
+     ],
+     [
+      "96",
+      153.7199993133545,
+      137.25,
+      164.83999919891357,
+      150.99
+     ],
+     [
+      "days.",
+      167.61999917030334,
+      137.25,
+      191.5199990272522,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 9,
+    "section": 9,
+    "text": "For priority cases only, the support response time is 20 days.",
+    "boxes": [
+     [
+      "For",
+      42,
+      137.25,
+      57.0,
+      150.99
+     ],
+     [
+      "priority",
+      59.77999997138977,
+      137.25,
+      89.77999997138977,
+      150.99
+     ],
+     [
+      "cases",
+      92.55999994277954,
+      137.25,
+      118.67999982833862,
+      150.99
+     ],
+     [
+      "only,",
+      121.4599997997284,
+      137.25,
+      142.57999968528748,
+      150.99
+     ],
+     [
+      "the",
+      42,
+      153.25,
+      55.89999985694885,
+      166.99
+     ],
+     [
+      "support",
+      58.67999982833862,
+      153.25,
+      92.0299996137619,
+      166.99
+     ],
+     [
+      "response",
+      94.80999958515167,
+      153.25,
+      135.93999934196472,
+      166.99
+     ],
+     [
+      "time",
+      138.7199993133545,
+      153.25,
+      157.60999929904938,
+      166.99
+     ],
+     [
+      "is",
+      160.38999927043915,
+      153.25,
+      167.60999929904938,
+      166.99
+     ],
+     [
+      "20",
+      170.38999927043915,
+      153.25,
+      181.50999915599823,
+      166.99
+     ],
+     [
+      "days.",
+      184.289999127388,
+      153.25,
+      208.18999898433685,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 10,
+    "section": 10,
+    "text": "The escalation window is 42 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "escalation",
+      62.00999987125397,
+      137.25,
+      107.0299996137619,
+      150.99
+     ],
+     [
+      "window",
+      109.80999958515167,
+      137.25,
+      143.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      145.92999947071075,
+      137.25,
+      153.14999949932098,
+      150.99
+     ],
+     [
+      "42",
+      155.92999947071075,
+      137.25,
+      167.04999935626984,
+      150.99
+     ],
+     [
+      "days.",
+      169.8299993276596,
+      137.25,
+      193.72999918460846,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   }
+  ],
+  "cases": [
+   {
+    "id": "D03-01",
+    "kind": "direct",
+    "query": "What is the standard support response time?",
+    "gold": [
+     1
+    ],
+    "values": [
+     "36"
+    ],
+    "reference": "The standard support response time is 36 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-02",
+    "kind": "direct",
+    "query": "What is the restoration deadline?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "24"
+    ],
+    "reference": "The restoration deadline is 24 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-03",
+    "kind": "direct",
+    "query": "What is the monthly fee?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "902"
+    ],
+    "reference": "The monthly fee is 902 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D03-04",
+    "kind": "direct",
+    "query": "What is the backup retention?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "51"
+    ],
+    "reference": "The backup retention is 51 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-05",
+    "kind": "paraphrase",
+    "query": "What does this say about the time until recovery?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "24"
+    ],
+    "reference": "The restoration deadline is 24 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-06",
+    "kind": "paraphrase",
+    "query": "What does this say about the recurring cost?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "902"
+    ],
+    "reference": "The monthly fee is 902 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D03-07",
+    "kind": "paraphrase",
+    "query": "What does this say about the how long copies are kept?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "51"
+    ],
+    "reference": "The backup retention is 51 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-08",
+    "kind": "paraphrase",
+    "query": "What does this say about the compensation for downtime?",
+    "gold": [
+     5
+    ],
+    "values": [
+     "18"
+    ],
+    "reference": "The service credit is 18 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-09",
+    "kind": "phrase",
+    "query": "service credit",
+    "gold": [
+     5
+    ],
+    "values": [
+     "18"
+    ],
+    "reference": "The service credit is 18 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-10",
+    "kind": "phrase",
+    "query": "renewal window",
+    "gold": [
+     6
+    ],
+    "values": [
+     "71"
+    ],
+    "reference": "The renewal window is 71 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-11",
+    "kind": "phrase",
+    "query": "record retention",
+    "gold": [
+     7
+    ],
+    "values": [
+     "27"
+    ],
+    "reference": "The record retention is 27 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-12",
+    "kind": "multi",
+    "query": "Give both the restoration deadline and the backup retention.",
+    "gold": [
+     2,
+     4
+    ],
+    "values": [
+     "24",
+     "51"
+    ],
+    "reference": "The restoration deadline is 24 days. The backup retention is 51 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-13",
+    "kind": "multi",
+    "query": "Give both the monthly fee and the service credit.",
+    "gold": [
+     3,
+     5
+    ],
+    "values": [
+     "902",
+     "18"
+    ],
+    "reference": "The monthly fee is 902 USD. The service credit is 18 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-14",
+    "kind": "multi",
+    "query": "Give both the renewal window and the approval deadline.",
+    "gold": [
+     6,
+     8
+    ],
+    "values": [
+     "71",
+     "96"
+    ],
+    "reference": "The renewal window is 71 days. The approval deadline is 96 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-15",
+    "kind": "unsupported",
+    "query": "What is the parking permit price?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D03-16",
+    "kind": "unsupported",
+    "query": "What is the name of the insurer?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D03-17",
+    "kind": "edge",
+    "query": "What is the support response time for priority cases only?",
+    "gold": [
+     9
+    ],
+    "values": [
+     "20"
+    ],
+    "reference": "For priority cases only, the support response time is 20 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-18",
+    "kind": "edge",
+    "query": "Compare the standard and priority support response time.",
+    "gold": [
+     1,
+     9
+    ],
+    "values": [
+     "36",
+     "20"
+    ],
+    "reference": "The standard support response time is 36 days. For priority cases only, the support response time is 20 days.",
+    "abstain": false
+   },
+   {
+    "id": "D03-19",
+    "kind": "edge",
+    "query": "Under section 10 what is the escalation window?",
+    "gold": [
+     10
+    ],
+    "values": [
+     "42"
+    ],
+    "reference": "The escalation window is 42 days.",
+    "abstain": false
+   }
+  ]
+ },
+ {
+  "name": "Candidate resume",
+  "split": "dev",
+  "pages": [
+   {
+    "page": 1,
+    "section": 1,
+    "text": "The standard project duration is 39 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "standard",
+      62.00999987125397,
+      137.25,
+      100.91999959945679,
+      150.99
+     ],
+     [
+      "project",
+      103.69999957084656,
+      137.25,
+      133.70999944210052,
+      150.99
+     ],
+     [
+      "duration",
+      136.4899994134903,
+      137.25,
+      172.61999917030334,
+      150.99
+     ],
+     [
+      "is",
+      175.39999914169312,
+      137.25,
+      182.61999917030334,
+      150.99
+     ],
+     [
+      "39",
+      185.39999914169312,
+      137.25,
+      196.5199990272522,
+      150.99
+     ],
+     [
+      "days.",
+      199.29999899864197,
+      137.25,
+      223.19999885559082,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 2,
+    "section": 2,
+    "text": "The internship length is 27 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "internship",
+      62.00999987125397,
+      137.25,
+      105.35999965667725,
+      150.99
+     ],
+     [
+      "length",
+      108.13999962806702,
+      137.25,
+      135.37999939918518,
+      150.99
+     ],
+     [
+      "is",
+      138.15999937057495,
+      137.25,
+      145.37999939918518,
+      150.99
+     ],
+     [
+      "27",
+      148.15999937057495,
+      137.25,
+      159.27999925613403,
+      150.99
+     ],
+     [
+      "days.",
+      162.0599992275238,
+      137.25,
+      185.95999908447266,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 3,
+    "section": 3,
+    "text": "The managed budget is 963 USD.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "managed",
+      62.00999987125397,
+      137.25,
+      103.69999957084656,
+      150.99
+     ],
+     [
+      "budget",
+      106.47999954223633,
+      137.25,
+      137.0599992275238,
+      150.99
+     ],
+     [
+      "is",
+      139.83999919891357,
+      137.25,
+      147.0599992275238,
+      150.99
+     ],
+     [
+      "963",
+      149.83999919891357,
+      137.25,
+      166.5199990272522,
+      150.99
+     ],
+     [
+      "USD.",
+      169.29999899864197,
+      137.25,
+      193.18999898433685,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 4,
+    "section": 4,
+    "text": "The teaching experience is 54 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "teaching",
+      62.00999987125397,
+      137.25,
+      99.80999958515167,
+      150.99
+     ],
+     [
+      "experience",
+      102.58999955654144,
+      137.25,
+      151.49999928474426,
+      150.99
+     ],
+     [
+      "is",
+      154.27999925613403,
+      137.25,
+      161.49999928474426,
+      150.99
+     ],
+     [
+      "54",
+      164.27999925613403,
+      137.25,
+      175.39999914169312,
+      150.99
+     ],
+     [
+      "days.",
+      178.17999911308289,
+      137.25,
+      202.07999897003174,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 5,
+    "section": 5,
+    "text": "The mentorship time is 21 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "mentorship",
+      62.00999987125397,
+      137.25,
+      111.46999967098236,
+      150.99
+     ],
+     [
+      "time",
+      114.24999964237213,
+      137.25,
+      133.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      135.9199995994568,
+      137.25,
+      143.13999962806702,
+      150.99
+     ],
+     [
+      "21",
+      145.9199995994568,
+      137.25,
+      157.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      159.81999945640564,
+      137.25,
+      183.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 6,
+    "section": 6,
+    "text": "The volunteering time is 74 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "volunteering",
+      62.00999987125397,
+      137.25,
+      116.47999954223633,
+      150.99
+     ],
+     [
+      "time",
+      119.2599995136261,
+      137.25,
+      138.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      140.92999947071075,
+      137.25,
+      148.14999949932098,
+      150.99
+     ],
+     [
+      "74",
+      150.92999947071075,
+      137.25,
+      162.04999935626984,
+      150.99
+     ],
+     [
+      "days.",
+      164.8299993276596,
+      137.25,
+      188.72999918460846,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 7,
+    "section": 7,
+    "text": "The research experience is 30 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "research",
+      62.00999987125397,
+      137.25,
+      100.90999972820282,
+      150.99
+     ],
+     [
+      "experience",
+      103.68999969959259,
+      137.25,
+      152.5999994277954,
+      150.99
+     ],
+     [
+      "is",
+      155.37999939918518,
+      137.25,
+      162.5999994277954,
+      150.99
+     ],
+     [
+      "30",
+      165.37999939918518,
+      137.25,
+      176.49999928474426,
+      150.99
+     ],
+     [
+      "days.",
+      179.27999925613403,
+      137.25,
+      203.17999911308289,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 8,
+    "section": 8,
+    "text": "The certification course is 99 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "certification",
+      62.00999987125397,
+      137.25,
+      112.57999968528748,
+      150.99
+     ],
+     [
+      "course",
+      115.35999965667725,
+      137.25,
+      145.3699995279312,
+      150.99
+     ],
+     [
+      "is",
+      148.14999949932098,
+      137.25,
+      155.3699995279312,
+      150.99
+     ],
+     [
+      "99",
+      158.14999949932098,
+      137.25,
+      169.26999938488007,
+      150.99
+     ],
+     [
+      "days.",
+      172.04999935626984,
+      137.25,
+      195.9499992132187,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 9,
+    "section": 9,
+    "text": "For priority cases only, the project duration is 23 days.",
+    "boxes": [
+     [
+      "For",
+      42,
+      137.25,
+      57.0,
+      150.99
+     ],
+     [
+      "priority",
+      59.77999997138977,
+      137.25,
+      89.77999997138977,
+      150.99
+     ],
+     [
+      "cases",
+      92.55999994277954,
+      137.25,
+      118.67999982833862,
+      150.99
+     ],
+     [
+      "only,",
+      121.4599997997284,
+      137.25,
+      142.57999968528748,
+      150.99
+     ],
+     [
+      "the",
+      42,
+      153.25,
+      55.89999985694885,
+      166.99
+     ],
+     [
+      "project",
+      58.67999982833862,
+      153.25,
+      88.68999969959259,
+      166.99
+     ],
+     [
+      "duration",
+      91.46999967098236,
+      153.25,
+      127.59999942779541,
+      166.99
+     ],
+     [
+      "is",
+      130.37999939918518,
+      153.25,
+      137.5999994277954,
+      166.99
+     ],
+     [
+      "23",
+      140.37999939918518,
+      153.25,
+      151.49999928474426,
+      166.99
+     ],
+     [
+      "days.",
+      154.27999925613403,
+      153.25,
+      178.17999911308289,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 10,
+    "section": 10,
+    "text": "The leadership workshop is 45 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "leadership",
+      62.00999987125397,
+      137.25,
+      108.13999962806702,
+      150.99
+     ],
+     [
+      "workshop",
+      110.91999959945679,
+      137.25,
+      153.70999944210052,
+      150.99
+     ],
+     [
+      "is",
+      156.4899994134903,
+      137.25,
+      163.70999944210052,
+      150.99
+     ],
+     [
+      "45",
+      166.4899994134903,
+      137.25,
+      177.60999929904938,
+      150.99
+     ],
+     [
+      "days.",
+      180.38999927043915,
+      137.25,
+      204.289999127388,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   }
+  ],
+  "cases": [
+   {
+    "id": "D04-01",
+    "kind": "direct",
+    "query": "What is the standard project duration?",
+    "gold": [
+     1
+    ],
+    "values": [
+     "39"
+    ],
+    "reference": "The standard project duration is 39 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-02",
+    "kind": "direct",
+    "query": "What is the internship length?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "27"
+    ],
+    "reference": "The internship length is 27 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-03",
+    "kind": "direct",
+    "query": "What is the managed budget?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "963"
+    ],
+    "reference": "The managed budget is 963 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D04-04",
+    "kind": "direct",
+    "query": "What is the teaching experience?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "54"
+    ],
+    "reference": "The teaching experience is 54 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-05",
+    "kind": "paraphrase",
+    "query": "What does this say about the time as a trainee?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "27"
+    ],
+    "reference": "The internship length is 27 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-06",
+    "kind": "paraphrase",
+    "query": "What does this say about the funds under supervision?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "963"
+    ],
+    "reference": "The managed budget is 963 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D04-07",
+    "kind": "paraphrase",
+    "query": "What does this say about the time spent instructing?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "54"
+    ],
+    "reference": "The teaching experience is 54 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-08",
+    "kind": "paraphrase",
+    "query": "What does this say about the time coaching others?",
+    "gold": [
+     5
+    ],
+    "values": [
+     "21"
+    ],
+    "reference": "The mentorship time is 21 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-09",
+    "kind": "phrase",
+    "query": "mentorship time",
+    "gold": [
+     5
+    ],
+    "values": [
+     "21"
+    ],
+    "reference": "The mentorship time is 21 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-10",
+    "kind": "phrase",
+    "query": "volunteering time",
+    "gold": [
+     6
+    ],
+    "values": [
+     "74"
+    ],
+    "reference": "The volunteering time is 74 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-11",
+    "kind": "phrase",
+    "query": "research experience",
+    "gold": [
+     7
+    ],
+    "values": [
+     "30"
+    ],
+    "reference": "The research experience is 30 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-12",
+    "kind": "multi",
+    "query": "Give both the internship length and the teaching experience.",
+    "gold": [
+     2,
+     4
+    ],
+    "values": [
+     "27",
+     "54"
+    ],
+    "reference": "The internship length is 27 days. The teaching experience is 54 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-13",
+    "kind": "multi",
+    "query": "Give both the managed budget and the mentorship time.",
+    "gold": [
+     3,
+     5
+    ],
+    "values": [
+     "963",
+     "21"
+    ],
+    "reference": "The managed budget is 963 USD. The mentorship time is 21 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-14",
+    "kind": "multi",
+    "query": "Give both the volunteering time and the certification course.",
+    "gold": [
+     6,
+     8
+    ],
+    "values": [
+     "74",
+     "99"
+    ],
+    "reference": "The volunteering time is 74 days. The certification course is 99 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-15",
+    "kind": "unsupported",
+    "query": "What is the parking permit price?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D04-16",
+    "kind": "unsupported",
+    "query": "What is the name of the insurer?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D04-17",
+    "kind": "edge",
+    "query": "What is the project duration for priority cases only?",
+    "gold": [
+     9
+    ],
+    "values": [
+     "23"
+    ],
+    "reference": "For priority cases only, the project duration is 23 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-18",
+    "kind": "edge",
+    "query": "Compare the standard and priority project duration.",
+    "gold": [
+     1,
+     9
+    ],
+    "values": [
+     "39",
+     "23"
+    ],
+    "reference": "The standard project duration is 39 days. For priority cases only, the project duration is 23 days.",
+    "abstain": false
+   },
+   {
+    "id": "D04-19",
+    "kind": "edge",
+    "query": "Under section 10 what is the leadership workshop?",
+    "gold": [
+     10
+    ],
+    "values": [
+     "45"
+    ],
+    "reference": "The leadership workshop is 45 days.",
+    "abstain": false
+   }
+  ]
+ },
+ {
+  "name": "Supply terms",
+  "split": "dev",
+  "pages": [
+   {
+    "page": 1,
+    "section": 1,
+    "text": "The standard delivery deadline is 42 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "standard",
+      62.00999987125397,
+      137.25,
+      100.91999959945679,
+      150.99
+     ],
+     [
+      "delivery",
+      103.69999957084656,
+      137.25,
+      138.14999949932098,
+      150.99
+     ],
+     [
+      "deadline",
+      140.92999947071075,
+      137.25,
+      178.72999918460846,
+      150.99
+     ],
+     [
+      "is",
+      181.50999915599823,
+      137.25,
+      188.72999918460846,
+      150.99
+     ],
+     [
+      "42",
+      191.50999915599823,
+      137.25,
+      202.6299990415573,
+      150.99
+     ],
+     [
+      "days.",
+      205.40999901294708,
+      137.25,
+      229.30999886989594,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 2,
+    "section": 2,
+    "text": "The return period is 30 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "return",
+      62.00999987125397,
+      137.25,
+      88.12999975681305,
+      150.99
+     ],
+     [
+      "period",
+      90.90999972820282,
+      137.25,
+      118.69999957084656,
+      150.99
+     ],
+     [
+      "is",
+      121.47999954223633,
+      137.25,
+      128.69999957084656,
+      150.99
+     ],
+     [
+      "30",
+      131.47999954223633,
+      137.25,
+      142.5999994277954,
+      150.99
+     ],
+     [
+      "days.",
+      145.37999939918518,
+      137.25,
+      169.27999925613403,
+      150.99
+     ]
+    ],
+    "rotation": 90,
+    "scan": false
+   },
+   {
+    "page": 3,
+    "section": 3,
+    "text": "The freight charge is 1024 USD.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "freight",
+      62.00999987125397,
+      137.25,
+      89.7999997138977,
+      150.99
+     ],
+     [
+      "charge",
+      92.57999968528748,
+      137.25,
+      123.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      125.92999947071075,
+      137.25,
+      133.14999949932098,
+      150.99
+     ],
+     [
+      "1024",
+      135.92999947071075,
+      137.25,
+      158.16999924182892,
+      150.99
+     ],
+     [
+      "USD.",
+      160.9499992132187,
+      137.25,
+      184.83999919891357,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 4,
+    "section": 4,
+    "text": "The inspection window is 57 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "inspection",
+      62.00999987125397,
+      137.25,
+      107.0299996137619,
+      150.99
+     ],
+     [
+      "window",
+      109.80999958515167,
+      137.25,
+      143.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      145.92999947071075,
+      137.25,
+      153.14999949932098,
+      150.99
+     ],
+     [
+      "57",
+      155.92999947071075,
+      137.25,
+      167.04999935626984,
+      150.99
+     ],
+     [
+      "days.",
+      169.8299993276596,
+      137.25,
+      193.72999918460846,
+      150.99
+     ]
+    ],
+    "rotation": 90,
+    "scan": false
+   },
+   {
+    "page": 5,
+    "section": 5,
+    "text": "The replacement time is 24 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "replacement",
+      62.00999987125397,
+      137.25,
+      117.0299996137619,
+      150.99
+     ],
+     [
+      "time",
+      119.80999958515167,
+      137.25,
+      138.69999957084656,
+      150.99
+     ],
+     [
+      "is",
+      141.47999954223633,
+      137.25,
+      148.69999957084656,
+      150.99
+     ],
+     [
+      "24",
+      151.47999954223633,
+      137.25,
+      162.5999994277954,
+      150.99
+     ],
+     [
+      "days.",
+      165.37999939918518,
+      137.25,
+      189.27999925613403,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 6,
+    "section": 6,
+    "text": "The renewal window is 77 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "renewal",
+      62.00999987125397,
+      137.25,
+      97.01999974250793,
+      150.99
+     ],
+     [
+      "window",
+      99.7999997138977,
+      137.25,
+      133.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      135.9199995994568,
+      137.25,
+      143.13999962806702,
+      150.99
+     ],
+     [
+      "77",
+      145.9199995994568,
+      137.25,
+      157.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      159.81999945640564,
+      137.25,
+      183.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 90,
+    "scan": false
+   },
+   {
+    "page": 7,
+    "section": 7,
+    "text": "The record retention is 33 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "record",
+      62.00999987125397,
+      137.25,
+      90.34999978542328,
+      150.99
+     ],
+     [
+      "retention",
+      93.12999975681305,
+      137.25,
+      132.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      134.81999945640564,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "33",
+      144.81999945640564,
+      137.25,
+      155.93999934196472,
+      150.99
+     ],
+     [
+      "days.",
+      158.7199993133545,
+      137.25,
+      182.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 8,
+    "section": 8,
+    "text": "The approval deadline is 102 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "approval",
+      62.00999987125397,
+      137.25,
+      100.35999965667725,
+      150.99
+     ],
+     [
+      "deadline",
+      103.13999962806702,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "is",
+      143.7199993133545,
+      137.25,
+      150.93999934196472,
+      150.99
+     ],
+     [
+      "102",
+      153.7199993133545,
+      137.25,
+      170.39999914169312,
+      150.99
+     ],
+     [
+      "days.",
+      173.17999911308289,
+      137.25,
+      197.07999897003174,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 9,
+    "section": 9,
+    "text": "For priority cases only, the delivery deadline is 26 days.",
+    "boxes": [
+     [
+      "For",
+      42,
+      137.25,
+      57.0,
+      150.99
+     ],
+     [
+      "priority",
+      59.77999997138977,
+      137.25,
+      89.77999997138977,
+      150.99
+     ],
+     [
+      "cases",
+      92.55999994277954,
+      137.25,
+      118.67999982833862,
+      150.99
+     ],
+     [
+      "only,",
+      121.4599997997284,
+      137.25,
+      142.57999968528748,
+      150.99
+     ],
+     [
+      "the",
+      42,
+      153.25,
+      55.89999985694885,
+      166.99
+     ],
+     [
+      "delivery",
+      58.67999982833862,
+      153.25,
+      93.12999975681305,
+      166.99
+     ],
+     [
+      "deadline",
+      95.90999972820282,
+      153.25,
+      133.70999944210052,
+      166.99
+     ],
+     [
+      "is",
+      136.4899994134903,
+      153.25,
+      143.70999944210052,
+      166.99
+     ],
+     [
+      "26",
+      146.4899994134903,
+      153.25,
+      157.60999929904938,
+      166.99
+     ],
+     [
+      "days.",
+      160.38999927043915,
+      153.25,
+      184.289999127388,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 10,
+    "section": 10,
+    "text": "The escalation window is 48 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "escalation",
+      62.00999987125397,
+      137.25,
+      107.0299996137619,
+      150.99
+     ],
+     [
+      "window",
+      109.80999958515167,
+      137.25,
+      143.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      145.92999947071075,
+      137.25,
+      153.14999949932098,
+      150.99
+     ],
+     [
+      "48",
+      155.92999947071075,
+      137.25,
+      167.04999935626984,
+      150.99
+     ],
+     [
+      "days.",
+      169.8299993276596,
+      137.25,
+      193.72999918460846,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   }
+  ],
+  "cases": [
+   {
+    "id": "D05-01",
+    "kind": "direct",
+    "query": "What is the standard delivery deadline?",
+    "gold": [
+     1
+    ],
+    "values": [
+     "42"
+    ],
+    "reference": "The standard delivery deadline is 42 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-02",
+    "kind": "direct",
+    "query": "What is the return period?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "30"
+    ],
+    "reference": "The return period is 30 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-03",
+    "kind": "direct",
+    "query": "What is the freight charge?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1024"
+    ],
+    "reference": "The freight charge is 1024 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D05-04",
+    "kind": "direct",
+    "query": "What is the inspection window?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "57"
+    ],
+    "reference": "The inspection window is 57 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-05",
+    "kind": "paraphrase",
+    "query": "What does this say about the time to send products back?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "30"
+    ],
+    "reference": "The return period is 30 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-06",
+    "kind": "paraphrase",
+    "query": "What does this say about the cost of shipping?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1024"
+    ],
+    "reference": "The freight charge is 1024 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D05-07",
+    "kind": "paraphrase",
+    "query": "What does this say about the time to check goods?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "57"
+    ],
+    "reference": "The inspection window is 57 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-08",
+    "kind": "paraphrase",
+    "query": "What does this say about the wait for a substitute?",
+    "gold": [
+     5
+    ],
+    "values": [
+     "24"
+    ],
+    "reference": "The replacement time is 24 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-09",
+    "kind": "phrase",
+    "query": "replacement time",
+    "gold": [
+     5
+    ],
+    "values": [
+     "24"
+    ],
+    "reference": "The replacement time is 24 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-10",
+    "kind": "phrase",
+    "query": "renewal window",
+    "gold": [
+     6
+    ],
+    "values": [
+     "77"
+    ],
+    "reference": "The renewal window is 77 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-11",
+    "kind": "phrase",
+    "query": "record retention",
+    "gold": [
+     7
+    ],
+    "values": [
+     "33"
+    ],
+    "reference": "The record retention is 33 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-12",
+    "kind": "multi",
+    "query": "Give both the return period and the inspection window.",
+    "gold": [
+     2,
+     4
+    ],
+    "values": [
+     "30",
+     "57"
+    ],
+    "reference": "The return period is 30 days. The inspection window is 57 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-13",
+    "kind": "multi",
+    "query": "Give both the freight charge and the replacement time.",
+    "gold": [
+     3,
+     5
+    ],
+    "values": [
+     "1024",
+     "24"
+    ],
+    "reference": "The freight charge is 1024 USD. The replacement time is 24 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-14",
+    "kind": "multi",
+    "query": "Give both the renewal window and the approval deadline.",
+    "gold": [
+     6,
+     8
+    ],
+    "values": [
+     "77",
+     "102"
+    ],
+    "reference": "The renewal window is 77 days. The approval deadline is 102 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-15",
+    "kind": "unsupported",
+    "query": "What is the parking permit price?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D05-16",
+    "kind": "unsupported",
+    "query": "What is the name of the insurer?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D05-17",
+    "kind": "edge",
+    "query": "What is the delivery deadline for priority cases only?",
+    "gold": [
+     9
+    ],
+    "values": [
+     "26"
+    ],
+    "reference": "For priority cases only, the delivery deadline is 26 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-18",
+    "kind": "edge",
+    "query": "Compare the standard and priority delivery deadline.",
+    "gold": [
+     1,
+     9
+    ],
+    "values": [
+     "42",
+     "26"
+    ],
+    "reference": "The standard delivery deadline is 42 days. For priority cases only, the delivery deadline is 26 days.",
+    "abstain": false
+   },
+   {
+    "id": "D05-19",
+    "kind": "edge",
+    "query": "Under section 10 what is the escalation window?",
+    "gold": [
+     10
+    ],
+    "values": [
+     "48"
+    ],
+    "reference": "The escalation window is 48 days.",
+    "abstain": false
+   }
+  ]
+ },
+ {
+  "name": "Office lease",
+  "split": "dev",
+  "pages": [
+   {
+    "page": 1,
+    "section": 1,
+    "text": "The standard vacancy notice is 45 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "standard",
+      62.00999987125397,
+      137.25,
+      100.91999959945679,
+      150.99
+     ],
+     [
+      "vacancy",
+      103.69999957084656,
+      137.25,
+      140.37999939918518,
+      150.99
+     ],
+     [
+      "notice",
+      143.15999937057495,
+      137.25,
+      169.83999919891357,
+      150.99
+     ],
+     [
+      "is",
+      172.61999917030334,
+      137.25,
+      179.83999919891357,
+      150.99
+     ],
+     [
+      "45",
+      182.61999917030334,
+      137.25,
+      193.73999905586243,
+      150.99
+     ],
+     [
+      "days.",
+      196.5199990272522,
+      137.25,
+      220.41999888420105,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 2,
+    "section": 2,
+    "text": "The grace period is 33 days.",
+    "boxes": [
+     [
+      "The",
+      310,
+      137.25,
+      327.2299998998642,
+      150.99
+     ],
+     [
+      "grace",
+      330.00999987125397,
+      137.25,
+      355.01999974250793,
+      150.99
+     ],
+     [
+      "period",
+      357.7999997138977,
+      137.25,
+      385.58999955654144,
+      150.99
+     ],
+     [
+      "is",
+      388.3699995279312,
+      137.25,
+      395.58999955654144,
+      150.99
+     ],
+     [
+      "33",
+      310,
+      153.25,
+      321.1199998855591,
+      166.99
+     ],
+     [
+      "days.",
+      323.89999985694885,
+      153.25,
+      347.7999997138977,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 3,
+    "section": 3,
+    "text": "The monthly rent is 1085 USD.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "monthly",
+      62.00999987125397,
+      137.25,
+      97.01999974250793,
+      150.99
+     ],
+     [
+      "rent",
+      99.7999997138977,
+      137.25,
+      117.0299996137619,
+      150.99
+     ],
+     [
+      "is",
+      119.80999958515167,
+      137.25,
+      127.0299996137619,
+      150.99
+     ],
+     [
+      "1085",
+      129.80999958515167,
+      137.25,
+      152.04999935626984,
+      150.99
+     ],
+     [
+      "USD.",
+      154.8299993276596,
+      137.25,
+      178.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 4,
+    "section": 4,
+    "text": "The repair deadline is 60 days.",
+    "boxes": [
+     [
+      "The",
+      310,
+      137.25,
+      327.2299998998642,
+      150.99
+     ],
+     [
+      "repair",
+      330.00999987125397,
+      137.25,
+      355.5699998140335,
+      150.99
+     ],
+     [
+      "deadline",
+      358.3499997854233,
+      137.25,
+      396.149999499321,
+      150.99
+     ],
+     [
+      "is",
+      398.92999947071075,
+      137.25,
+      406.149999499321,
+      150.99
+     ],
+     [
+      "60",
+      310,
+      153.25,
+      321.1199998855591,
+      166.99
+     ],
+     [
+      "days.",
+      323.89999985694885,
+      153.25,
+      347.7999997138977,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 5,
+    "section": 5,
+    "text": "The deposit release time is 27 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "deposit",
+      62.00999987125397,
+      137.25,
+      94.24999964237213,
+      150.99
+     ],
+     [
+      "release",
+      97.0299996137619,
+      137.25,
+      129.81999945640564,
+      150.99
+     ],
+     [
+      "time",
+      132.5999994277954,
+      137.25,
+      151.4899994134903,
+      150.99
+     ],
+     [
+      "is",
+      154.26999938488007,
+      137.25,
+      161.4899994134903,
+      150.99
+     ],
+     [
+      "27",
+      164.26999938488007,
+      137.25,
+      175.38999927043915,
+      150.99
+     ],
+     [
+      "days.",
+      178.16999924182892,
+      137.25,
+      202.06999909877777,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 6,
+    "section": 6,
+    "text": "The renewal window is 80 days.",
+    "boxes": [
+     [
+      "The",
+      310,
+      137.25,
+      327.2299998998642,
+      150.99
+     ],
+     [
+      "renewal",
+      330.00999987125397,
+      137.25,
+      365.01999974250793,
+      150.99
+     ],
+     [
+      "window",
+      367.7999997138977,
+      137.25,
+      401.139999628067,
+      150.99
+     ],
+     [
+      "is",
+      403.9199995994568,
+      137.25,
+      411.139999628067,
+      150.99
+     ],
+     [
+      "80",
+      310,
+      153.25,
+      321.1199998855591,
+      166.99
+     ],
+     [
+      "days.",
+      323.89999985694885,
+      153.25,
+      347.7999997138977,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 7,
+    "section": 7,
+    "text": "The record retention is 36 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "record",
+      62.00999987125397,
+      137.25,
+      90.34999978542328,
+      150.99
+     ],
+     [
+      "retention",
+      93.12999975681305,
+      137.25,
+      132.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      134.81999945640564,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "36",
+      144.81999945640564,
+      137.25,
+      155.93999934196472,
+      150.99
+     ],
+     [
+      "days.",
+      158.7199993133545,
+      137.25,
+      182.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 8,
+    "section": 8,
+    "text": "The approval deadline is 105 days.",
+    "boxes": [
+     [
+      "The",
+      310,
+      137.25,
+      327.2299998998642,
+      150.99
+     ],
+     [
+      "approval",
+      330.00999987125397,
+      137.25,
+      368.35999965667725,
+      150.99
+     ],
+     [
+      "deadline",
+      371.139999628067,
+      137.25,
+      408.9399993419647,
+      150.99
+     ],
+     [
+      "is",
+      411.7199993133545,
+      137.25,
+      418.9399993419647,
+      150.99
+     ],
+     [
+      "105",
+      310,
+      153.25,
+      326.6799998283386,
+      166.99
+     ],
+     [
+      "days.",
+      329.4599997997284,
+      153.25,
+      353.35999965667725,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 9,
+    "section": 9,
+    "text": "For priority cases only, the vacancy notice is 29 days.",
+    "boxes": [
+     [
+      "For",
+      42,
+      137.25,
+      57.0,
+      150.99
+     ],
+     [
+      "priority",
+      59.77999997138977,
+      137.25,
+      89.77999997138977,
+      150.99
+     ],
+     [
+      "cases",
+      92.55999994277954,
+      137.25,
+      118.67999982833862,
+      150.99
+     ],
+     [
+      "only,",
+      121.4599997997284,
+      137.25,
+      142.57999968528748,
+      150.99
+     ],
+     [
+      "the",
+      42,
+      153.25,
+      55.89999985694885,
+      166.99
+     ],
+     [
+      "vacancy",
+      58.67999982833862,
+      153.25,
+      95.35999965667725,
+      166.99
+     ],
+     [
+      "notice",
+      98.13999962806702,
+      153.25,
+      124.81999945640564,
+      166.99
+     ],
+     [
+      "is",
+      127.59999942779541,
+      153.25,
+      134.81999945640564,
+      166.99
+     ],
+     [
+      "29",
+      137.5999994277954,
+      153.25,
+      148.7199993133545,
+      166.99
+     ],
+     [
+      "days.",
+      151.49999928474426,
+      153.25,
+      175.39999914169312,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 10,
+    "section": 10,
+    "text": "The escalation window is 51 days.",
+    "boxes": [
+     [
+      "The",
+      310,
+      137.25,
+      327.2299998998642,
+      150.99
+     ],
+     [
+      "escalation",
+      330.00999987125397,
+      137.25,
+      375.0299996137619,
+      150.99
+     ],
+     [
+      "window",
+      377.8099995851517,
+      137.25,
+      411.149999499321,
+      150.99
+     ],
+     [
+      "is",
+      413.92999947071075,
+      137.25,
+      421.149999499321,
+      150.99
+     ],
+     [
+      "51",
+      310,
+      153.25,
+      321.1199998855591,
+      166.99
+     ],
+     [
+      "days.",
+      323.89999985694885,
+      153.25,
+      347.7999997138977,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   }
+  ],
+  "cases": [
+   {
+    "id": "D06-01",
+    "kind": "direct",
+    "query": "What is the standard vacancy notice?",
+    "gold": [
+     1
+    ],
+    "values": [
+     "45"
+    ],
+    "reference": "The standard vacancy notice is 45 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-02",
+    "kind": "direct",
+    "query": "What is the grace period?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "33"
+    ],
+    "reference": "The grace period is 33 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-03",
+    "kind": "direct",
+    "query": "What is the monthly rent?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1085"
+    ],
+    "reference": "The monthly rent is 1085 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D06-04",
+    "kind": "direct",
+    "query": "What is the repair deadline?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "60"
+    ],
+    "reference": "The repair deadline is 60 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-05",
+    "kind": "paraphrase",
+    "query": "What does this say about the extra time to pay?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "33"
+    ],
+    "reference": "The grace period is 33 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-06",
+    "kind": "paraphrase",
+    "query": "What does this say about the cost per month?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1085"
+    ],
+    "reference": "The monthly rent is 1085 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D06-07",
+    "kind": "paraphrase",
+    "query": "What does this say about the time to fix defects?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "60"
+    ],
+    "reference": "The repair deadline is 60 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-08",
+    "kind": "paraphrase",
+    "query": "What does this say about the wait for a refund?",
+    "gold": [
+     5
+    ],
+    "values": [
+     "27"
+    ],
+    "reference": "The deposit release time is 27 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-09",
+    "kind": "phrase",
+    "query": "deposit release time",
+    "gold": [
+     5
+    ],
+    "values": [
+     "27"
+    ],
+    "reference": "The deposit release time is 27 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-10",
+    "kind": "phrase",
+    "query": "renewal window",
+    "gold": [
+     6
+    ],
+    "values": [
+     "80"
+    ],
+    "reference": "The renewal window is 80 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-11",
+    "kind": "phrase",
+    "query": "record retention",
+    "gold": [
+     7
+    ],
+    "values": [
+     "36"
+    ],
+    "reference": "The record retention is 36 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-12",
+    "kind": "multi",
+    "query": "Give both the grace period and the repair deadline.",
+    "gold": [
+     2,
+     4
+    ],
+    "values": [
+     "33",
+     "60"
+    ],
+    "reference": "The grace period is 33 days. The repair deadline is 60 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-13",
+    "kind": "multi",
+    "query": "Give both the monthly rent and the deposit release time.",
+    "gold": [
+     3,
+     5
+    ],
+    "values": [
+     "1085",
+     "27"
+    ],
+    "reference": "The monthly rent is 1085 USD. The deposit release time is 27 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-14",
+    "kind": "multi",
+    "query": "Give both the renewal window and the approval deadline.",
+    "gold": [
+     6,
+     8
+    ],
+    "values": [
+     "80",
+     "105"
+    ],
+    "reference": "The renewal window is 80 days. The approval deadline is 105 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-15",
+    "kind": "unsupported",
+    "query": "What is the parking permit price?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D06-16",
+    "kind": "unsupported",
+    "query": "What is the name of the insurer?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D06-17",
+    "kind": "edge",
+    "query": "What is the vacancy notice for priority cases only?",
+    "gold": [
+     9
+    ],
+    "values": [
+     "29"
+    ],
+    "reference": "For priority cases only, the vacancy notice is 29 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-18",
+    "kind": "edge",
+    "query": "Compare the standard and priority vacancy notice.",
+    "gold": [
+     1,
+     9
+    ],
+    "values": [
+     "45",
+     "29"
+    ],
+    "reference": "The standard vacancy notice is 45 days. For priority cases only, the vacancy notice is 29 days.",
+    "abstain": false
+   },
+   {
+    "id": "D06-19",
+    "kind": "edge",
+    "query": "Under section 10 what is the escalation window?",
+    "gold": [
+     10
+    ],
+    "values": [
+     "51"
+    ],
+    "reference": "The escalation window is 51 days.",
+    "abstain": false
+   }
+  ]
+ },
+ {
+  "name": "Support rate schedule",
+  "split": "dev",
+  "pages": [
+   {
+    "page": 1,
+    "section": 1,
+    "text": "The standard onboarding time is 48 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "standard",
+      62.00999987125397,
+      137.25,
+      100.91999959945679,
+      150.99
+     ],
+     [
+      "onboarding",
+      103.69999957084656,
+      137.25,
+      153.72999918460846,
+      150.99
+     ],
+     [
+      "time",
+      156.50999915599823,
+      137.25,
+      175.39999914169312,
+      150.99
+     ],
+     [
+      "is",
+      178.17999911308289,
+      137.25,
+      185.39999914169312,
+      150.99
+     ],
+     [
+      "48",
+      188.17999911308289,
+      137.25,
+      199.29999899864197,
+      150.99
+     ],
+     [
+      "days.",
+      202.07999897003174,
+      137.25,
+      225.9799988269806,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 2,
+    "section": 2,
+    "text": "The cancellation notice is 36 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "cancellation",
+      62.00999987125397,
+      137.25,
+      114.80999958515167,
+      150.99
+     ],
+     [
+      "notice",
+      117.58999955654144,
+      137.25,
+      144.26999938488007,
+      150.99
+     ],
+     [
+      "is",
+      147.04999935626984,
+      137.25,
+      154.26999938488007,
+      150.99
+     ],
+     [
+      "36",
+      157.04999935626984,
+      137.25,
+      168.16999924182892,
+      150.99
+     ],
+     [
+      "days.",
+      170.9499992132187,
+      137.25,
+      194.84999907016754,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 3,
+    "section": 3,
+    "text": "The activation fee is 1146 USD.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "activation",
+      62.00999987125397,
+      137.25,
+      104.24999964237213,
+      150.99
+     ],
+     [
+      "fee",
+      107.0299996137619,
+      137.25,
+      120.92999947071075,
+      150.99
+     ],
+     [
+      "is",
+      123.70999944210052,
+      137.25,
+      130.92999947071075,
+      150.99
+     ],
+     [
+      "1146",
+      133.70999944210052,
+      137.25,
+      155.9499992132187,
+      150.99
+     ],
+     [
+      "USD.",
+      158.72999918460846,
+      137.25,
+      182.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 4,
+    "section": 4,
+    "text": "The log retention is 63 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "log",
+      62.00999987125397,
+      137.25,
+      75.34999978542328,
+      150.99
+     ],
+     [
+      "retention",
+      78.12999975681305,
+      137.25,
+      117.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      119.81999945640564,
+      137.25,
+      127.03999948501587,
+      150.99
+     ],
+     [
+      "63",
+      129.81999945640564,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "days.",
+      143.7199993133545,
+      137.25,
+      167.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 5,
+    "section": 5,
+    "text": "The refund deadline is 30 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "refund",
+      62.00999987125397,
+      137.25,
+      90.35999965667725,
+      150.99
+     ],
+     [
+      "deadline",
+      93.13999962806702,
+      137.25,
+      130.93999934196472,
+      150.99
+     ],
+     [
+      "is",
+      133.7199993133545,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "30",
+      143.7199993133545,
+      137.25,
+      154.83999919891357,
+      150.99
+     ],
+     [
+      "days.",
+      157.61999917030334,
+      137.25,
+      181.5199990272522,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 6,
+    "section": 6,
+    "text": "The renewal window is 83 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "renewal",
+      62.00999987125397,
+      137.25,
+      97.01999974250793,
+      150.99
+     ],
+     [
+      "window",
+      99.7999997138977,
+      137.25,
+      133.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      135.9199995994568,
+      137.25,
+      143.13999962806702,
+      150.99
+     ],
+     [
+      "83",
+      145.9199995994568,
+      137.25,
+      157.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      159.81999945640564,
+      137.25,
+      183.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 7,
+    "section": 7,
+    "text": "The record retention is 39 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "record",
+      62.00999987125397,
+      137.25,
+      90.34999978542328,
+      150.99
+     ],
+     [
+      "retention",
+      93.12999975681305,
+      137.25,
+      132.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      134.81999945640564,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "39",
+      144.81999945640564,
+      137.25,
+      155.93999934196472,
+      150.99
+     ],
+     [
+      "days.",
+      158.7199993133545,
+      137.25,
+      182.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 8,
+    "section": 8,
+    "text": "The approval deadline is 108 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "approval",
+      62.00999987125397,
+      137.25,
+      100.35999965667725,
+      150.99
+     ],
+     [
+      "deadline",
+      103.13999962806702,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "is",
+      143.7199993133545,
+      137.25,
+      150.93999934196472,
+      150.99
+     ],
+     [
+      "108",
+      153.7199993133545,
+      137.25,
+      170.39999914169312,
+      150.99
+     ],
+     [
+      "days.",
+      173.17999911308289,
+      137.25,
+      197.07999897003174,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 9,
+    "section": 9,
+    "text": "For priority cases only, the onboarding time is 32 days.",
+    "boxes": [
+     [
+      "For",
+      42,
+      137.25,
+      57.0,
+      150.99
+     ],
+     [
+      "priority",
+      59.77999997138977,
+      137.25,
+      89.77999997138977,
+      150.99
+     ],
+     [
+      "cases",
+      92.55999994277954,
+      137.25,
+      118.67999982833862,
+      150.99
+     ],
+     [
+      "only,",
+      121.4599997997284,
+      137.25,
+      142.57999968528748,
+      150.99
+     ],
+     [
+      "the",
+      42,
+      153.25,
+      55.89999985694885,
+      166.99
+     ],
+     [
+      "onboarding",
+      58.67999982833862,
+      153.25,
+      108.70999944210052,
+      166.99
+     ],
+     [
+      "time",
+      111.4899994134903,
+      153.25,
+      130.37999939918518,
+      166.99
+     ],
+     [
+      "is",
+      133.15999937057495,
+      153.25,
+      140.37999939918518,
+      166.99
+     ],
+     [
+      "32",
+      143.15999937057495,
+      153.25,
+      154.27999925613403,
+      166.99
+     ],
+     [
+      "days.",
+      157.0599992275238,
+      153.25,
+      180.95999908447266,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 10,
+    "section": 10,
+    "text": "The escalation window is 54 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "escalation",
+      62.00999987125397,
+      137.25,
+      107.0299996137619,
+      150.99
+     ],
+     [
+      "window",
+      109.80999958515167,
+      137.25,
+      143.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      145.92999947071075,
+      137.25,
+      153.14999949932098,
+      150.99
+     ],
+     [
+      "54",
+      155.92999947071075,
+      137.25,
+      167.04999935626984,
+      150.99
+     ],
+     [
+      "days.",
+      169.8299993276596,
+      137.25,
+      193.72999918460846,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   }
+  ],
+  "cases": [
+   {
+    "id": "D07-01",
+    "kind": "direct",
+    "query": "What is the standard onboarding time?",
+    "gold": [
+     1
+    ],
+    "values": [
+     "48"
+    ],
+    "reference": "The standard onboarding time is 48 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-02",
+    "kind": "direct",
+    "query": "What is the cancellation notice?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "36"
+    ],
+    "reference": "The cancellation notice is 36 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-03",
+    "kind": "direct",
+    "query": "What is the activation fee?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1146"
+    ],
+    "reference": "The activation fee is 1146 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D07-04",
+    "kind": "direct",
+    "query": "What is the log retention?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "63"
+    ],
+    "reference": "The log retention is 63 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-05",
+    "kind": "paraphrase",
+    "query": "What does this say about the warning to end service?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "36"
+    ],
+    "reference": "The cancellation notice is 36 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-06",
+    "kind": "paraphrase",
+    "query": "What does this say about the setup cost?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1146"
+    ],
+    "reference": "The activation fee is 1146 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D07-07",
+    "kind": "paraphrase",
+    "query": "What does this say about the how long logs are kept?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "63"
+    ],
+    "reference": "The log retention is 63 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-08",
+    "kind": "paraphrase",
+    "query": "What does this say about the time to repay?",
+    "gold": [
+     5
+    ],
+    "values": [
+     "30"
+    ],
+    "reference": "The refund deadline is 30 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-09",
+    "kind": "phrase",
+    "query": "refund deadline",
+    "gold": [
+     5
+    ],
+    "values": [
+     "30"
+    ],
+    "reference": "The refund deadline is 30 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-10",
+    "kind": "phrase",
+    "query": "renewal window",
+    "gold": [
+     6
+    ],
+    "values": [
+     "83"
+    ],
+    "reference": "The renewal window is 83 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-11",
+    "kind": "phrase",
+    "query": "record retention",
+    "gold": [
+     7
+    ],
+    "values": [
+     "39"
+    ],
+    "reference": "The record retention is 39 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-12",
+    "kind": "multi",
+    "query": "Give both the cancellation notice and the log retention.",
+    "gold": [
+     2,
+     4
+    ],
+    "values": [
+     "36",
+     "63"
+    ],
+    "reference": "The cancellation notice is 36 days. The log retention is 63 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-13",
+    "kind": "multi",
+    "query": "Give both the activation fee and the refund deadline.",
+    "gold": [
+     3,
+     5
+    ],
+    "values": [
+     "1146",
+     "30"
+    ],
+    "reference": "The activation fee is 1146 USD. The refund deadline is 30 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-14",
+    "kind": "multi",
+    "query": "Give both the renewal window and the approval deadline.",
+    "gold": [
+     6,
+     8
+    ],
+    "values": [
+     "83",
+     "108"
+    ],
+    "reference": "The renewal window is 83 days. The approval deadline is 108 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-15",
+    "kind": "unsupported",
+    "query": "What is the parking permit price?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D07-16",
+    "kind": "unsupported",
+    "query": "What is the name of the insurer?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D07-17",
+    "kind": "unsupported",
+    "query": "What is the meal voucher amount?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D07-18",
+    "kind": "edge",
+    "query": "What is the onboarding time for priority cases only?",
+    "gold": [
+     9
+    ],
+    "values": [
+     "32"
+    ],
+    "reference": "For priority cases only, the onboarding time is 32 days.",
+    "abstain": false
+   },
+   {
+    "id": "D07-19",
+    "kind": "edge",
+    "query": "Compare the standard and priority onboarding time.",
+    "gold": [
+     1,
+     9
+    ],
+    "values": [
+     "48",
+     "32"
+    ],
+    "reference": "The standard onboarding time is 48 days. For priority cases only, the onboarding time is 32 days.",
+    "abstain": false
+   }
+  ]
+ },
+ {
+  "name": "Scanned maintenance annex",
+  "split": "dev",
+  "pages": [
+   {
+    "page": 1,
+    "section": 1,
+    "text": "The standard repair time is 51 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "standard",
+      62.00999987125397,
+      137.25,
+      100.91999959945679,
+      150.99
+     ],
+     [
+      "repair",
+      103.69999957084656,
+      137.25,
+      129.2599995136261,
+      150.99
+     ],
+     [
+      "time",
+      132.03999948501587,
+      137.25,
+      150.92999947071075,
+      150.99
+     ],
+     [
+      "is",
+      153.70999944210052,
+      137.25,
+      160.92999947071075,
+      150.99
+     ],
+     [
+      "51",
+      163.70999944210052,
+      137.25,
+      174.8299993276596,
+      150.99
+     ],
+     [
+      "days.",
+      177.60999929904938,
+      137.25,
+      201.50999915599823,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": true
+   },
+   {
+    "page": 2,
+    "section": 2,
+    "text": "The maintenance interval is 39 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "maintenance",
+      62.00999987125397,
+      137.25,
+      119.2599995136261,
+      150.99
+     ],
+     [
+      "interval",
+      122.03999948501587,
+      137.25,
+      154.26999938488007,
+      150.99
+     ],
+     [
+      "is",
+      157.04999935626984,
+      137.25,
+      164.26999938488007,
+      150.99
+     ],
+     [
+      "39",
+      167.04999935626984,
+      137.25,
+      178.16999924182892,
+      150.99
+     ],
+     [
+      "days.",
+      180.9499992132187,
+      137.25,
+      204.84999907016754,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 3,
+    "section": 3,
+    "text": "The parts allowance is 1207 USD.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "parts",
+      62.00999987125397,
+      137.25,
+      84.23999977111816,
+      150.99
+     ],
+     [
+      "allowance",
+      87.01999974250793,
+      137.25,
+      131.47999954223633,
+      150.99
+     ],
+     [
+      "is",
+      134.2599995136261,
+      137.25,
+      141.47999954223633,
+      150.99
+     ],
+     [
+      "1207",
+      144.2599995136261,
+      137.25,
+      166.49999928474426,
+      150.99
+     ],
+     [
+      "USD.",
+      169.27999925613403,
+      137.25,
+      193.16999924182892,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": true
+   },
+   {
+    "page": 4,
+    "section": 4,
+    "text": "The warranty period is 66 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "warranty",
+      62.00999987125397,
+      137.25,
+      100.34999978542328,
+      150.99
+     ],
+     [
+      "period",
+      103.12999975681305,
+      137.25,
+      130.9199995994568,
+      150.99
+     ],
+     [
+      "is",
+      133.69999957084656,
+      137.25,
+      140.9199995994568,
+      150.99
+     ],
+     [
+      "66",
+      143.69999957084656,
+      137.25,
+      154.81999945640564,
+      150.99
+     ],
+     [
+      "days.",
+      157.5999994277954,
+      137.25,
+      181.49999928474426,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 5,
+    "section": 5,
+    "text": "The response deadline is 33 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "response",
+      62.00999987125397,
+      137.25,
+      103.13999962806702,
+      150.99
+     ],
+     [
+      "deadline",
+      105.91999959945679,
+      137.25,
+      143.7199993133545,
+      150.99
+     ],
+     [
+      "is",
+      146.49999928474426,
+      137.25,
+      153.7199993133545,
+      150.99
+     ],
+     [
+      "33",
+      156.49999928474426,
+      137.25,
+      167.61999917030334,
+      150.99
+     ],
+     [
+      "days.",
+      170.39999914169312,
+      137.25,
+      194.29999899864197,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": true
+   },
+   {
+    "page": 6,
+    "section": 6,
+    "text": "The renewal window is 86 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "renewal",
+      62.00999987125397,
+      137.25,
+      97.01999974250793,
+      150.99
+     ],
+     [
+      "window",
+      99.7999997138977,
+      137.25,
+      133.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      135.9199995994568,
+      137.25,
+      143.13999962806702,
+      150.99
+     ],
+     [
+      "86",
+      145.9199995994568,
+      137.25,
+      157.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      159.81999945640564,
+      137.25,
+      183.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 7,
+    "section": 7,
+    "text": "The record retention is 42 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "record",
+      62.00999987125397,
+      137.25,
+      90.34999978542328,
+      150.99
+     ],
+     [
+      "retention",
+      93.12999975681305,
+      137.25,
+      132.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      134.81999945640564,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "42",
+      144.81999945640564,
+      137.25,
+      155.93999934196472,
+      150.99
+     ],
+     [
+      "days.",
+      158.7199993133545,
+      137.25,
+      182.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 8,
+    "section": 8,
+    "text": "The approval deadline is 111 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "approval",
+      62.00999987125397,
+      137.25,
+      100.35999965667725,
+      150.99
+     ],
+     [
+      "deadline",
+      103.13999962806702,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "is",
+      143.7199993133545,
+      137.25,
+      150.93999934196472,
+      150.99
+     ],
+     [
+      "111",
+      153.7199993133545,
+      137.25,
+      170.39999914169312,
+      150.99
+     ],
+     [
+      "days.",
+      173.17999911308289,
+      137.25,
+      197.07999897003174,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 9,
+    "section": 9,
+    "text": "For priority cases only, the repair time is 35 days.",
+    "boxes": [
+     [
+      "For",
+      42,
+      137.25,
+      57.0,
+      150.99
+     ],
+     [
+      "priority",
+      59.77999997138977,
+      137.25,
+      89.77999997138977,
+      150.99
+     ],
+     [
+      "cases",
+      92.55999994277954,
+      137.25,
+      118.67999982833862,
+      150.99
+     ],
+     [
+      "only,",
+      121.4599997997284,
+      137.25,
+      142.57999968528748,
+      150.99
+     ],
+     [
+      "the",
+      42,
+      153.25,
+      55.89999985694885,
+      166.99
+     ],
+     [
+      "repair",
+      58.67999982833862,
+      153.25,
+      84.23999977111816,
+      166.99
+     ],
+     [
+      "time",
+      87.01999974250793,
+      153.25,
+      105.90999972820282,
+      166.99
+     ],
+     [
+      "is",
+      108.68999969959259,
+      153.25,
+      115.90999972820282,
+      166.99
+     ],
+     [
+      "35",
+      118.68999969959259,
+      153.25,
+      129.80999958515167,
+      166.99
+     ],
+     [
+      "days.",
+      132.58999955654144,
+      153.25,
+      156.4899994134903,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": true
+   },
+   {
+    "page": 10,
+    "section": 10,
+    "text": "The escalation window is 57 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "escalation",
+      62.00999987125397,
+      137.25,
+      107.0299996137619,
+      150.99
+     ],
+     [
+      "window",
+      109.80999958515167,
+      137.25,
+      143.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      145.92999947071075,
+      137.25,
+      153.14999949932098,
+      150.99
+     ],
+     [
+      "57",
+      155.92999947071075,
+      137.25,
+      167.04999935626984,
+      150.99
+     ],
+     [
+      "days.",
+      169.8299993276596,
+      137.25,
+      193.72999918460846,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   }
+  ],
+  "cases": [
+   {
+    "id": "D08-01",
+    "kind": "direct",
+    "query": "What is the standard repair time?",
+    "gold": [
+     1
+    ],
+    "values": [
+     "51"
+    ],
+    "reference": "The standard repair time is 51 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-02",
+    "kind": "direct",
+    "query": "What is the maintenance interval?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "39"
+    ],
+    "reference": "The maintenance interval is 39 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-03",
+    "kind": "direct",
+    "query": "What is the parts allowance?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1207"
+    ],
+    "reference": "The parts allowance is 1207 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D08-04",
+    "kind": "direct",
+    "query": "What is the warranty period?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "66"
+    ],
+    "reference": "The warranty period is 66 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-05",
+    "kind": "paraphrase",
+    "query": "What does this say about the gap between visits?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "39"
+    ],
+    "reference": "The maintenance interval is 39 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-06",
+    "kind": "paraphrase",
+    "query": "What does this say about the budget for components?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1207"
+    ],
+    "reference": "The parts allowance is 1207 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D08-07",
+    "kind": "paraphrase",
+    "query": "What does this say about the duration of cover?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "66"
+    ],
+    "reference": "The warranty period is 66 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-08",
+    "kind": "paraphrase",
+    "query": "What does this say about the wait for contact?",
+    "gold": [
+     5
+    ],
+    "values": [
+     "33"
+    ],
+    "reference": "The response deadline is 33 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-09",
+    "kind": "phrase",
+    "query": "response deadline",
+    "gold": [
+     5
+    ],
+    "values": [
+     "33"
+    ],
+    "reference": "The response deadline is 33 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-10",
+    "kind": "phrase",
+    "query": "renewal window",
+    "gold": [
+     6
+    ],
+    "values": [
+     "86"
+    ],
+    "reference": "The renewal window is 86 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-11",
+    "kind": "phrase",
+    "query": "record retention",
+    "gold": [
+     7
+    ],
+    "values": [
+     "42"
+    ],
+    "reference": "The record retention is 42 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-12",
+    "kind": "multi",
+    "query": "Give both the maintenance interval and the warranty period.",
+    "gold": [
+     2,
+     4
+    ],
+    "values": [
+     "39",
+     "66"
+    ],
+    "reference": "The maintenance interval is 39 days. The warranty period is 66 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-13",
+    "kind": "multi",
+    "query": "Give both the parts allowance and the response deadline.",
+    "gold": [
+     3,
+     5
+    ],
+    "values": [
+     "1207",
+     "33"
+    ],
+    "reference": "The parts allowance is 1207 USD. The response deadline is 33 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-14",
+    "kind": "multi",
+    "query": "Give both the renewal window and the approval deadline.",
+    "gold": [
+     6,
+     8
+    ],
+    "values": [
+     "86",
+     "111"
+    ],
+    "reference": "The renewal window is 86 days. The approval deadline is 111 days.",
+    "abstain": false
+   },
+   {
+    "id": "D08-15",
+    "kind": "unsupported",
+    "query": "What is the parking permit price?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D08-16",
+    "kind": "unsupported",
+    "query": "What is the name of the insurer?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D08-17",
+    "kind": "edge",
+    "query": "What is the repair time for priority cases only?",
+    "gold": [
+     9
+    ],
+    "values": [
+     "35"
+    ],
+    "reference": "For priority cases only, the repair time is 35 days.",
+    "abstain": false
+   }
+  ]
+ },
+ {
+  "name": "Training contract",
+  "split": "holdout",
+  "pages": [
+   {
+    "page": 1,
+    "section": 1,
+    "text": "The standard course duration is 54 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "standard",
+      62.00999987125397,
+      137.25,
+      100.91999959945679,
+      150.99
+     ],
+     [
+      "course",
+      103.69999957084656,
+      137.25,
+      133.70999944210052,
+      150.99
+     ],
+     [
+      "duration",
+      136.4899994134903,
+      137.25,
+      172.61999917030334,
+      150.99
+     ],
+     [
+      "is",
+      175.39999914169312,
+      137.25,
+      182.61999917030334,
+      150.99
+     ],
+     [
+      "54",
+      185.39999914169312,
+      137.25,
+      196.5199990272522,
+      150.99
+     ],
+     [
+      "days.",
+      199.29999899864197,
+      137.25,
+      223.19999885559082,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 2,
+    "section": 2,
+    "text": "The withdrawal notice is 42 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "withdrawal",
+      62.00999987125397,
+      137.25,
+      109.23999977111816,
+      150.99
+     ],
+     [
+      "notice",
+      112.01999974250793,
+      137.25,
+      138.69999957084656,
+      150.99
+     ],
+     [
+      "is",
+      141.47999954223633,
+      137.25,
+      148.69999957084656,
+      150.99
+     ],
+     [
+      "42",
+      151.47999954223633,
+      137.25,
+      162.5999994277954,
+      150.99
+     ],
+     [
+      "days.",
+      165.37999939918518,
+      137.25,
+      189.27999925613403,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 3,
+    "section": 3,
+    "text": "The tuition fee is 1268 USD.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "tuition",
+      62.00999987125397,
+      137.25,
+      88.68999969959259,
+      150.99
+     ],
+     [
+      "fee",
+      91.46999967098236,
+      137.25,
+      105.36999952793121,
+      150.99
+     ],
+     [
+      "is",
+      108.14999949932098,
+      137.25,
+      115.36999952793121,
+      150.99
+     ],
+     [
+      "1268",
+      118.14999949932098,
+      137.25,
+      140.38999927043915,
+      150.99
+     ],
+     [
+      "USD.",
+      143.16999924182892,
+      137.25,
+      167.0599992275238,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 4,
+    "section": 4,
+    "text": "The access period is 69 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "access",
+      62.00999987125397,
+      137.25,
+      93.12999975681305,
+      150.99
+     ],
+     [
+      "period",
+      95.90999972820282,
+      137.25,
+      123.69999957084656,
+      150.99
+     ],
+     [
+      "is",
+      126.47999954223633,
+      137.25,
+      133.69999957084656,
+      150.99
+     ],
+     [
+      "69",
+      136.47999954223633,
+      137.25,
+      147.5999994277954,
+      150.99
+     ],
+     [
+      "days.",
+      150.37999939918518,
+      137.25,
+      174.27999925613403,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 5,
+    "section": 5,
+    "text": "The refund period is 36 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "refund",
+      62.00999987125397,
+      137.25,
+      90.35999965667725,
+      150.99
+     ],
+     [
+      "period",
+      93.13999962806702,
+      137.25,
+      120.92999947071075,
+      150.99
+     ],
+     [
+      "is",
+      123.70999944210052,
+      137.25,
+      130.92999947071075,
+      150.99
+     ],
+     [
+      "36",
+      133.70999944210052,
+      137.25,
+      144.8299993276596,
+      150.99
+     ],
+     [
+      "days.",
+      147.60999929904938,
+      137.25,
+      171.50999915599823,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 6,
+    "section": 6,
+    "text": "The renewal window is 89 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "renewal",
+      62.00999987125397,
+      137.25,
+      97.01999974250793,
+      150.99
+     ],
+     [
+      "window",
+      99.7999997138977,
+      137.25,
+      133.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      135.9199995994568,
+      137.25,
+      143.13999962806702,
+      150.99
+     ],
+     [
+      "89",
+      145.9199995994568,
+      137.25,
+      157.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      159.81999945640564,
+      137.25,
+      183.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 7,
+    "section": 7,
+    "text": "The record retention is 45 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "record",
+      62.00999987125397,
+      137.25,
+      90.34999978542328,
+      150.99
+     ],
+     [
+      "retention",
+      93.12999975681305,
+      137.25,
+      132.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      134.81999945640564,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "45",
+      144.81999945640564,
+      137.25,
+      155.93999934196472,
+      150.99
+     ],
+     [
+      "days.",
+      158.7199993133545,
+      137.25,
+      182.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 8,
+    "section": 8,
+    "text": "The approval deadline is 114 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "approval",
+      62.00999987125397,
+      137.25,
+      100.35999965667725,
+      150.99
+     ],
+     [
+      "deadline",
+      103.13999962806702,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "is",
+      143.7199993133545,
+      137.25,
+      150.93999934196472,
+      150.99
+     ],
+     [
+      "114",
+      153.7199993133545,
+      137.25,
+      170.39999914169312,
+      150.99
+     ],
+     [
+      "days.",
+      173.17999911308289,
+      137.25,
+      197.07999897003174,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 9,
+    "section": 9,
+    "text": "For priority cases only, the course duration is 38 days.",
+    "boxes": [
+     [
+      "For",
+      42,
+      137.25,
+      57.0,
+      150.99
+     ],
+     [
+      "priority",
+      59.77999997138977,
+      137.25,
+      89.77999997138977,
+      150.99
+     ],
+     [
+      "cases",
+      92.55999994277954,
+      137.25,
+      118.67999982833862,
+      150.99
+     ],
+     [
+      "only,",
+      121.4599997997284,
+      137.25,
+      142.57999968528748,
+      150.99
+     ],
+     [
+      "the",
+      42,
+      153.25,
+      55.89999985694885,
+      166.99
+     ],
+     [
+      "course",
+      58.67999982833862,
+      153.25,
+      88.68999969959259,
+      166.99
+     ],
+     [
+      "duration",
+      91.46999967098236,
+      153.25,
+      127.59999942779541,
+      166.99
+     ],
+     [
+      "is",
+      130.37999939918518,
+      153.25,
+      137.5999994277954,
+      166.99
+     ],
+     [
+      "38",
+      140.37999939918518,
+      153.25,
+      151.49999928474426,
+      166.99
+     ],
+     [
+      "days.",
+      154.27999925613403,
+      153.25,
+      178.17999911308289,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 10,
+    "section": 10,
+    "text": "The escalation window is 60 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "escalation",
+      62.00999987125397,
+      137.25,
+      107.0299996137619,
+      150.99
+     ],
+     [
+      "window",
+      109.80999958515167,
+      137.25,
+      143.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      145.92999947071075,
+      137.25,
+      153.14999949932098,
+      150.99
+     ],
+     [
+      "60",
+      155.92999947071075,
+      137.25,
+      167.04999935626984,
+      150.99
+     ],
+     [
+      "days.",
+      169.8299993276596,
+      137.25,
+      193.72999918460846,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   }
+  ],
+  "cases": [
+   {
+    "id": "D09-01",
+    "kind": "direct",
+    "query": "What is the standard course duration?",
+    "gold": [
+     1
+    ],
+    "values": [
+     "54"
+    ],
+    "reference": "The standard course duration is 54 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-02",
+    "kind": "direct",
+    "query": "What is the withdrawal notice?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "42"
+    ],
+    "reference": "The withdrawal notice is 42 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-03",
+    "kind": "direct",
+    "query": "What is the tuition fee?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1268"
+    ],
+    "reference": "The tuition fee is 1268 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D09-04",
+    "kind": "direct",
+    "query": "What is the access period?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "69"
+    ],
+    "reference": "The access period is 69 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-05",
+    "kind": "paraphrase",
+    "query": "What does this say about the warning before leaving?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "42"
+    ],
+    "reference": "The withdrawal notice is 42 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-06",
+    "kind": "paraphrase",
+    "query": "What does this say about the cost of instruction?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1268"
+    ],
+    "reference": "The tuition fee is 1268 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D09-07",
+    "kind": "paraphrase",
+    "query": "What does this say about the time to view lessons?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "69"
+    ],
+    "reference": "The access period is 69 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-08",
+    "kind": "paraphrase",
+    "query": "What does this say about the time to repay students?",
+    "gold": [
+     5
+    ],
+    "values": [
+     "36"
+    ],
+    "reference": "The refund period is 36 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-09",
+    "kind": "phrase",
+    "query": "refund period",
+    "gold": [
+     5
+    ],
+    "values": [
+     "36"
+    ],
+    "reference": "The refund period is 36 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-10",
+    "kind": "phrase",
+    "query": "renewal window",
+    "gold": [
+     6
+    ],
+    "values": [
+     "89"
+    ],
+    "reference": "The renewal window is 89 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-11",
+    "kind": "phrase",
+    "query": "record retention",
+    "gold": [
+     7
+    ],
+    "values": [
+     "45"
+    ],
+    "reference": "The record retention is 45 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-12",
+    "kind": "multi",
+    "query": "Give both the withdrawal notice and the access period.",
+    "gold": [
+     2,
+     4
+    ],
+    "values": [
+     "42",
+     "69"
+    ],
+    "reference": "The withdrawal notice is 42 days. The access period is 69 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-13",
+    "kind": "multi",
+    "query": "Give both the tuition fee and the refund period.",
+    "gold": [
+     3,
+     5
+    ],
+    "values": [
+     "1268",
+     "36"
+    ],
+    "reference": "The tuition fee is 1268 USD. The refund period is 36 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-14",
+    "kind": "multi",
+    "query": "Give both the renewal window and the approval deadline.",
+    "gold": [
+     6,
+     8
+    ],
+    "values": [
+     "89",
+     "114"
+    ],
+    "reference": "The renewal window is 89 days. The approval deadline is 114 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-15",
+    "kind": "unsupported",
+    "query": "What is the parking permit price?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D09-16",
+    "kind": "unsupported",
+    "query": "What is the name of the insurer?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D09-17",
+    "kind": "unsupported",
+    "query": "What is the meal voucher amount?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D09-18",
+    "kind": "unsupported",
+    "query": "What is the patent registration date?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D09-19",
+    "kind": "edge",
+    "query": "What is the course duration for priority cases only?",
+    "gold": [
+     9
+    ],
+    "values": [
+     "38"
+    ],
+    "reference": "For priority cases only, the course duration is 38 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-20",
+    "kind": "edge",
+    "query": "Compare the standard and priority course duration.",
+    "gold": [
+     1,
+     9
+    ],
+    "values": [
+     "54",
+     "38"
+    ],
+    "reference": "The standard course duration is 54 days. For priority cases only, the course duration is 38 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-21",
+    "kind": "edge",
+    "query": "Under section 10 what is the escalation window?",
+    "gold": [
+     10
+    ],
+    "values": [
+     "60"
+    ],
+    "reference": "The escalation window is 60 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-22",
+    "kind": "edge",
+    "query": "Which value applies under section 2 for withdrawal notice?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "42"
+    ],
+    "reference": "The withdrawal notice is 42 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-23",
+    "kind": "edge",
+    "query": "Which value applies under section 3 for tuition fee?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1268"
+    ],
+    "reference": "The tuition fee is 1268 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D09-24",
+    "kind": "edge",
+    "query": "Which value applies under section 4 for access period?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "69"
+    ],
+    "reference": "The access period is 69 days.",
+    "abstain": false
+   },
+   {
+    "id": "D09-25",
+    "kind": "edge",
+    "query": "Which value applies under section 6 for renewal window?",
+    "gold": [
+     6
+    ],
+    "values": [
+     "89"
+    ],
+    "reference": "The renewal window is 89 days.",
+    "abstain": false
+   }
+  ]
+ },
+ {
+  "name": "Logistics schedule",
+  "split": "holdout",
+  "pages": [
+   {
+    "page": 1,
+    "section": 1,
+    "text": "The standard dispatch time is 57 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "standard",
+      62.00999987125397,
+      137.25,
+      100.91999959945679,
+      150.99
+     ],
+     [
+      "dispatch",
+      103.69999957084656,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "time",
+      143.7199993133545,
+      137.25,
+      162.60999929904938,
+      150.99
+     ],
+     [
+      "is",
+      165.38999927043915,
+      137.25,
+      172.60999929904938,
+      150.99
+     ],
+     [
+      "57",
+      175.38999927043915,
+      137.25,
+      186.50999915599823,
+      150.99
+     ],
+     [
+      "days.",
+      189.289999127388,
+      137.25,
+      213.18999898433685,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 2,
+    "section": 2,
+    "text": "The storage term is 45 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "storage",
+      62.00999987125397,
+      137.25,
+      95.35999965667725,
+      150.99
+     ],
+     [
+      "term",
+      98.13999962806702,
+      137.25,
+      118.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      120.91999959945679,
+      137.25,
+      128.13999962806702,
+      150.99
+     ],
+     [
+      "45",
+      130.9199995994568,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      144.81999945640564,
+      137.25,
+      168.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 3,
+    "section": 3,
+    "text": "The handling fee is 1329 USD.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "handling",
+      62.00999987125397,
+      137.25,
+      99.80999958515167,
+      150.99
+     ],
+     [
+      "fee",
+      102.58999955654144,
+      137.25,
+      116.4899994134903,
+      150.99
+     ],
+     [
+      "is",
+      119.26999938488007,
+      137.25,
+      126.4899994134903,
+      150.99
+     ],
+     [
+      "1329",
+      129.26999938488007,
+      137.25,
+      151.50999915599823,
+      150.99
+     ],
+     [
+      "USD.",
+      154.289999127388,
+      137.25,
+      178.17999911308289,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 4,
+    "section": 4,
+    "text": "The claim window is 72 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "claim",
+      62.00999987125397,
+      137.25,
+      85.33999991416931,
+      150.99
+     ],
+     [
+      "window",
+      88.11999988555908,
+      137.25,
+      121.4599997997284,
+      150.99
+     ],
+     [
+      "is",
+      124.23999977111816,
+      137.25,
+      131.4599997997284,
+      150.99
+     ],
+     [
+      "72",
+      134.23999977111816,
+      137.25,
+      145.35999965667725,
+      150.99
+     ],
+     [
+      "days.",
+      148.13999962806702,
+      137.25,
+      172.03999948501587,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 5,
+    "section": 5,
+    "text": "The reimbursement period is 39 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "reimbursement",
+      62.00999987125397,
+      137.25,
+      128.6899996995926,
+      150.99
+     ],
+     [
+      "period",
+      131.46999967098236,
+      137.25,
+      159.2599995136261,
+      150.99
+     ],
+     [
+      "is",
+      162.03999948501587,
+      137.25,
+      169.2599995136261,
+      150.99
+     ],
+     [
+      "39",
+      172.03999948501587,
+      137.25,
+      183.15999937057495,
+      150.99
+     ],
+     [
+      "days.",
+      185.93999934196472,
+      137.25,
+      209.83999919891357,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 6,
+    "section": 6,
+    "text": "The renewal window is 92 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "renewal",
+      62.00999987125397,
+      137.25,
+      97.01999974250793,
+      150.99
+     ],
+     [
+      "window",
+      99.7999997138977,
+      137.25,
+      133.13999962806702,
+      150.99
+     ],
+     [
+      "is",
+      135.9199995994568,
+      137.25,
+      143.13999962806702,
+      150.99
+     ],
+     [
+      "92",
+      145.9199995994568,
+      137.25,
+      157.03999948501587,
+      150.99
+     ],
+     [
+      "days.",
+      159.81999945640564,
+      137.25,
+      183.7199993133545,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 7,
+    "section": 7,
+    "text": "The record retention is 48 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "record",
+      62.00999987125397,
+      137.25,
+      90.34999978542328,
+      150.99
+     ],
+     [
+      "retention",
+      93.12999975681305,
+      137.25,
+      132.03999948501587,
+      150.99
+     ],
+     [
+      "is",
+      134.81999945640564,
+      137.25,
+      142.03999948501587,
+      150.99
+     ],
+     [
+      "48",
+      144.81999945640564,
+      137.25,
+      155.93999934196472,
+      150.99
+     ],
+     [
+      "days.",
+      158.7199993133545,
+      137.25,
+      182.61999917030334,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 8,
+    "section": 8,
+    "text": "The approval deadline is 117 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "approval",
+      62.00999987125397,
+      137.25,
+      100.35999965667725,
+      150.99
+     ],
+     [
+      "deadline",
+      103.13999962806702,
+      137.25,
+      140.93999934196472,
+      150.99
+     ],
+     [
+      "is",
+      143.7199993133545,
+      137.25,
+      150.93999934196472,
+      150.99
+     ],
+     [
+      "117",
+      153.7199993133545,
+      137.25,
+      170.39999914169312,
+      150.99
+     ],
+     [
+      "days.",
+      173.17999911308289,
+      137.25,
+      197.07999897003174,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 9,
+    "section": 9,
+    "text": "For priority cases only, the dispatch time is 41 days.",
+    "boxes": [
+     [
+      "For",
+      42,
+      137.25,
+      57.0,
+      150.99
+     ],
+     [
+      "priority",
+      59.77999997138977,
+      137.25,
+      89.77999997138977,
+      150.99
+     ],
+     [
+      "cases",
+      92.55999994277954,
+      137.25,
+      118.67999982833862,
+      150.99
+     ],
+     [
+      "only,",
+      121.4599997997284,
+      137.25,
+      142.57999968528748,
+      150.99
+     ],
+     [
+      "the",
+      42,
+      153.25,
+      55.89999985694885,
+      166.99
+     ],
+     [
+      "dispatch",
+      58.67999982833862,
+      153.25,
+      95.91999959945679,
+      166.99
+     ],
+     [
+      "time",
+      98.69999957084656,
+      153.25,
+      117.58999955654144,
+      166.99
+     ],
+     [
+      "is",
+      120.36999952793121,
+      153.25,
+      127.58999955654144,
+      166.99
+     ],
+     [
+      "41",
+      130.3699995279312,
+      153.25,
+      141.4899994134903,
+      166.99
+     ],
+     [
+      "days.",
+      144.26999938488007,
+      153.25,
+      168.16999924182892,
+      166.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   },
+   {
+    "page": 10,
+    "section": 10,
+    "text": "The escalation window is 63 days.",
+    "boxes": [
+     [
+      "The",
+      42,
+      137.25,
+      59.2299998998642,
+      150.99
+     ],
+     [
+      "escalation",
+      62.00999987125397,
+      137.25,
+      107.0299996137619,
+      150.99
+     ],
+     [
+      "window",
+      109.80999958515167,
+      137.25,
+      143.14999949932098,
+      150.99
+     ],
+     [
+      "is",
+      145.92999947071075,
+      137.25,
+      153.14999949932098,
+      150.99
+     ],
+     [
+      "63",
+      155.92999947071075,
+      137.25,
+      167.04999935626984,
+      150.99
+     ],
+     [
+      "days.",
+      169.8299993276596,
+      137.25,
+      193.72999918460846,
+      150.99
+     ]
+    ],
+    "rotation": 0,
+    "scan": false
+   }
+  ],
+  "cases": [
+   {
+    "id": "D10-01",
+    "kind": "direct",
+    "query": "What is the standard dispatch time?",
+    "gold": [
+     1
+    ],
+    "values": [
+     "57"
+    ],
+    "reference": "The standard dispatch time is 57 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-02",
+    "kind": "direct",
+    "query": "What is the storage term?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "45"
+    ],
+    "reference": "The storage term is 45 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-03",
+    "kind": "direct",
+    "query": "What is the handling fee?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1329"
+    ],
+    "reference": "The handling fee is 1329 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D10-04",
+    "kind": "direct",
+    "query": "What is the claim window?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "72"
+    ],
+    "reference": "The claim window is 72 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-05",
+    "kind": "paraphrase",
+    "query": "What does this say about the how long stock is kept?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "45"
+    ],
+    "reference": "The storage term is 45 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-06",
+    "kind": "paraphrase",
+    "query": "What does this say about the cost of handling?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1329"
+    ],
+    "reference": "The handling fee is 1329 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D10-07",
+    "kind": "paraphrase",
+    "query": "What does this say about the time to complain?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "72"
+    ],
+    "reference": "The claim window is 72 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-08",
+    "kind": "paraphrase",
+    "query": "What does this say about the time to receive payment?",
+    "gold": [
+     5
+    ],
+    "values": [
+     "39"
+    ],
+    "reference": "The reimbursement period is 39 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-09",
+    "kind": "phrase",
+    "query": "reimbursement period",
+    "gold": [
+     5
+    ],
+    "values": [
+     "39"
+    ],
+    "reference": "The reimbursement period is 39 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-10",
+    "kind": "phrase",
+    "query": "renewal window",
+    "gold": [
+     6
+    ],
+    "values": [
+     "92"
+    ],
+    "reference": "The renewal window is 92 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-11",
+    "kind": "phrase",
+    "query": "record retention",
+    "gold": [
+     7
+    ],
+    "values": [
+     "48"
+    ],
+    "reference": "The record retention is 48 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-12",
+    "kind": "multi",
+    "query": "Give both the storage term and the claim window.",
+    "gold": [
+     2,
+     4
+    ],
+    "values": [
+     "45",
+     "72"
+    ],
+    "reference": "The storage term is 45 days. The claim window is 72 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-13",
+    "kind": "multi",
+    "query": "Give both the handling fee and the reimbursement period.",
+    "gold": [
+     3,
+     5
+    ],
+    "values": [
+     "1329",
+     "39"
+    ],
+    "reference": "The handling fee is 1329 USD. The reimbursement period is 39 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-14",
+    "kind": "multi",
+    "query": "Give both the renewal window and the approval deadline.",
+    "gold": [
+     6,
+     8
+    ],
+    "values": [
+     "92",
+     "117"
+    ],
+    "reference": "The renewal window is 92 days. The approval deadline is 117 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-15",
+    "kind": "unsupported",
+    "query": "What is the parking permit price?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D10-16",
+    "kind": "unsupported",
+    "query": "What is the name of the insurer?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D10-17",
+    "kind": "unsupported",
+    "query": "What is the meal voucher amount?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D10-18",
+    "kind": "unsupported",
+    "query": "What is the patent registration date?",
+    "gold": [],
+    "values": [],
+    "reference": "Insufficient evidence",
+    "abstain": true
+   },
+   {
+    "id": "D10-19",
+    "kind": "edge",
+    "query": "What is the dispatch time for priority cases only?",
+    "gold": [
+     9
+    ],
+    "values": [
+     "41"
+    ],
+    "reference": "For priority cases only, the dispatch time is 41 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-20",
+    "kind": "edge",
+    "query": "Compare the standard and priority dispatch time.",
+    "gold": [
+     1,
+     9
+    ],
+    "values": [
+     "57",
+     "41"
+    ],
+    "reference": "The standard dispatch time is 57 days. For priority cases only, the dispatch time is 41 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-21",
+    "kind": "edge",
+    "query": "Under section 10 what is the escalation window?",
+    "gold": [
+     10
+    ],
+    "values": [
+     "63"
+    ],
+    "reference": "The escalation window is 63 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-22",
+    "kind": "edge",
+    "query": "Which value applies under section 2 for storage term?",
+    "gold": [
+     2
+    ],
+    "values": [
+     "45"
+    ],
+    "reference": "The storage term is 45 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-23",
+    "kind": "edge",
+    "query": "Which value applies under section 3 for handling fee?",
+    "gold": [
+     3
+    ],
+    "values": [
+     "1329"
+    ],
+    "reference": "The handling fee is 1329 USD.",
+    "abstain": false
+   },
+   {
+    "id": "D10-24",
+    "kind": "edge",
+    "query": "Which value applies under section 4 for claim window?",
+    "gold": [
+     4
+    ],
+    "values": [
+     "72"
+    ],
+    "reference": "The claim window is 72 days.",
+    "abstain": false
+   },
+   {
+    "id": "D10-25",
+    "kind": "edge",
+    "query": "Which value applies under section 6 for renewal window?",
+    "gold": [
+     6
+    ],
+    "values": [
+     "92"
+    ],
+    "reference": "The renewal window is 92 days.",
+    "abstain": false
+   }
+  ]
+ }
+]

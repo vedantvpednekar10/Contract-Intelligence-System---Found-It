@@ -20,7 +20,7 @@ before sending concurrent requests. A private window starts a separate session.
 One process only. Restarting clears all sessions. Each successful upload
 resets the 30-minute timeout. The original PDF and extracted pages stay in session memory for the viewer.
 Word coordinates use PDF page points in PyMuPDF's unrotated page space.
-Scans may return zero words until OCR is added. Limits are 25 MiB per PDF,
+Scans may return zero words if recognition fails. Limits are 25 MiB per PDF,
 64 KiB multipart overhead, 500 pages and 200,000 words. Use trusted local
 samples during development. Parser memory and total sessions are uncapped.
 
@@ -39,7 +39,11 @@ with `{"query":"payment terms","limit":5}`. The response counts all non-overlapp
 matches and returns up to 5 snippets in PDF order, numbered from page 1.
 The default limit is 10 and the maximum is 100. Search ignores case and
 collapses whitespace. Punctuation is literal. A phrase cannot cross pages.
-Image-only pages need OCR, which is not enabled yet.
+Run `.\.venv\Scripts\python.exe download_evidence.py` from backend before starting
+the server to install English OCR data and the local chat verifier. Pages with
+fewer than eight words and a large image trigger OCR. This can slow uploads.
+The workspace lists recognized pages and incomplete attempts. Mixed layouts
+can still omit text. Verify important details against the original PDF.
 
 ## Semantic search
 
@@ -49,8 +53,8 @@ The model is loaded once at startup. Inference runs locally on CPU.
 
 Upload a PDF and POST /api/search with
 `{"mode":"semantic","query":"How can I end my rental agreement?","limit":3}`.
-The first request embeds page-local passages of up to 100 words with 20 words
-of overlap. Vectors stay in session memory until replacement, expiry or deletion.
+The first request embeds page-local passages of up to 100 words using clause and sentence boundaries. Hard splits overlap by 20 words.
+Semantic and hybrid queries include selected contract synonyms. Exact search stays literal. Vectors stay in session memory until replacement, expiry or deletion.
 Cosine scores rank passages and are not probabilities. Even unrelated questions
 can return passages. Omit mode to use exact search.
 
@@ -78,11 +82,18 @@ use false for the original order. Exact and semantic modes reject rerank=true.
 ## Gemini answers
 
 Set GEMINI_API_KEY in backend/.env and optionally GEMINI_MODEL (default gemini-3.1-flash-lite).
-Keep .env private. Install both local models. Each POST /api/chat with
+Keep .env private. Install BGE, the reranker and the evidence files above. Each POST /api/chat with
 `{"question":"When is rent due?"}` sends the question and up to five reranked
 text passages to Google Gemini. Only use documents authorized for this service.
-No chat history is retained by the app. The backend maps returned source IDs
-to PDF pages and snippets. It cannot guarantee every claim follows from the text.
+Chat history stays in the tab until cleared, refreshed or the document changes.
+The backend checks claims against cited sentences using number and unit rules
+and a local DeBERTa entailment model. If a claim fails verification, the whole
+answer is withheld. This can reject valid paraphrases and cannot guarantee accuracy.
+Select a citation to see the source quote and its PDF highlight.
+
+For offline functional checks run `python -m unittest discover -s tests` in the
+backend virtual environment. With both servers running and LIVE_CHAT unset,
+run `npm.cmd test -- upload.spec.js` in frontend. These checks simulate Gemini.
 
 ## Citation coordinates
 

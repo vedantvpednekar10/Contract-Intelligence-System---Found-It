@@ -1,0 +1,21 @@
+.tool-switch,.send,.sources,.tool-switch button,.sources button{display:flex;align-items:center;gap:8px}
+.tool-switch{border-bottom:1px solid var(--line);margin-bottom:14px}
+.tool-switch button{flex:1;justify-content:center;padding:10px;background:none;border:none;border-bottom:3px solid transparent}
+.tool-switch button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:bold}
+.tool-switch svg{width:17px;height:17px}
+.tools-panel .finder{background:none;border:none;padding:0}
+.chat{line-height:1.5}
+.chat small,.transcript>p{color:var(--muted)}
+.chat small{display:block;line-height:1.4}
+.transcript{max-height:46vh;overflow:auto;overflow-wrap:anywhere;overscroll-behavior:contain}
+.transcript article{border-top:1px solid var(--line);padding:15px 0}
+.chat .transcript p{white-space:pre-wrap;margin:0 0 12px}
+.chat .asked{background:var(--mark);padding:10px 12px;border-radius:6px;font-weight:bold}
+.sources{flex-wrap:wrap}
+.sources .small{font-size:14px;padding:5px 9px}
+.sources button[aria-pressed=true]{background:var(--accent);color:var(--on)}
+.chat form{padding-top:15px;border-top:1px solid var(--line)}
+.send{justify-content:space-between;margin-bottom:12px}
+.send button{padding:9px 15px;gap:10px}
+.chat textarea{line-height:1.4}
+.desk .active .scan{grid-column:1/-1;max-height:7rem;overflow:auto;line-height:1.4}.scan summary{cursor:pointer}.chat blockquote{margin:10px 0;padding:4px 12px;border-left:3px solid currentColor;font-style:italic;overflow-wrap:anywhere}

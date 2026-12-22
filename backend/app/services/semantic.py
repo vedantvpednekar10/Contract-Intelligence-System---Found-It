@@ -1,3 +1,4 @@
+from app.services.clauses import windows, expand
 from pathlib import Path
 from typing import NamedTuple
 from app.services.hybrid_search import BM25, fuse
@@ -50,11 +51,8 @@ class Encoder:
 
         passages = []
         for page, content in enumerate(pages, 1):
-            words = [word[4] for word in content.words]
-            for start in range(0, len(words), 80):
-                passages.extend(split(words[start:start+100], start))
-                if start + 100 >= len(words):
-                    break
+            for words, start in windows(content):
+                passages.extend(split(words, start))
         return passages
 
     async def search(self, session, query, limit, check, hybrid=False):
@@ -72,7 +70,7 @@ class Encoder:
             passages, vectors, lexical = session.index
             if not passages:
                 return []
-            query_vector = await asyncio.to_thread(self.encode, [PREFIX + query])
+            query_vector = await asyncio.to_thread(self.encode, [PREFIX + expand(query)])
             check()
             scores = vectors @ query_vector[0]
             order = np.argsort(-scores, kind="stable")
@@ -81,7 +79,7 @@ class Encoder:
                     lexical = await asyncio.to_thread(BM25, passages)
                     check()
                     session.index = PassageIndex(passages, vectors, lexical)
-                keywords = await asyncio.to_thread(lexical.rank, query)
+                keywords = await asyncio.to_thread(lexical.rank, expand(query))
                 check()
                 ranked = fuse(order.tolist(), keywords, limit)
             else:

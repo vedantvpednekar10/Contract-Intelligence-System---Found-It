@@ -1,3 +1,5 @@
+from asyncio import to_thread
+from app.services.evidence import verifier, ROOT
 from secrets import token_urlsafe
 
 from fastapi import APIRouter, HTTPException, Request, Response
@@ -37,6 +39,10 @@ async def chat(body: Question, request: Request, response: Response) -> Answer:
     session = manager.sessions.get(cookie)
     if not session or not session.pages:
         raise HTTPException(404, "No active document")
+    if request.headers.get("if-match", session.version) != session.version:
+        raise HTTPException(409, "Document changed. Refresh before asking.")
+    if not all((ROOT / name).is_file() for name in ("model_quantized.onnx", "tokenizer.json")):
+        raise HTTPException(503, "Run download_evidence.py to install local citation verification")
     key, model = answer_engine.settings()
     query = SearchQuery(query=body.question, mode="hybrid", rerank=True, limit=5)
     ranked = await retrieve(query, request, response, chat=True)
@@ -52,15 +58,17 @@ async def chat(body: Question, request: Request, response: Response) -> Answer:
     ids = list(dict.fromkeys(draft.source_ids))
     if not draft.answer or not ids or any(i < 1 or i > len(passages) for i in ids):
         return fallback
+    if any(passages[i-1].word_start is None for i in ids):
+        return fallback
+    spans = await to_thread(lambda: verifier().verify(body.question, draft.answer, passages, ids))
+    manager.expire()
+    if manager.sessions.get(cookie) is not session or session.generation != ranked.generation:
+        raise HTTPException(409, "Document changed during verification")
+    if not spans:
+        return fallback
     citations = []
-    for i in ids:
-        passage = passages[i-1]
-        start = passage.word_start
-        if start is None:
-            return fallback
-        end = start + len(passage.snippet.split(" "))
+    for span in spans:
         ref = token_urlsafe(18)
-        session.citations[ref] = (passage.page, start, end)
-        citations.append(Citation(id=ref, source_id=i, page=passage.page,
-                                  snippet=passage.snippet))
+        session.citations[ref] = (span.page, span.start, span.end)
+        citations.append(Citation(id=ref, source_id=span.source, page=span.page, snippet=span.text))
     return Answer(generation=ranked.generation, answer=draft.answer, citations=citations)

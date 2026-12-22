@@ -1,5 +1,9 @@
+from pathlib import Path
 from dataclasses import dataclass
 import pymupdf
+
+
+TESSDATA = Path(__file__).resolve().parents[2] / "models" / "tessdata"
 
 
 @dataclass(frozen=True)
@@ -9,6 +13,39 @@ class Page:
     rotation: int
     text: str
     words: tuple  # (x0, y0, x1, y1, text, block, line, word)
+
+    extraction: str = "native"
+
+
+def extract(page):
+    native = page.get_textpage()
+    words = tuple(native.extractWORDS())
+    if len(words) >= 8 or not page.get_images():
+        return native.extractText(), words, "native"
+    # Ignore tiny logos. A sparse text layer can consist of a page number alone.
+    area = page.rect.get_area()
+    if not any(pymupdf.Rect(im["bbox"]).get_area() >= area * .15 for im in page.get_image_info()):
+        return native.extractText(), words, "native"
+    fallback = (native.extractText(), words, "incomplete")
+    if not (TESSDATA / "eng.traineddata").exists():
+        return fallback
+    rotation = page.rotation
+    try:
+        if rotation:
+            page.set_rotation(0)
+        dpi = min(200, int(72 * (6500000 / max(area, 1)) ** .5))
+        if dpi < 36:
+            return fallback
+        layout = page.get_textpage_ocr(full=True, language="eng", dpi=dpi, tessdata=str(TESSDATA))
+        recognized = tuple(layout.extractWORDS())
+        if len(recognized) <= len(words):
+            return fallback
+        return layout.extractText(), recognized, "ocr"
+    except (RuntimeError, ValueError, OSError):
+        return fallback
+    finally:
+        if rotation:
+            page.set_rotation(rotation)
 
 
 def parse_pdf(data: bytes) -> tuple[Page, ...]:
@@ -20,13 +57,12 @@ def parse_pdf(data: bytes) -> tuple[Page, ...]:
         pages = []
         remaining = 200_000
         for page in pdf:
-            layout = page.get_textpage()
-            words = tuple(layout.extractWORDS())
+            text, words, extraction = extract(page)
             remaining -= len(words)
             if remaining < 0:
                 raise ValueError
             bounds = page.rect * page.derotation_matrix
             pages.append(Page(bounds.width, bounds.height, page.rotation,
-                              layout.extractText(), words))
+                              text, words, extraction))
         return tuple(pages)
 

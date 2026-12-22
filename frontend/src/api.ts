@@ -4,6 +4,8 @@ export type DocumentInfo = {
   generation: number
   page_count: number
   word_count: number
+  ocrPages: string
+  incompletePages: string
 }
 
 async function request(path: string, options?: RequestInit) {
@@ -18,7 +20,9 @@ async function request(path: string, options?: RequestInit) {
 }
 export async function current(): Promise<DocumentInfo | null> {
   const res = await request('current')
-  return res ? {...await res.json(),version:res.headers.get('etag')} : null
+  return res ? {...await res.json(),version:res.headers.get('etag'),
+    ocrPages:res.headers.get('X-PDF-ocr') || '',
+    incompletePages:res.headers.get('X-PDF-incomplete') || ''} : null
 }
 export async function upload(file: File) {
   const body = new FormData()
@@ -52,4 +56,34 @@ export async function search(doc:DocumentInfo,query:string,mode:Mode,rerank:bool
   if(data.generation!==doc.generation||(await current())?.version!==doc.version)
     throw new Error('Document changed. Refresh and search again.')
   return data
+}
+
+export type Citation={id:string;page:number;snippet:string}
+export type Answer={generation:number;answer:string;citations:Citation[]}
+type Evidence={generation:number;page:number;width:number;height:number;rotation:number;
+  words:{x0:number;y0:number;x1:number;y1:number}[]}
+
+async function read<T extends {generation:number}>(doc:DocumentInfo,url:string,options:RequestInit):Promise<T>{
+  const res=await fetch(url,{cache:'no-store',...options})
+  const body=await res.json().catch(()=>null)
+  if(!res.ok||!body)throw new Error(typeof body?.detail==='string'?body.detail:'Request failed. Please retry.')
+  if(body.generation!==doc.generation||(await current())?.version!==doc.version)
+    throw new Error('The document changed. Refresh and try again.')
+  return body
+}
+export function ask(doc:DocumentInfo,question:string,signal:AbortSignal){
+  return read<Answer>(doc,'/api/chat',{method:'POST',signal,
+    headers:{'Content-Type':'application/json','If-Match':doc.version},
+    body:JSON.stringify({question})})
+}
+export async function locate(doc:DocumentInfo,id:string,signal:AbortSignal):Promise<Location>{
+  const data=await read<Evidence>(doc,'/api/citations/'+encodeURIComponent(id),{signal})
+  const boxes:Location['boxes']=data.words.map(w=>{
+    let x=w.x0/data.width,y=w.y0/data.height,r=w.x1/data.width,b=w.y1/data.height
+    for(let angle=0;angle<data.rotation;angle+=90){
+      [x,y,r,b]=[1-b,x,1-y,r]
+    }
+    return [x,y,r-x,b-y]
+  })
+  return {page:data.page,boxes}
 }
