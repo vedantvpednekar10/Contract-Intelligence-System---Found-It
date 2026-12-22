@@ -1,3 +1,5 @@
+from secrets import token_urlsafe
+
 from fastapi import APIRouter, HTTPException, Request, Response
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -14,6 +16,7 @@ class Question(BaseModel):
 
 
 class Citation(BaseModel):
+    id: str
     source_id: int
     page: int
     snippet: str
@@ -49,6 +52,15 @@ async def chat(body: Question, request: Request, response: Response) -> Answer:
     ids = list(dict.fromkeys(draft.source_ids))
     if not draft.answer or not ids or any(i < 1 or i > len(passages) for i in ids):
         return fallback
-    citations = [Citation(source_id=i, page=passages[i-1].page,
-                          snippet=passages[i-1].snippet) for i in ids]
+    citations = []
+    for i in ids:
+        passage = passages[i-1]
+        start = passage.word_start
+        if start is None:
+            return fallback
+        end = start + len(passage.snippet.split(" "))
+        ref = token_urlsafe(18)
+        session.citations[ref] = (passage.page, start, end)
+        citations.append(Citation(id=ref, source_id=i, page=passage.page,
+                                  snippet=passage.snippet))
     return Answer(generation=ranked.generation, answer=draft.answer, citations=citations)

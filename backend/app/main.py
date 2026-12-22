@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import asynccontextmanager, suppress
 
 from fastapi import FastAPI
+from app.api.citations import router as citations_router
 from app.api.chat import router as chat_router
 from app.api.documents import router
 from app.api.search import router as search_router
@@ -40,3 +41,4 @@ app = FastAPI(lifespan=lifespan)
 app.include_router(router)
 app.include_router(search_router)
 app.include_router(chat_router)
+app.include_router(citations_router)

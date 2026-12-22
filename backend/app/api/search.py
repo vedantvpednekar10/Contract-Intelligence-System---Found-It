@@ -32,6 +32,7 @@ class SearchResults(BaseModel):
 
 
 class Passage(BaseModel):
+    word_start: int | None = Field(default=None, exclude=True)
     page: int
     snippet: str
     score: float

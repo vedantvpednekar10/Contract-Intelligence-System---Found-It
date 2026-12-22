@@ -1,4 +1,4 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from secrets import token_urlsafe
 from time import monotonic
 from app.services.parser import Page
@@ -14,6 +14,7 @@ class Session:
     pending: int = 0
     filename: str = ""
     index: tuple | None = None
+    citations: dict[str, tuple[int, int, int]] = field(default_factory=dict)
 
 
 # Accessed only by the single server event loop.

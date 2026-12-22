@@ -16,6 +16,8 @@ class Chat(unittest.IsolatedAsyncioTestCase):
         await self.enterAsyncContext(app.router.lifespan_context(app))
         self.client = await self.enterAsyncContext(httpx.AsyncClient(
             transport=httpx.ASGITransport(app=app), base_url="http://test"))
+        self.other = await self.enterAsyncContext(httpx.AsyncClient(
+            transport=httpx.ASGITransport(app=app), base_url="http://test"))
         self.enterContext(patch.object(answer_engine, "settings", return_value=("fake", "gemini-test")))
         self.provider = self.enterContext(patch("app.services.answer_engine.httpx.AsyncClient"))
         self.post = self.provider.return_value.__aenter__.return_value.post
@@ -41,12 +43,61 @@ class Chat(unittest.IsolatedAsyncioTestCase):
         await self.upload()
         result = await self.ask()
         self.assertEqual(result.status_code, 200)
+        ref = result.json()["citations"][0]["id"]
+        self.assertTrue(ref)
         self.assertEqual(result.json()["citations"], [
-            dict(page=2, snippet="Rent is due on Friday.", source_id=1)])
+            dict(id=ref, page=2, snippet="Rent is due on Friday.", source_id=1)])
         self.assertNotIn("private.pdf", str(self.post.call_args))
         for ids in [[], [0], [2]]:
             self.reply(ids)
             self.assertEqual((await self.ask()).json()["citations"], [])
+
+    async def test_citation_lifecycle(self):
+        from app.session import manager
+        await self.upload()
+
+        async def link():
+            return "/api/citations/" + (await self.ask()).json()["citations"][0]["id"]
+
+        url = await link()
+        other_url = await link()
+        self.assertNotEqual(url, other_url)
+        result = await self.client.get(url)
+        self.assertEqual(result.headers["cache-control"], "no-store")
+        evidence = result.json()
+        self.assertEqual((evidence["page"], evidence["generation"]), (2, 1))
+        self.assertEqual(evidence["snippet"], "Rent is due on Friday.")
+        self.assertAlmostEqual(evidence["words"][0]["x0"], 72)
+        self.assertEqual((await self.other.get(url)).status_code, 404)
+        await self.upload()
+        self.assertEqual((await self.client.get(url)).status_code, 404)
+        url = await link()
+        await self.client.delete("/api/documents/current")
+        self.assertEqual((await self.client.get(url)).status_code, 404)
+        await self.upload()
+        url = await link()
+        manager.sessions[self.client.cookies["doc_session"]].expires = 0
+        self.assertEqual((await self.client.get(url)).status_code, 404)
+
+    async def test_duplicate_passages_rotated(self):
+        with pymupdf.open() as pdf:
+            page = pdf.new_page(width=500, height=700)
+            for line in range(18):
+                page.insert_text((32, 30 + line*20), "Rent " * 10)
+            page.set_rotation(90)
+            await self.client.post("/api/documents/upload", files={"file": ("a.pdf", pdf.tobytes())})
+        self.reply([1, 2])
+        refs = (await self.ask()).json()["citations"]
+        self.assertEqual(len(refs), 2)
+        self.assertEqual(refs[0]["snippet"], refs[1]["snippet"])
+        tops = []
+        for ref in refs:
+            data = (await self.client.get("/api/citations/" + ref["id"])).json()
+            self.assertEqual((data["width"], data["height"], data["rotation"]), (500, 700, 90))
+            self.assertEqual(data["snippet"], ref["snippet"])
+            self.assertEqual(len(data["words"]), 100)
+            tops.append(data["words"][0]["y0"])
+        self.assertAlmostEqual(abs(tops[1]-tops[0]), 160, places=3)
 
     async def test_missing_document_and_key(self):
         self.assertEqual((await self.ask()).status_code, 404)

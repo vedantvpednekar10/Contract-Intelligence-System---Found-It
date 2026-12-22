@@ -15,7 +15,7 @@ class BM25:
     def __init__(self, passages):
         self.postings = defaultdict(list)
         self.lengths = []
-        for index, (_, text) in enumerate(passages):
+        for index, (_, text, *_) in enumerate(passages):
             words = terms(text)
             self.lengths.append(len(words))
             for word, count in Counter(words).items():

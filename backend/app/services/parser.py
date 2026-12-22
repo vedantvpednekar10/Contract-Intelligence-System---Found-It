@@ -4,6 +4,9 @@ import pymupdf
 
 @dataclass(frozen=True)
 class Page:
+    width: float
+    height: float
+    rotation: int
     text: str
     words: tuple  # (x0, y0, x1, y1, text, block, line, word)
 
@@ -22,6 +25,8 @@ def parse_pdf(data: bytes) -> tuple[Page, ...]:
             remaining -= len(words)
             if remaining < 0:
                 raise ValueError
-            pages.append(Page(layout.extractText(), words))
+            bounds = page.rect * page.derotation_matrix
+            pages.append(Page(bounds.width, bounds.height, page.rotation,
+                              layout.extractText(), words))
         return tuple(pages)
 

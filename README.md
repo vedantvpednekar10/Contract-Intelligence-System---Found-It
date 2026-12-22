@@ -83,3 +83,13 @@ Keep .env private. Install both local models. Each POST /api/chat with
 text passages to Google Gemini. Only use documents authorized for this service.
 No chat history is retained by the app. The backend maps returned source IDs
 to PDF pages and snippets. It cannot guarantee every claim follows from the text.
+
+## Citation coordinates
+
+After POST /api/chat, copy a citation's string `id` (not its numeric source_id).
+In the same browser session, GET /api/citations/{id} returns the cited passage
+and one rectangle per word. Coordinates are unrotated PDF points from the top
+left, with x increasing right and y increasing down. Apply page rotation and
+viewer scale when drawing. Page numbers start at 1. These rectangles cover the
+retrieved passage, not a selected sentence. After replacement, deletion or
+expiry, the link returns 404. Previous answers keep their IDs until then.

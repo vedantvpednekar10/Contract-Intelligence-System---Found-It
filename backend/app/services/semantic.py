@@ -12,7 +12,7 @@ PREFIX = "Represent this sentence for searching relevant passages: "
 
 
 class PassageIndex(NamedTuple):
-    passages: list[tuple[int, str]]
+    passages: list[tuple[int, str, int]]
     vectors: np.ndarray | None
     lexical: BM25 | None = None
 
@@ -39,20 +39,20 @@ class Encoder:
         return vectors / np.maximum(np.linalg.norm(vectors, axis=1, keepdims=True), 1e-12)
 
     def passages(self, pages):
-        def split(text):
-            if len(self.tokenizer.encode(text).ids) <= 512:
-                yield text
+        def split(words, start):
+            text = " ".join(words)
+            if len(self.tokenizer.encode(text).ids) <= 512 or len(words) == 1:
+                yield page, text, start
             else:
-                mid = len(text) // 2
-                yield from split(text[:mid])
-                yield from split(text[mid:])
+                mid = len(words) // 2
+                yield from split(words[:mid], start)
+                yield from split(words[mid:], start + mid)
 
         passages = []
         for page, content in enumerate(pages, 1):
-            words = content.text.split()
+            words = [word[4] for word in content.words]
             for start in range(0, len(words), 80):
-                text = " ".join(words[start:start+100])
-                passages.extend((page, part) for part in split(text))
+                passages.extend(split(words[start:start+100], start))
                 if start + 100 >= len(words):
                     break
         return passages
@@ -65,7 +65,7 @@ class Encoder:
                 batches = []
                 for start in range(0, len(passages), 12):
                     check()
-                    texts = [text for _, text in passages[start:start+12]]
+                    texts = [text for _, text, _ in passages[start:start+12]]
                     batches.append(await asyncio.to_thread(self.encode, texts))
                 check()
                 session.index = PassageIndex(passages, np.vstack(batches) if batches else None)
@@ -86,5 +86,6 @@ class Encoder:
                 ranked = fuse(order.tolist(), keywords, limit)
             else:
                 ranked = [(i, float(scores[i])) for i in order[:limit]]
-            return [dict(page=passages[i][0], snippet=passages[i][1], score=score)
+            return [dict(page=passages[i][0], snippet=passages[i][1],
+                         word_start=passages[i][2], score=score)
                     for i, score in ranked]
