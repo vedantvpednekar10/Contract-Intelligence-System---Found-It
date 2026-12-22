@@ -186,9 +186,28 @@ npm.cmd test -- upload.spec.js
 
 ### Evaluation and diagnostics
 
+#### Search benchmark
+
+Reranking moved a relevant page into first place on a net **9 additional queries** across the full benchmark. Top-1 accuracy rose from **90.29% to 95.43%** (+5.14 percentage points) over plain hybrid search. On the smaller holdout, reranking matched semantic search and beat plain hybrid by two correct first results.
+
+| Search mode | Development Top-1 | Holdout Top-1 | Combined Top-1 | Recall@5 | Recall RMSE |
+|---|---:|---:|---:|---:|---:|
+| Exact | 24/133 | 6/42 | 17.14% | 17.14% | 0.9103 |
+| Semantic | 125/133 | 40/42 | 94.29% | 99.43% | 0.0756 |
+| Hybrid | 120/133 | 38/42 | 90.29% | 99.43% | 0.0756 |
+| Hybrid with reranking | 127/133 | 40/42 | 95.43% | 99.43% | 0.0756 |
+
+The local benchmark ran 200 queries in four modes across 10 synthetic PDFs (800 searches). The 150 development and 50 holdout queries share question templates. We excluded 25 unsupported queries from ranking metrics because they have no relevant page. Exact requires literal wording, so natural-language questions often produce no match.
+
+Top-1 counts a hit when the first page is relevant. We deduplicate pages in the first 10 results, then measure the share of each query's relevant pages found in the first five unique pages. The last two columns show mean recall and the root mean square shortfall from perfect recall across all 175 answerable queries. These scores measure retrieval only. Chat quality and long-document performance require separate tests.
+
+Run `python evaluation/search_benchmark.py` from `backend/` with the local models and OCR installed. See the [benchmark script](backend/evaluation/search_benchmark.py) and [per-query rankings](backend/evaluation/search_ranks.csv). No Gemini requests are required.
+
+#### Other checks
+
 - **Functional checks** — 64 backend tests passed at this checkpoint. The browser suite covers upload, replacement, search, viewer controls, citations and scan status.
 - **Development check** — On 10 previously used chess questions, 8 answers were fully supported, 1 was partial, and 1 unsupported request was correctly refused. Five requests used local Qwen and five used direct extraction. The set informed development, so these results do not estimate live Gemini accuracy or performance on unseen documents.
-- **Earlier baseline** — The [offline evaluation report](backend/evaluation/REPORT.md) covers a separate set of 150 synthetic development questions. It predates the latest OCR and chat changes.
+- **Earlier baseline** — The [offline evaluation report](backend/evaluation/REPORT.md) covers the same 150 synthetic development questions. It predates the latest OCR and chat changes.
 
 For a local trace, install Ollama, make `qwen3:1.7b` available and start the local Ollama service. From `backend/`, run the command below. The diagnostic uses a separate in-process app and prints answers and verification decisions to the terminal. Add `--full` only when it is safe to display retrieved text.
 
