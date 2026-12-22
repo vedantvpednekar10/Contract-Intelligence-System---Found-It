@@ -17,6 +17,7 @@ function App(){
  const input=useRef<HTMLInputElement>(null)
  const revision=useRef(0)
  const pending=useRef(false)
+ const scanning=!!doc?.scanProgress
  useEffect(()=>{
    document.documentElement.dataset.theme=theme
    localStorage.setItem('reading-mode',theme)
@@ -31,10 +32,10 @@ function App(){
  }
  useEffect(()=>{
    void sync()
-   const timer=setInterval(sync,30000)
+   const timer=setInterval(sync,scanning?1000:30000)
    window.addEventListener('focus',sync)
    return ()=>{clearInterval(timer);window.removeEventListener('focus',sync)}
- },[])
+ },[scanning])
  async function change(action: File|'sample'|'remove'){
    if(pending.current)return
    if(action==='remove'&&!confirm('Clear this PDF from the session?'))return
@@ -101,8 +102,8 @@ function App(){
        {busy.startsWith('Reading')&&<small>Extracting text and checking for scanned pages</small>}</div>
       </div>:doc?<div className="active"><h3>{doc.filename}</h3>
        <p>{doc.page_count.toLocaleString()} {doc.page_count===1?'page':'pages'} · {doc.word_count.toLocaleString()} {doc.word_count===1?'word':'words'}</p>
-       {!doc.word_count&&<p>No searchable text detected.</p>}
-       {(doc.ocrPages||doc.incompletePages)&&<>
+       {!scanning&&!doc.word_count&&<p>No searchable text detected.</p>}
+       {!scanning&&(doc.ocrPages||doc.incompletePages)&&<>
          <button type="button" className="scan-info" popoverTarget="scan-report">
            {doc.incompletePages?'Check '+doc.incompletePages.split(',').length+(doc.incompletePages.includes(',')?' pages':' page'):'Scan details'}
          </button>
@@ -117,7 +118,12 @@ function App(){
        <button className="drop" onClick={pick}><span>⇧</span><p>Drop a document here</p><small>or use Choose PDF to browse</small></button>}
       {doc&&!busy&&<Suspense fallback={<p>Opening viewer…</p>}><Viewer target={target?.version===doc.version?target:undefined} key={doc.version} version={doc.version}/></Suspense>}
      </div>
-     {doc?<Tools key={doc.version} doc={doc} onPage={hit=>setTarget(hit?{...hit,version:doc.version}:undefined)}/>:<div className="panel question-panel">
+     {doc?.scanProgress?<div className="panel question-panel">
+       <div className="reading" role="status"><Scanner/><div>
+         <strong>Checking scanned pages {doc.scanProgress}</strong>
+         <small>You can read now. Search and chat will open automatically.</small>
+       </div></div>
+     </div>:doc?<Tools key={doc.version} doc={doc} onPage={hit=>setTarget(hit?{...hit,version:doc.version}:undefined)}/>:<div className="panel question-panel">
       <div className="panel-title"><h3>Session notes</h3></div>
       <p>One PDF stays active for up to 30 minutes. Replacing or removing it clears its citations. Your original file stays on your device.</p>
       <p>Uploading alone sends nothing to Gemini. Chat sends your question and up to five passages to Google.</p>

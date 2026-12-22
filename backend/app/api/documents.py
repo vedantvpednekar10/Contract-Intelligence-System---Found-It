@@ -9,7 +9,8 @@ from starlette.formparsers import MultiPartParser, MultiPartException
 from starlette.datastructures import UploadFile as FormFile
 from python_multipart.exceptions import MultipartParseError
 
-from app.services.parser import parse_pdf
+from dataclasses import replace
+from app.services.parser import parse_pdf, recognize_page
 from app.session import manager
 
 router = APIRouter()
@@ -57,6 +58,34 @@ class CurrentDocument(Counts):
     filename: str
 
 
+async def finish_scans(worker, key, session, generation, indices):
+    loop = asyncio.get_running_loop()
+    pages = list(session.pages)
+    remaining = 200_000 - sum(len(page.words) for page in pages)
+    try:
+        for done, index in enumerate(indices, 1):
+            try:
+                text, words, state = await loop.run_in_executor(
+                    worker, recognize_page, session.pdf, index)
+            except (ValueError, RuntimeError, OSError):
+                # The initial pass already marked this page incomplete.
+                state = "incomplete"
+            manager.expire()
+            if manager.sessions.get(key) is not session or session.generation != generation:
+                return
+            if state == "ocr":
+                extra = len(words) - len(pages[index].words)
+                if extra <= remaining:
+                    pages[index] = replace(pages[index], text=text, words=words, extraction=state)
+                    remaining -= extra
+            session.scan_progress = f"{done}/{len(indices)}"
+        session.pages = tuple(pages)
+    finally:
+        if session.scan is asyncio.current_task():
+            session.scan_progress = ""
+            session.scan = None
+
+
 def metadata(session: manager.Session):
     return dict(generation=session.generation, page_count=len(session.pages),
                 word_count=sum(len(p.words) for p in session.pages))
@@ -71,6 +100,7 @@ async def current_document(request: Request, response: Response) -> CurrentDocum
         raise HTTPException(404, "No active document", headers={"Cache-Control": "no-store"})
     response.headers["Cache-Control"] = "no-store"
     response.headers["ETag"] = session.version
+    response.headers["X-PDF-progress"] = session.scan_progress
     for state in ("ocr", "incomplete"):
         response.headers["X-PDF-" + state] = ",".join(
             str(i) for i, page in enumerate(session.pages, 1) if page.extraction == state
@@ -87,14 +117,16 @@ async def upload(request: Request, response: Response) -> Counts:
     key, session, ticket = manager.begin(request.cookies.get("doc_session"))
     try:
         data, filename = await read_file(request)
+        defer = request.headers.get("X-Background-OCR") == "1"
         try:
             pages = await asyncio.get_running_loop().run_in_executor(
-                request.app.state.worker, parse_pdf, data)
+                request.app.state.worker, parse_pdf, data, defer)
         except (ValueError, RuntimeError, OSError):
             raise HTTPException(422, "Invalid or protected PDF, or exceeds 500 pages or 200,000 words") from None
         manager.expire()
         if manager.sessions.get(key) is not session or ticket != session.pending:
             raise HTTPException(409, "Upload superseded or expired")
+        session.cancel_scan()
         session.citations.clear()
         session.index = session.last_ranking = None
         session.pdf = data
@@ -103,6 +135,11 @@ async def upload(request: Request, response: Response) -> Counts:
         session.filename = filename
         session.generation += 1
         session.expires = monotonic() + manager.TTL
+        indices = [i for i, page in enumerate(pages) if page.extraction == "incomplete"]
+        if defer and indices:
+            session.scan_progress = f"0/{len(indices)}"
+            session.scan = asyncio.create_task(finish_scans(
+                request.app.state.worker, key, session, session.generation, indices))
         response.set_cookie("doc_session", key, httponly=True, samesite="strict",
                             secure=request.url.scheme == "https", max_age=manager.TTL)
         return metadata(session)
@@ -121,6 +158,7 @@ async def delete_current_document(request: Request) -> Response:
         # Uploads check session identity before publishing their results.
         session = manager.sessions.pop(key, None)
         if session:
+            session.cancel_scan()
             session.citations.clear()
             session.index = session.last_ranking = None
             session.pdf = b""

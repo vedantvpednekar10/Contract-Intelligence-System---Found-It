@@ -77,6 +77,15 @@ function Chat({doc,onPage,visible}:Props&{visible:boolean}){
      {turns.map(({question,reply},i)=><article key={i}>
        <p className="asked">{question}</p>
        <p className="answer">{reply.answer}</p>
+       {!!reply.related?.length&&<section aria-label="Related passages">
+         <strong>Related passages to check</strong>
+         {reply.related.map(c=><blockquote key={c.id}>
+           {c.snippet}
+           <button className="small" aria-pressed={active===c.id} onClick={()=>show(c.id)}>
+             {finding===c.id?'Locating...':'View page '+c.page}<ArrowUpRight size={14}/>
+           </button>
+         </blockquote>)}
+       </section>}
        {!!reply.citations.length&&<div className="sources">
          {reply.citations.map((c,j)=><button key={c.id} title={c.snippet} className="small"
           aria-pressed={active===c.id} onClick={()=>show(c.id)}>

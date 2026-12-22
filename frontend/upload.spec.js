@@ -278,3 +278,22 @@ test('scan details leave the viewer in place',async ({page})=>{
  await page.keyboard.press('Escape')
  await expect(page.locator('#scan-report')).toBeHidden()
 })
+test('unverified chat shows separately linked text',async ({page})=>{
+ await page.goto('/')
+ await page.getByText('Try a sample',{exact:false}).click()
+ await page.getByRole('button',{name:'Chat',exact:true}).click()
+ await page.route('**/api/chat',route=>route.fulfill({json:{
+   generation:1,answer:'No verified answer.',citations:[],
+   related:[{id:'related',page:1,snippet:'The community reading room opens on 12 September.'}]
+ }}))
+ await page.route('**/api/citations/related',route=>route.fulfill({json:{
+   generation:1,page:1,width:595,height:842,rotation:0,words:[{x0:60,y0:200,x1:400,y1:220}]
+ }}))
+ const field=page.getByLabel('Question',{exact:true})
+ await field.fill('Should I visit?')
+ await field.press('Enter')
+ await expect(page.getByLabel('Related passages')).toContainText('September')
+ await page.getByRole('button',{name:'View page 1'}).click()
+ await expect(page.locator('.evidence span').first()).toBeInViewport()
+ await expect(page.locator('.sources button')).toHaveCount(0)
+})

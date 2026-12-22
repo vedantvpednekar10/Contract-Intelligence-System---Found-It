@@ -17,7 +17,7 @@ class Page:
     extraction: str = "native"
 
 
-def extract(page):
+def extract(page, defer=False):
     native = page.get_textpage()
     words = tuple(native.extractWORDS())
     if len(words) >= 8 or not page.get_images():
@@ -27,7 +27,7 @@ def extract(page):
     if not any(pymupdf.Rect(im["bbox"]).get_area() >= area * .15 for im in page.get_image_info()):
         return native.extractText(), words, "native"
     fallback = (native.extractText(), words, "incomplete")
-    if not (TESSDATA / "eng.traineddata").exists():
+    if defer or not (TESSDATA / "eng.traineddata").exists():
         return fallback
     rotation = page.rotation
     try:
@@ -48,7 +48,13 @@ def extract(page):
             page.set_rotation(rotation)
 
 
-def parse_pdf(data: bytes) -> tuple[Page, ...]:
+def recognize_page(data, index):
+    # Reopen on the single PDF worker so other uploads can run between pages.
+    with pymupdf.open(stream=data, filetype="pdf") as pdf:
+        return extract(pdf[index])
+
+
+def parse_pdf(data: bytes, defer=False) -> tuple[Page, ...]:
     if not data.startswith(b"%PDF-"):
         raise ValueError
     with pymupdf.open(stream=data, filetype="pdf") as pdf:
@@ -57,7 +63,7 @@ def parse_pdf(data: bytes) -> tuple[Page, ...]:
         pages = []
         remaining = 200_000
         for page in pdf:
-            text, words, extraction = extract(page)
+            text, words, extraction = extract(page, defer)
             remaining -= len(words)
             if remaining < 0:
                 raise ValueError

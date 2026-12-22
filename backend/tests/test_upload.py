@@ -32,6 +32,48 @@ class Upload(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(result.status_code, 200, result.text)
         self.session = manager.sessions[self.client.cookies["doc_session"]]
 
+    async def start_scan(self):
+        with pymupdf.open() as pdf_doc:
+            page = pdf_doc.new_page()
+            page.insert_text((40, 90), "Library membership is free.", fontsize=25)
+            pix = page.get_pixmap()
+            page = pdf_doc.new_page()
+            page.insert_image(page.rect, pixmap=pix)
+            pdf_doc.delete_page(0)
+            data = pdf_doc.tobytes(deflate=True)
+        result = await self.client.post(URL, headers={"X-Background-OCR": "1"},
+                                        files={"file": ("scan.pdf", data)})
+        self.assertEqual(result.json()["word_count"], 0)
+        return self.session.scan
+
+    async def test_background_scan(self):
+        job = await self.start_scan()
+        current = "/api/documents/current"
+        before = await self.client.get(current)
+        self.assertEqual(before.headers["X-PDF-progress"], "0/1")
+        self.assertEqual((await self.client.get(current + "/pdf")).status_code, 200)
+        query = {"query": "membership"}
+        self.assertEqual((await self.client.post("/api/search", json=query)).status_code, 409)
+        await job
+        after = await self.client.get(current)
+        self.assertEqual(after.headers["ETag"], before.headers["ETag"])
+        self.assertFalse(after.headers["X-PDF-progress"])
+        self.assertEqual(after.headers["X-PDF-ocr"], "1")
+        self.assertEqual((await self.client.post("/api/search", json=query)).json()["total_matches"], 1)
+
+    async def test_cancel_scan(self):
+        for action in ("replace", "delete"):
+            job = await self.start_scan()
+            if action == "replace":
+                await send(self.client, self.b)
+                self.assertEqual(self.session.pages[0].text.strip(), "Beta")
+            else:
+                await self.client.delete("/api/documents/current")
+                self.assertFalse(self.session.pages)
+            await asyncio.gather(job, return_exceptions=True)
+            self.assertTrue(job.cancelled())
+            self.assertIsNone(self.session.scan)
+
     async def test_replace_and_isolate(self):
         await send(self.other, self.a)
         word = self.session.pages[0].words[0]

@@ -78,6 +78,8 @@ async def retrieve(body: SearchQuery, request: Request, response: Response, *, c
     session = manager.sessions.get(key)
     if not session or not session.pages:
         raise HTTPException(404, "No active document")
+    if session.scan:
+        raise HTTPException(409, "Scanned pages are still processing. Try again shortly.")
     generation = session.generation
 
     def check():

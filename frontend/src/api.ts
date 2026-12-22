@@ -4,6 +4,7 @@ export type DocumentInfo = {
   generation: number
   page_count: number
   word_count: number
+  scanProgress: string
   ocrPages: string
   incompletePages: string
 }
@@ -21,13 +22,14 @@ async function request(path: string, options?: RequestInit) {
 export async function current(): Promise<DocumentInfo | null> {
   const res = await request('current')
   return res ? {...await res.json(),version:res.headers.get('etag'),
+    scanProgress:res.headers.get('X-PDF-progress') || '',
     ocrPages:res.headers.get('X-PDF-ocr') || '',
     incompletePages:res.headers.get('X-PDF-incomplete') || ''} : null
 }
 export async function upload(file: File) {
   const body = new FormData()
   body.append('file',file)
-  await request('upload',{method:'POST',body})
+  await request('upload',{method:'POST',body,headers:{'X-Background-OCR':'1'}})
 }
 export const remove = () => request('current',{method:'DELETE'})
 
@@ -59,7 +61,7 @@ export async function search(doc:DocumentInfo,query:string,mode:Mode,rerank:bool
 }
 
 export type Citation={id:string;page:number;snippet:string}
-export type Answer={generation:number;answer:string;citations:Citation[]}
+export type Answer={generation:number;answer:string;citations:Citation[];related?:Citation[]}
 type Evidence={generation:number;page:number;width:number;height:number;rotation:number;
   words:{x0:number;y0:number;x1:number;y1:number}[]}
 

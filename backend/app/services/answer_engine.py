@@ -18,7 +18,19 @@ source_ids. Do not use outside knowledge. Use short, self-contained sentences.
 State the subject in each sentence. Use the original units, exact figures and
 qualifiers. State exceptions separately. Do not combine unrelated numbers,
 infer a missing value from a similar field or use headings as evidence.
-If a requested part lacks support, answer only the supported parts."""
+For comparisons and two-part questions, give a separate sentence for each supported
+part in question order. Name each subject and cite all supporting source IDs.
+Keep dates, conditions and values with the correct subject. Do not infer a
+difference from missing information.
+If a requested part lacks support, answer only the supported parts.
+For how-to questions, prefer general instructions over isolated examples.
+Keep exceptions with the action they qualify. If only a specific example is
+available, identify its circumstances and do not present it as a general rule.
+For advice, report what the author suggests and preserve the conditions.
+If a paraphrase is uncertain, use a complete relevant sentence verbatim.
+For a list, use distinct items from the passage that names them together.
+For the author's opinion, quote the relevant sentence exactly, including any criticism.
+Do not invent a personal recommendation or generalize a single example."""
 
 
 class Draft(BaseModel):

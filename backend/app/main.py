@@ -34,6 +34,10 @@ async def lifespan(app):
             task.cancel()
             with suppress(asyncio.CancelledError):
                 await task
+            scans = [s.scan for s in manager.sessions.values() if s.scan]
+            for scan in scans:
+                scan.cancel()
+            await asyncio.gather(*scans, return_exceptions=True)
             manager.sessions.clear()
 
 

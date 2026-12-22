@@ -1,3 +1,4 @@
+from asyncio import Task
 from dataclasses import dataclass, field
 from secrets import token_urlsafe
 from time import monotonic
@@ -12,6 +13,15 @@ class Session:
     generation: int = 0
     pages: tuple[Page, ...] = ()
     pending: int = 0
+    scan: Task | None = None
+    scan_progress: str = ""
+
+    def cancel_scan(self):
+        if self.scan:
+            self.scan.cancel()
+            self.scan = None
+        self.scan_progress = ""
+
     pdf: bytes = b""
     version: str = ""
     filename: str = ""
@@ -28,6 +38,7 @@ def expire():
     now = monotonic()
     for key, session in list(sessions.items()):
         if session.expires <= now:
+            session.cancel_scan()
             del sessions[key]
 
 

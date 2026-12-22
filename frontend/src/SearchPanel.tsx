@@ -62,8 +62,8 @@ export default function SearchPanel({doc,onPage}:{doc:DocumentInfo;onPage:(hit?:
      {loading&&<Scanner/>}
      {loading&&data?'Loading more passages...':loading?(mode==='exact'?'Searching…':'Ranking the full document… The first search may take a moment.'):
       data?(!data.results.length?'No matches found.':data.total_matches!==undefined?
-      data.total_matches+(data.total_matches===1?' match':' matches')+' across '+doc.page_count+' pages':
-      data.results.length+' of '+total+' passages · '+data.indexed_pages+' pages with text'):
+      data.total_matches+(data.total_matches===1?' match':' matches')+' across '+doc.page_count+(doc.page_count===1?' page':' pages'):
+      data.results.length+' of '+total+(total===1?' passage':' passages')+' · '+data.indexed_pages+(data.indexed_pages===1?' page':' pages')+' with text'):
       !error&&({exact:'Find whole words or phrases, ignoring case.',semantic:'Find passages with similar meaning.',hybrid:'Combine keyword and semantic search.'})[mode]}
    </div>
    {mode==="exact"&&total>size&&
