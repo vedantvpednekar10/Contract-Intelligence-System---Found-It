@@ -26,7 +26,7 @@ Select a source to read its excerpt and see the corresponding words in the viewe
 
 Use **Exact** when you know the wording, **Semantic** when you know the idea, and **Hybrid** when both matter. For a closer comparison of the best hybrid matches, turn on **Rerank results**.
 
-The screenshots below use a four-page example service agreement. Early termination requires **60 days** of written notice. Declining renewal requires **45 days**. Searching for “notice” alone can bring up both clauses.
+The semantic search and AI chat examples use a sample service agreement. Both hybrid searches use the same four-page chess guide so you can compare the rankings.
 
 ### Semantic search
 
@@ -38,27 +38,30 @@ The agreement says “end the agreement” on page 2. Semantic search uses the B
 
 ### Hybrid search
 
-**Query** — `written notice for termination`
+**Query** — `How do I get out of check?`
 
-Choose **Hybrid** and clear **Rerank results**. BM25 finds passages containing the search terms. Semantic search finds related passages. Reciprocal rank fusion combines the two lists using each passage’s position in each list. Here, the termination clause appears first and the renewal clause appears second.
+Choose **Hybrid** and leave **Rerank results** unchecked. BM25 ranks passages by keyword matches and semantic search ranks them by meaning. Reciprocal rank fusion combines the two rankings.
 
-<details>
-<summary>View hybrid results before reranking</summary>
+In the sample chess guide, **Escaping check** (page 2) comes first, followed by **Giving check** (page 4) and **Castling restrictions** (page 3).
 
-![Hybrid search with reranking disabled shows termination and renewal clauses side by side with the PDF](docs/screenshots/hybrid.png)
-
-</details>
+![Hybrid search highlights Escaping check on page 2 and ranks page 4 above page 3](docs/screenshots/chess-hybrid.png)
 
 ### Hybrid search with reranking
 
-Keep the same query, check **Rerank results** and search again. A MiniLM cross-encoder reads the query together with each of the top 30 hybrid passages and reorders them by relevance. Remaining results keep their hybrid order.
+Check **Rerank results** and repeat the same question. A MiniLM cross-encoder reads the question alongside each of the top 30 hybrid passages and reorders them by relevance. Remaining results keep their hybrid order.
 
-This example has four passages, so all four were rescored. Page 2 remained first. The **Top 4 reranked** label confirms that the extra step ran even though the order stayed the same.
+**Escaping check** stays first. **Castling restrictions** moves from third to second, ahead of **Giving check**. That passage explains why you cannot castle to escape check.
+
+![Hybrid search with reranking keeps page 2 first and moves page 3 above page 4](docs/screenshots/chess-reranked.png)
 
 <details>
-<summary>View the same search with reranking enabled</summary>
+<summary>Compare both modes on a service agreement</summary>
 
-![Hybrid search with Rerank results checked and all four passages rescored](docs/screenshots/reranked.png)
+For `written notice for termination`, both modes rank the 60-day termination clause above the 45-day renewal clause. The **Top 4 reranked** label confirms that the model rescored all four passages even though the order stayed the same.
+
+![Hybrid search ranks termination above renewal](docs/screenshots/hybrid.png)
+
+![Hybrid search with reranking keeps the same order](docs/screenshots/reranked.png)
 
 </details>
 
