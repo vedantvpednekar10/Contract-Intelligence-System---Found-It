@@ -3,6 +3,8 @@ import {createRoot} from 'react-dom/client'
 import './style.css'
 import * as api from './api'
 
+import {lazy,Suspense} from 'react'
+const Viewer=lazy(()=>import('./Viewer'))
 function App(){
  const [doc,setDoc]=useState<api.DocumentInfo|null>(null)
  const [busy,setBusy]=useState('')
@@ -96,6 +98,7 @@ function App(){
        {!doc.word_count&&<p>No text detected. Scanned pages need OCR.</p>}
        <button className="small" onClick={()=>change('remove')}>Remove</button></div>:
        <button className="drop" onClick={pick}><span>⇧</span><p>Drop a document here</p><small>or use Choose PDF to browse</small></button>}
+      {doc&&!busy&&<Suspense fallback={<p>Opening viewer…</p>}><Viewer key={doc.version} version={doc.version}/></Suspense>}
      </div>
      <div className="panel question-panel">
       <div className="panel-title"><h3>Session notes</h3></div>
@@ -111,3 +114,4 @@ function App(){
 }
 createRoot(document.getElementById('root')!).render(<App/>)
 import './newsprint.css'
+

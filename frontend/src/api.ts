@@ -1,4 +1,5 @@
 export type DocumentInfo = {
+  version: string
   filename: string
   generation: number
   page_count: number
@@ -17,7 +18,7 @@ async function request(path: string, options?: RequestInit) {
 }
 export async function current(): Promise<DocumentInfo | null> {
   const res = await request('current')
-  return res ? res.json() : null
+  return res ? {...await res.json(),version:res.headers.get('etag')} : null
 }
 export async function upload(file: File) {
   const body = new FormData()
@@ -25,3 +26,4 @@ export async function upload(file: File) {
   await request('upload',{method:'POST',body})
 }
 export const remove = () => request('current',{method:'DELETE'})
+

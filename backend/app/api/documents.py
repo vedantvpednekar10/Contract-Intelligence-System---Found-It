@@ -1,3 +1,4 @@
+from secrets import token_urlsafe
 import asyncio
 from pathlib import PureWindowsPath
 from pydantic import BaseModel
@@ -69,6 +70,7 @@ async def current_document(request: Request, response: Response) -> CurrentDocum
     if not session or not session.pages:
         raise HTTPException(404, "No active document", headers={"Cache-Control": "no-store"})
     response.headers["Cache-Control"] = "no-store"
+    response.headers["ETag"] = session.version
     return CurrentDocument(filename=session.filename, **metadata(session))
 
 
@@ -91,6 +93,8 @@ async def upload(request: Request, response: Response) -> Counts:
             raise HTTPException(409, "Upload superseded or expired")
         session.citations.clear()
         session.index = None
+        session.pdf = data
+        session.version = f'"{token_urlsafe(16)}"'
         session.pages = pages
         session.filename = filename
         session.generation += 1
@@ -115,9 +119,25 @@ async def delete_current_document(request: Request) -> Response:
         if session:
             session.citations.clear()
             session.index = None
+            session.pdf = b""
             session.pages = ()
             session.filename = ""
     response = Response(status_code=204, headers={"Cache-Control": "no-store"})
     response.delete_cookie("doc_session", httponly=True, samesite="strict",
                            secure=request.url.scheme == "https")
     return response
+
+@router.get("/api/documents/current/pdf", response_class=Response)
+async def current_pdf(request: Request):
+    """Return the current session PDF for local display."""
+    manager.expire()
+    session = manager.sessions.get(request.cookies.get("doc_session"))
+    if not session or not session.pdf:
+        raise HTTPException(404, "No active document")
+    if request.headers.get("if-match", session.version) != session.version:
+        raise HTTPException(412, "Document changed")
+    return Response(session.pdf, media_type="application/pdf", headers={
+        "Cache-Control": "private, no-store", "ETag": session.version,
+        "Content-Disposition": "attachment; filename=document.pdf",
+        "X-Content-Type-Options": "nosniff",
+    })

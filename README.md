@@ -18,7 +18,7 @@ to see generation increase. Let the first upload establish the session cookie
 before sending concurrent requests. A private window starts a separate session.
 
 One process only. Restarting clears all sessions. Each successful upload
-resets the 30-minute timeout. Only extracted pages and words are retained.
+resets the 30-minute timeout. The original PDF and extracted pages stay in session memory for the viewer.
 Word coordinates use PDF page points in PyMuPDF's unrotated page space.
 Scans may return zero words until OCR is added. Limits are 25 MiB per PDF,
 64 KiB multipart overhead, 500 pages and 200,000 words. Use trusted local

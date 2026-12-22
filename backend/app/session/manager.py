@@ -12,6 +12,8 @@ class Session:
     generation: int = 0
     pages: tuple[Page, ...] = ()
     pending: int = 0
+    pdf: bytes = b""
+    version: str = ""
     filename: str = ""
     index: tuple | None = None
     citations: dict[str, tuple[int, int, int]] = field(default_factory=dict)

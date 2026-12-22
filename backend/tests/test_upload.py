@@ -122,3 +122,16 @@ class Upload(unittest.IsolatedAsyncioTestCase):
         self.assertEqual((await old).status_code, 409)
         self.assertFalse(manager.sessions)
         self.assertEqual((await self.client.get(url)).status_code, 404)
+
+    async def test_viewer(self):
+        path = "/api/documents/current/pdf"
+        version = (await self.client.get("/api/documents/current")).headers["etag"]
+        result = await self.client.get(path, headers={"If-Match": version})
+        self.assertEqual(result.content, self.a)
+        self.assertIn("no-store", result.headers["cache-control"])
+        self.assertEqual((await self.other.get(path)).status_code, 404)
+        await send(self.client, self.b)
+        self.assertEqual((await self.client.get(path, headers={"If-Match": version})).status_code, 412)
+        self.assertEqual((await self.client.get(path)).content, self.b)
+        await self.client.delete("/api/documents/current")
+        self.assertEqual((await self.client.get(path)).status_code, 404)
