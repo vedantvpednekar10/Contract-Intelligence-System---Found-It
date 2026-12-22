@@ -15,6 +15,7 @@ class SearchQuery(BaseModel):
     mode: Literal["exact", "semantic", "hybrid"] = "exact"
     rerank: bool = False
     query: str = Field(min_length=1, max_length=256, examples=["chess"])
+    offset: int = Field(default=0, ge=0, description="Results to skip")
     limit: int = Field(default=10, ge=1, le=100)
 
 
@@ -39,7 +40,10 @@ class Passage(BaseModel):
 
 
 class RankedResults(BaseModel):
+    total_passages: int
+    indexed_pages: int
     reranked: bool = False
+    reranked_count: int = 0
     mode: Literal["semantic", "hybrid"] = "semantic"
     filename: str
     generation: int
@@ -55,10 +59,14 @@ async def search(body: SearchQuery, request: Request, response: Response) -> Sea
 
     Set mode to semantic for passages ranked by cosine similarity (no cutoff).
     Hybrid combines BM25 and semantic ranks. Its score is a reciprocal rank sum.
-    Set rerank=true with hybrid for cross-encoder scores (higher is better).
+    Set rerank=true with hybrid to rescore the first 30. Later scores use hybrid fusion.
     Exact search returns non-overlapping matches in PDF order with one-based page numbers.
     The limit applies to returned snippets only. Phrases cannot span pages.
     """
+    return await retrieve(body, request, response)
+
+
+async def retrieve(body: SearchQuery, request: Request, response: Response, *, chat=False):
     if body.rerank and body.mode != "hybrid":
         raise HTTPException(422, "Reranking requires hybrid mode")
     manager.expire()
@@ -81,15 +89,28 @@ async def search(body: SearchQuery, request: Request, response: Response) -> Sea
         ranker = request.app.state.reranker
         if body.rerank and ranker is None:
             raise HTTPException(503, "Install the reranker and restart the backend")
-        candidates = max(30, body.limit) if body.rerank else body.limit
-        results = await encoder.search(session, body.query, candidates, check,
-                                       hybrid=body.mode == "hybrid")
-        if body.rerank:
-            results = await ranker.rank(body.query, results, body.limit, check)
+        cache = session.last_ranking
+        key_fields = (body.mode, body.query, body.rerank)
+        if not chat and cache and cache[0] == key_fields:
+            results = cache[1]
+        else:
+            # Keep the hybrid tail available for browsing without rescoring it.
+            results = await encoder.search(session, body.query, 30 if chat else None,
+                                           check, hybrid=body.mode == "hybrid")
+            if body.rerank:
+                head = await ranker.rank(body.query, results[:30], 30, check)
+                results = head + results[30:]
+            check()
+            if not chat:
+                session.last_ranking = (key_fields, results)
         return RankedResults(mode=body.mode, reranked=body.rerank,
-                             filename=session.filename, generation=generation, results=results)
+                             reranked_count=min(30, len(results)) if body.rerank else 0,
+                             total_passages=len(results),
+                             indexed_pages=len({hit["page"] for hit in results}),
+                             filename=session.filename, generation=generation,
+                             results=results[body.offset:body.offset + body.limit])
 
-    total, hits = await to_thread(find_exact, session.pages, body.query, body.limit)
+    total, hits = await to_thread(find_exact, session.pages, body.query, body.limit, body.offset)
     check()
     return SearchResults(filename=session.filename, generation=generation,
                          total_matches=total, results=hits)

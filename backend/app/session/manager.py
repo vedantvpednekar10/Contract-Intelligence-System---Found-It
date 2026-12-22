@@ -15,6 +15,7 @@ class Session:
     pdf: bytes = b""
     version: str = ""
     filename: str = ""
+    last_ranking: tuple | None = None
     index: tuple | None = None
     citations: dict[str, tuple[int, int, int]] = field(default_factory=dict)
 

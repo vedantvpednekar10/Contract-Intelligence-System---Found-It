@@ -40,6 +40,6 @@ class BM25:
 def fuse(semantic, lexical, limit):
     scores = defaultdict(float)
     for ranking in (semantic, lexical):
-        for rank, index in enumerate(ranking[:100], 1):
+        for rank, index in enumerate(ranking, 1):
             scores[index] += 1 / (60 + rank)
     return sorted(scores.items(), key=lambda pair: -pair[1])[:limit]

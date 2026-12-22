@@ -58,7 +58,7 @@ can return passages. Omit mode to use exact search.
 
 POST /api/search with `{"mode":"hybrid","query":"how can the king be safe","limit":5}`.
 Requires the same model as semantic search. BM25 ranks words in the same passages,
-ignoring common English question words. Each of the top 100 results per ranking
+ignoring common English question words. Each result in each ranking
 contributes 1/(60 + rank). Higher sums rank first. Scores are neither probabilities
 nor directly comparable to cosine scores. With no keyword hits, semantic order wins.
 Both indexes are in memory and cleared together on replacement, deletion or expiry.
@@ -69,9 +69,9 @@ Keyword ranking favors more distinct query terms before using BM25 to break ties
 With BGE installed, run `.\.venv\Scripts\python.exe download_reranker.py` from
 backend and restart the server. For POST /api/search try
 `{"mode":"hybrid","rerank":true,"query":"When is rent due?","limit":5}`.
-This scores the top 30 hybrid candidates (or the requested limit if higher)
+Interactive search rescores the first 30 hybrid candidates before pagination
 using MS MARCO MiniLM L6 v2 on CPU. The response includes reranked=true.
-Scores are raw model logits. Higher ranks first, negative scores are valid,
+Scores up to reranked_count are raw model logits. Later results keep their original hybrid order and fusion scores. Higher ranks first, negative scores are valid,
 and scores cannot be compared to hybrid or semantic scores. Omit rerank or
 use false for the original order. Exact and semantic modes reject rerank=true.
 

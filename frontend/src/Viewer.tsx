@@ -36,7 +36,7 @@ function Sheet({pdf,number,scale}:{pdf:PDFDocumentProxy;number:number;scale:numb
  return <><div className="bitmap" ref={host}/>{failed&&<p role="alert">Unable to draw page {number}.</p>}</>
 }
 
-export default function Viewer({version}:{version:string}){
+export default function Viewer({version,target}:{version:string;target?:{page:number}}){
  const [pdf,setPdf]=useState<PDFDocumentProxy>()
  const [page,setPage]=useState(1)
  const [zoom,setZoom]=useState<number|null>(null)
@@ -92,6 +92,11 @@ export default function Viewer({version}:{version:string}){
    frame.current!.scrollTo(0,pages[n-1].y)
    setPage(n)
  }
+ useEffect(()=>{
+   if(!target||!pdf)return
+   jump(target.page)
+   frame.current?.closest('.viewer')?.scrollIntoView({block:'nearest'})
+ },[target,pdf])
  function resize(value:number|null,event?:WheelEvent){
    const box=frame.current!
    const rect=box.getBoundingClientRect()

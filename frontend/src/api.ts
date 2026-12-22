@@ -27,3 +27,28 @@ export async function upload(file: File) {
 }
 export const remove = () => request('current',{method:'DELETE'})
 
+
+export type Mode='exact'|'semantic'|'hybrid'
+export type Results={
+  generation:number
+  total_matches?:number
+  total_passages?:number
+  indexed_pages?:number
+  reranked_count?:number
+  results:{page:number;snippet:string;match?:string}[]
+}
+
+export async function search(doc:DocumentInfo,query:string,mode:Mode,rerank:boolean,signal:AbortSignal,offset=0){
+  const response=await fetch('/api/search',{
+    method:'POST',signal,headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({query,mode,offset,rerank:mode==='hybrid'&&rerank,limit:mode==='exact'?100:10})
+  })
+  if(!response.ok){
+    const body=await response.json().catch(()=>null)
+    throw new Error(typeof body?.detail==='string'?body.detail:'Search unavailable. Please retry.')
+  }
+  const data:Results=await response.json()
+  if(data.generation!==doc.generation||(await current())?.version!==doc.version)
+    throw new Error('Document changed. Refresh and search again.')
+  return data
+}

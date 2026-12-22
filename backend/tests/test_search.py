@@ -137,7 +137,7 @@ class Search(unittest.IsolatedAsyncioTestCase):
                 dict(page=2, snippet="Rent is due on the first of every month.", score=0.1)]
         with patch.object(app.state.encoder, "search", return_value=hits) as retrieve:
             result = await self.client.post("/api/search", json=body)
-            self.assertEqual(retrieve.call_args.args[2], 30)
+            self.assertIsNone(retrieve.call_args.args[2])
             self.assertTrue(result.json()["reranked"])
             self.assertEqual([h["page"] for h in result.json()["results"]], [2])
 
@@ -164,3 +164,38 @@ class Search(unittest.IsolatedAsyncioTestCase):
             runtime.to_thread = replace
             result = await self.client.post("/api/search", json=body)
             self.assertEqual(result.status_code, 409)
+
+    async def test_all_exact_matches(self):
+        await self.upload(*(["Term"] * 306))
+        pages = []
+        for offset in (0, 100, 200, 300, 400):
+            result = await self.client.post("/api/search", json={
+                "query": "term", "limit": 100, "offset": offset})
+            self.assertEqual(result.json()["total_matches"], 306)
+            pages.extend(hit["page"] for hit in result.json()["results"])
+        self.assertEqual(pages, list(range(1, 307)))
+
+    async def test_ranked_pagination(self):
+        if not app.state.encoder or not app.state.reranker:
+            self.skipTest("Install both models")
+        await self.upload(*[f"Lease section {i}" for i in range(105)])
+        for mode, rerank in [("semantic", False), ("hybrid", False), ("hybrid", True)]:
+            hits = []
+            for offset in (0, 40, 80, 120):
+                result = await self.client.post("/api/search", json={
+                    "mode": mode, "rerank": rerank, "query": "lease",
+                    "limit": 40, "offset": offset})
+                data = result.json()
+                self.assertEqual(data["total_passages"], 105)
+                self.assertEqual(data["indexed_pages"], 105)
+                hits.extend(data["results"])
+            self.assertEqual(sorted(h["page"] for h in hits), list(range(1, 106)))
+            scores = [hit["score"] for hit in hits]
+            cut = 30 if rerank else len(scores)
+            self.assertEqual(scores[:cut], sorted(scores[:cut], reverse=True))
+            self.assertEqual(scores[cut:], sorted(scores[cut:], reverse=True))
+            if mode == "hybrid" and not rerank:
+                original = hits
+            if rerank:
+                self.assertEqual(data["reranked_count"], 30)
+                self.assertEqual(hits[30:], original[30:])

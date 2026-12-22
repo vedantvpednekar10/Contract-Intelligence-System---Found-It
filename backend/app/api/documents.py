@@ -92,7 +92,7 @@ async def upload(request: Request, response: Response) -> Counts:
         if manager.sessions.get(key) is not session or ticket != session.pending:
             raise HTTPException(409, "Upload superseded or expired")
         session.citations.clear()
-        session.index = None
+        session.index = session.last_ranking = None
         session.pdf = data
         session.version = f'"{token_urlsafe(16)}"'
         session.pages = pages
@@ -118,7 +118,7 @@ async def delete_current_document(request: Request) -> Response:
         session = manager.sessions.pop(key, None)
         if session:
             session.citations.clear()
-            session.index = None
+            session.index = session.last_ranking = None
             session.pdf = b""
             session.pages = ()
             session.filename = ""

@@ -5,7 +5,9 @@ import * as api from './api'
 
 import {lazy,Suspense} from 'react'
 const Viewer=lazy(()=>import('./Viewer'))
+import SearchPanel from './SearchPanel'
 function App(){
+ const [target,setTarget]=useState<{page:number;version:string}>()
  const [doc,setDoc]=useState<api.DocumentInfo|null>(null)
  const [busy,setBusy]=useState('')
  const [error,setError]=useState('')
@@ -98,13 +100,13 @@ function App(){
        {!doc.word_count&&<p>No text detected. Scanned pages need OCR.</p>}
        <button className="small" onClick={()=>change('remove')}>Remove</button></div>:
        <button className="drop" onClick={pick}><span>⇧</span><p>Drop a document here</p><small>or use Choose PDF to browse</small></button>}
-      {doc&&!busy&&<Suspense fallback={<p>Opening viewer…</p>}><Viewer key={doc.version} version={doc.version}/></Suspense>}
+      {doc&&!busy&&<Suspense fallback={<p>Opening viewer…</p>}><Viewer target={target?.version===doc.version?target:undefined} key={doc.version} version={doc.version}/></Suspense>}
      </div>
-     <div className="panel question-panel">
+     {doc&&!busy?<SearchPanel key={doc.version} doc={doc} onPage={page=>setTarget({page,version:doc.version})}/>:<div className="panel question-panel">
       <div className="panel-title"><h3>Session notes</h3></div>
       <p>One PDF stays active for up to 30 minutes. Replacing or removing it clears its citations. Your original file stays on your device.</p>
       <p>Uploading alone sends nothing to Gemini. Chat sends your question and up to five passages to Google.</p>
-     </div>
+     </div>}
     </div>
    </section>
    {drag&&<div className="overlay">Drop your PDF here</div>}

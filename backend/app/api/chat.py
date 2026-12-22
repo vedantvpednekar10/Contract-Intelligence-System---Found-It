@@ -3,7 +3,7 @@ from secrets import token_urlsafe
 from fastapi import APIRouter, HTTPException, Request, Response
 from pydantic import BaseModel, ConfigDict, Field
 
-from app.api.search import SearchQuery, search
+from app.api.search import SearchQuery, retrieve
 from app.services import answer_engine
 from app.session import manager
 
@@ -39,7 +39,7 @@ async def chat(body: Question, request: Request, response: Response) -> Answer:
         raise HTTPException(404, "No active document")
     key, model = answer_engine.settings()
     query = SearchQuery(query=body.question, mode="hybrid", rerank=True, limit=5)
-    ranked = await search(query, request, response)
+    ranked = await retrieve(query, request, response, chat=True)
     passages = ranked.results
     fallback = Answer(generation=ranked.generation, citations=[],
                       answer="I couldn't find enough evidence in this document.")
