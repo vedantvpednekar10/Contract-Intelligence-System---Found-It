@@ -17,5 +17,7 @@
 .chat form{padding-top:15px;border-top:1px solid var(--line)}
 .send{justify-content:space-between;margin-bottom:12px}
 .send button{padding:9px 15px;gap:10px}
+.chat .follow{display:block;margin-bottom:10px;font-size:15px;cursor:pointer}
+.chat .follow input{width:auto;accent-color:var(--accent);margin-right:6px}
 .chat textarea{line-height:1.4}
-.desk .active .scan{grid-column:1/-1;max-height:7rem;overflow:auto;line-height:1.4}.scan summary{cursor:pointer}.chat blockquote{margin:10px 0;padding:4px 12px;border-left:3px solid currentColor;font-style:italic;overflow-wrap:anywhere}
+.chat blockquote{margin:10px 0;padding:4px 12px;border-left:3px solid currentColor;font-style:italic;overflow-wrap:anywhere}

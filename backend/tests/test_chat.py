@@ -46,6 +46,21 @@ class Chat(unittest.IsolatedAsyncioTestCase):
         data = (await self.client.get("/api/citations/" + citation["id"])).json()
         self.assertEqual([w["text"] for w in data["words"]], citation["snippet"].split())
 
+    async def test_follow_up(self):
+        await self.upload()
+        ref = (await self.ask()).json()["citations"][0]["id"]
+        body = {"question": "When is it due?", "previous_citation": ref}
+        reply = await self.client.post("/api/chat", json=body)
+        self.assertNotEqual(reply.json()["citations"][0]["id"], ref)
+        payload = self.post.call_args.kwargs["json"]["contents"][0]["parts"][0]["text"]
+        self.assertEqual(json.loads(payload)["previous_source"], "Rent is due on Friday.")
+        await self.ask()
+        self.assertNotIn("previous_source", self.post.call_args.kwargs["json"]["contents"][0]["parts"][0]["text"])
+        await self.upload()
+        count = self.post.call_count
+        self.assertEqual((await self.client.post("/api/chat", json=body)).status_code, 409)
+        self.assertEqual(self.post.call_count, count)
+
     async def test_wrong_day(self):
         await self.upload("Rent is due on Monday.")
         self.assertEqual((await self.ask()).json()["citations"], [])

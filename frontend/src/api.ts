@@ -71,10 +71,10 @@ async function read<T extends {generation:number}>(doc:DocumentInfo,url:string,o
     throw new Error('The document changed. Refresh and try again.')
   return body
 }
-export function ask(doc:DocumentInfo,question:string,signal:AbortSignal){
+export function ask(doc:DocumentInfo,question:string,signal:AbortSignal,previous_citation?:string){
   return read<Answer>(doc,'/api/chat',{method:'POST',signal,
     headers:{'Content-Type':'application/json','If-Match':doc.version},
-    body:JSON.stringify({question})})
+    body:JSON.stringify({question,previous_citation})})
 }
 export async function locate(doc:DocumentInfo,id:string,signal:AbortSignal):Promise<Location>{
   const data=await read<Evidence>(doc,'/api/citations/'+encodeURIComponent(id),{signal})

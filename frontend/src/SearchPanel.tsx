@@ -1,3 +1,4 @@
+import Scanner from './Scanner'
 import {useEffect,useRef,useState} from 'react'
 import {Search,ArrowUpLeft} from 'lucide-react'
 import {search,type Mode,type Location,type Results,type DocumentInfo} from './api'
@@ -58,6 +59,7 @@ export default function SearchPanel({doc,onPage}:{doc:DocumentInfo;onPage:(hit?:
    </form>
    {error&&<p role="alert">{error}</p>}
    <div role="status" className="summary">
+     {loading&&<Scanner/>}
      {loading&&data?'Loading more passages...':loading?(mode==='exact'?'Searching…':'Ranking the full document… The first search may take a moment.'):
       data?(!data.results.length?'No matches found.':data.total_matches!==undefined?
       data.total_matches+(data.total_matches===1?' match':' matches')+' across '+doc.page_count+' pages':

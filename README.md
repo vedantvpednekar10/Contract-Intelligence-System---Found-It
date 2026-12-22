@@ -95,6 +95,15 @@ For offline functional checks run `python -m unittest discover -s tests` in the
 backend virtual environment. With both servers running and LIVE_CHAT unset,
 run `npm.cmd test -- upload.spec.js` in frontend. These checks simulate Gemini.
 
+## Follow-up questions
+
+By default, chat reuses the first citation from the last answer, or the source
+you selected on that answer. Uncheck the option for a separate question.
+The optional `previous_citation` field on POST /api/chat must belong to this
+session and PDF. Up to 320 characters of the cited text go to Gemini as context.
+Answers still require fresh retrieval and verified citations. Clear chat, reload,
+or change documents to reset the selection. No conversation transcript is sent.
+
 ## Citation coordinates
 
 After POST /api/chat, copy a citation's string `id` (not its numeric source_id).

@@ -21,10 +21,14 @@ export default function Tools({doc,onPage}:Props){
 
 function Chat({doc,onPage,visible}:Props&{visible:boolean}){
  const [turns,setTurns]=useState<Turn[]>([])
+ const [follow,setFollow]=useState(true)
+ const [active,setActive]=useState('')
+ const sources=turns[turns.length-1]?.reply.citations
+ const previous=sources?.find(c=>c.id===active) ?? sources?.[0]
  const [draft,setDraft]=useState('')
  const [pending,setPending]=useState('')
  const [error,setError]=useState('')
- const [active,setActive]=useState('')
+
  const [finding,setFinding]=useState('')
  const request=useRef<AbortController|null>(null)
  const lookup=useRef<AbortController|null>(null)
@@ -43,7 +47,7 @@ function Chat({doc,onPage,visible}:Props&{visible:boolean}){
    request.current=controller
    setPending(question);setDraft('');setError('')
    try{
-     const reply=await api.ask(doc,question,controller.signal)
+     const reply=await api.ask(doc,question,controller.signal,follow?previous?.id:undefined)
      if(!controller.signal.aborted)setTurns(old=>[...old,{question,reply}])
    }catch(e){
      if(!controller.signal.aborted){setError((e as Error).message);setDraft(question)}
@@ -65,7 +69,7 @@ function Chat({doc,onPage,visible}:Props&{visible:boolean}){
    <div className="panel-title">
      <h3>Ask your document</h3>
      {turns.length>0&&<button className="small" disabled={!!pending} onClick={()=>{
-       lookup.current?.abort();setTurns([]);setFinding('');setActive('');setError('');onPage()
+       lookup.current?.abort();setTurns([]);setFollow(true);setFinding('');setActive('');setError('');onPage()
      }}>Clear chat</button>}
    </div>
    <div className="transcript" ref={log} role="log" aria-label="Chat history">
@@ -86,6 +90,10 @@ function Chat({doc,onPage,visible}:Props&{visible:boolean}){
    </div>
    {error&&<p role="alert">{error}</p>}
    <form onSubmit={e=>{e.preventDefault();void submit()}}>
+     {previous&&<label className="follow" title={previous.snippet}>
+       <input type="checkbox" disabled={!!pending} checked={follow} onChange={e=>setFollow(e.target.checked)}/>
+       Use previous source (page {previous.page}) for follow-ups
+     </label>}
      <textarea aria-label="Question" value={draft} rows={3} maxLength={256}
        placeholder="Ask a question about this PDF…" disabled={!!pending}
        onChange={e=>setDraft(e.target.value)} onKeyDown={e=>{
@@ -94,7 +102,7 @@ function Chat({doc,onPage,visible}:Props&{visible:boolean}){
      <div className="send"><small>{draft.length} / 256</small>
        <button className="primary" disabled={!!pending||!draft.trim()}>Ask <Send size={15}/></button>
      </div>
-     <small>Each question and up to five passages go to Google Gemini. Earlier messages stay in this tab until refresh or document change.</small>
+     <small>Gemini receives your question, up to five passages and, when enabled, the previous source excerpt. Clear chat to reset context.</small>
    </form>
  </div>
 }

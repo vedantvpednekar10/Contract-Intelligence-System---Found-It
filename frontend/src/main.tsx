@@ -1,3 +1,4 @@
+import Scanner from './Scanner'
 import {useEffect,useRef,useState} from 'react'
 import {createRoot} from 'react-dom/client'
 import './style.css'
@@ -95,11 +96,23 @@ function App(){
      <div className="panel">
       <div className="panel-title"><h3>Source document</h3>
        <button className="small" disabled={!!busy} onClick={pick}>{doc?'Replace PDF':'Choose PDF'}</button></div>
-      {busy?<p role="status">{busy}</p>:doc?<div className="active"><h3>{doc.filename}</h3>
+      {busy?<div className="reading" role="status">
+       <Scanner/><div><strong>{busy}</strong>
+       {busy.startsWith('Reading')&&<small>Extracting text and checking for scanned pages</small>}</div>
+      </div>:doc?<div className="active"><h3>{doc.filename}</h3>
        <p>{doc.page_count.toLocaleString()} {doc.page_count===1?'page':'pages'} · {doc.word_count.toLocaleString()} {doc.word_count===1?'word':'words'}</p>
        {!doc.word_count&&<p>No searchable text detected.</p>}
-       {doc.ocrPages&&<details className="scan"><summary>Text recognized on {doc.ocrPages.split(',').length} scanned page(s)</summary>Check the original for errors on pages {doc.ocrPages.split(',').join(', ')}.</details>}
-       {doc.incompletePages&&<details className="scan"><summary>Some text may be missing</summary>Scan recognition was incomplete on pages {doc.incompletePages.split(',').join(', ')}. Check these pages manually.</details>}
+       {(doc.ocrPages||doc.incompletePages)&&<>
+         <button type="button" className="scan-info" popoverTarget="scan-report">
+           {doc.incompletePages?'Check '+doc.incompletePages.split(',').length+(doc.incompletePages.includes(',')?' pages':' page'):'Scan details'}
+         </button>
+         <div id="scan-report" popover="auto">
+           <button className="small" popoverTarget="scan-report" popoverTargetAction="hide">Close</button>
+           <h3>Scan details</h3>
+           {doc.incompletePages&&<p>Some text may be missing on pages {doc.incompletePages.split(',').join(', ')}.</p>}
+           {doc.ocrPages&&<p>Text recognized on pages {doc.ocrPages.split(',').join(', ')}. Check important details against the PDF.</p>}
+         </div>
+       </>}
        <button className="small" onClick={()=>change('remove')}>Remove</button></div>:
        <button className="drop" onClick={pick}><span>⇧</span><p>Drop a document here</p><small>or use Choose PDF to browse</small></button>}
       {doc&&!busy&&<Suspense fallback={<p>Opening viewer…</p>}><Viewer target={target?.version===doc.version?target:undefined} key={doc.version} version={doc.version}/></Suspense>}
