@@ -53,3 +53,13 @@ The first request embeds page-local passages of up to 100 words with 20 words
 of overlap. Vectors stay in session memory until replacement, expiry or deletion.
 Cosine scores rank passages and are not probabilities. Even unrelated questions
 can return passages. Omit mode to use exact search.
+
+## Hybrid search
+
+POST /api/search with `{"mode":"hybrid","query":"how can the king be safe","limit":5}`.
+Requires the same model as semantic search. BM25 ranks words in the same passages,
+ignoring common English question words. Each of the top 100 results per ranking
+contributes 1/(60 + rank). Higher sums rank first. Scores are neither probabilities
+nor directly comparable to cosine scores. With no keyword hits, semantic order wins.
+Both indexes are in memory and cleared together on replacement, deletion or expiry.
+Keyword ranking favors more distinct query terms before using BM25 to break ties.

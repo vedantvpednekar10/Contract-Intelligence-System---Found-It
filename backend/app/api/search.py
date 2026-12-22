@@ -12,7 +12,7 @@ router = APIRouter()
 
 class SearchQuery(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
-    mode: Literal["exact", "semantic"] = "exact"
+    mode: Literal["exact", "semantic", "hybrid"] = "exact"
     query: str = Field(min_length=1, max_length=256, examples=["chess"])
     limit: int = Field(default=10, ge=1, le=100)
 
@@ -37,7 +37,7 @@ class Passage(BaseModel):
 
 
 class RankedResults(BaseModel):
-    mode: Literal["semantic"] = "semantic"
+    mode: Literal["semantic", "hybrid"] = "semantic"
     filename: str
     generation: int
     results: list[Passage]
@@ -51,6 +51,7 @@ async def search(body: SearchQuery, request: Request, response: Response) -> Sea
     """Find whole words or literal phrases, ignoring case and whitespace differences.
 
     Set mode to semantic for passages ranked by cosine similarity (no cutoff).
+    Hybrid combines BM25 and semantic ranks. Its score is a reciprocal rank sum.
     Exact search returns non-overlapping matches in PDF order with one-based page numbers.
     The limit applies to returned snippets only. Phrases cannot span pages.
     """
@@ -67,12 +68,12 @@ async def search(body: SearchQuery, request: Request, response: Response) -> Sea
             raise HTTPException(409, "Document changed during search")
 
     response.headers["Cache-Control"] = "no-store"
-    if body.mode == "semantic":
+    if body.mode in ("semantic", "hybrid"):
         encoder = request.app.state.encoder
         if encoder is None:
             raise HTTPException(503, "Install the BGE model and restart the backend")
-        results = await encoder.search(session, body.query, body.limit, check)
-        return RankedResults(filename=session.filename, generation=generation, results=results)
+        results = await encoder.search(session, body.query, body.limit, check, hybrid=body.mode == "hybrid")
+        return RankedResults(mode=body.mode, filename=session.filename, generation=generation, results=results)
 
     total, hits = await to_thread(find_exact, session.pages, body.query, body.limit)
     check()

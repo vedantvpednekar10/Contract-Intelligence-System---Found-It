@@ -1,4 +1,6 @@
 from pathlib import Path
+from typing import NamedTuple
+from app.services.hybrid_search import BM25, fuse
 import asyncio
 
 import numpy as np
@@ -7,6 +9,12 @@ from tokenizers import Tokenizer
 
 ROOT = Path(__file__).resolve().parents[2] / "models" / "bge"
 PREFIX = "Represent this sentence for searching relevant passages: "
+
+
+class PassageIndex(NamedTuple):
+    passages: list[tuple[int, str]]
+    vectors: np.ndarray | None
+    lexical: BM25 | None = None
 
 
 class Encoder:
@@ -49,7 +57,7 @@ class Encoder:
                     break
         return passages
 
-    async def search(self, session, query, limit, check):
+    async def search(self, session, query, limit, check, hybrid=False):
         async with self.lock:
             check()
             if session.index is None:
@@ -60,12 +68,23 @@ class Encoder:
                     texts = [text for _, text in passages[start:start+12]]
                     batches.append(await asyncio.to_thread(self.encode, texts))
                 check()
-                session.index = (passages, np.vstack(batches) if batches else None)
-            passages, vectors = session.index
+                session.index = PassageIndex(passages, np.vstack(batches) if batches else None)
+            passages, vectors, lexical = session.index
             if not passages:
                 return []
             query_vector = await asyncio.to_thread(self.encode, [PREFIX + query])
             check()
             scores = vectors @ query_vector[0]
-            return [dict(page=passages[i][0], snippet=passages[i][1], score=float(scores[i]))
-                    for i in np.argsort(-scores, kind="stable")[:limit]]
+            order = np.argsort(-scores, kind="stable")
+            if hybrid:
+                if lexical is None:
+                    lexical = await asyncio.to_thread(BM25, passages)
+                    check()
+                    session.index = PassageIndex(passages, vectors, lexical)
+                keywords = await asyncio.to_thread(lexical.rank, query)
+                check()
+                ranked = fuse(order.tolist(), keywords, limit)
+            else:
+                ranked = [(i, float(scores[i])) for i in order[:limit]]
+            return [dict(page=passages[i][0], snippet=passages[i][1], score=score)
+                    for i, score in ranked]

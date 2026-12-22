@@ -94,3 +94,37 @@ class Search(unittest.IsolatedAsyncioTestCase):
             r = await self.client.post("/api/search", json=dict(mode="semantic", query="rent"))
             self.assertEqual(r.status_code, 503)
             self.assertEqual((await self.search("rent")).status_code, 200)
+
+    async def test_hybrid(self):
+        if app.state.encoder is None:
+            self.skipTest("Download BGE first")
+        from app.session import manager
+        await self.upload("Apple trees grow fruit.", "Lease termination under section ZX42.")
+        body = dict(query="ZX42", mode="hybrid", limit=1)
+        result = (await self.client.post("/api/search", json=body)).json()
+        self.assertEqual(result["mode"], "hybrid")
+        self.assertEqual(len(result["results"]), 1)
+        self.assertEqual(result["results"][0]["page"], 2)
+        session = manager.sessions[self.client.cookies["doc_session"]]
+        lexical = session.index.lexical
+        self.assertEqual((await self.other.post("/api/search", json=body)).status_code, 404)
+        await self.client.post("/api/search", json=body)
+        self.assertIs(session.index.lexical, lexical)
+        await self.upload("Another file")
+        result = (await self.client.post("/api/search", json=body)).json()
+        self.assertEqual(result["results"][0]["snippet"], "Another file")
+        self.assertEqual(session.index.lexical.rank("ZX42"), [])
+        await self.client.delete("/api/documents/current")
+        self.assertIsNone(session.index)
+        self.assertEqual((await self.client.post("/api/search", json=body)).status_code, 404)
+
+    def test_bm25_and_fusion(self):
+        from app.services.hybrid_search import BM25, fuse
+        index = BM25([(1, "rent paid"), (2, "rent rent"), (3, "other")])
+        self.assertEqual(index.rank("How is RENT paid?"), [0, 1])
+        self.assertEqual(index.rank("rent"), [1, 0])
+        self.assertEqual(index.rank("absent"), [])
+        coverage = BM25([(1, "safe " * 5), (2, "king safe " + "x " * 80), (3, "king")])
+        self.assertEqual(coverage.rank("how can the king be safe")[0], 1)
+        self.assertEqual(fuse([0, 1], [2, 1], 1), [(1, 2 / 62)])
+        self.assertEqual(fuse([1, 2], [], 1), [(1, 1 / 61)])
