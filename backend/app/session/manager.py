@@ -1,0 +1,35 @@
+from dataclasses import dataclass
+from secrets import token_urlsafe
+from time import monotonic
+from app.services.parser import Page
+
+TTL = 1800
+
+
+@dataclass
+class Session:
+    expires: float
+    generation: int = 0
+    pages: tuple[Page, ...] = ()
+    pending: int = 0
+    filename: str = ""
+
+
+# Accessed only by the single server event loop.
+sessions: dict[str, Session] = {}
+
+
+def expire():
+    now = monotonic()
+    for key, session in list(sessions.items()):
+        if session.expires <= now:
+            del sessions[key]
+
+
+def begin(cookie):
+    expire()
+    key = cookie if cookie in sessions else token_urlsafe(32)
+    session = sessions.setdefault(key, Session(monotonic() + TTL))
+    session.pending += 1
+    return key, session, session.pending
+

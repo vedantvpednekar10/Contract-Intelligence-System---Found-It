@@ -1,0 +1,26 @@
+# Document AI · Upload
+
+From this folder in PowerShell, use the existing environment.
+
+```powershell
+cd backend
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+For a fresh setup, create a Python 3.14 virtual environment in backend with
+`py -3.14 -m venv .venv` and run
+`.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt`.
+
+Open http://127.0.0.1:8000/docs and use Try it out on POST /api/documents/upload.
+Choose a PDF in the file field. Upload a second PDF in the same browser
+to see generation increase. Let the first upload establish the session cookie
+before sending concurrent requests. A private window starts a separate session.
+
+One process only. Restarting clears all sessions. Each successful upload
+resets the 30-minute timeout. Only extracted pages and words are retained.
+Word coordinates use PDF page points in PyMuPDF's unrotated page space.
+Scans may return zero words until OCR is added. Limits are 25 MiB per PDF,
+64 KiB multipart overhead, 500 pages and 200,000 words. Use trusted local
+samples during development. Parser memory and total sessions are uncapped.
+
