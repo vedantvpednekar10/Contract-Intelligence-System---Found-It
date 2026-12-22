@@ -74,3 +74,12 @@ using MS MARCO MiniLM L6 v2 on CPU. The response includes reranked=true.
 Scores are raw model logits. Higher ranks first, negative scores are valid,
 and scores cannot be compared to hybrid or semantic scores. Omit rerank or
 use false for the original order. Exact and semantic modes reject rerank=true.
+
+## Gemini answers
+
+Set GEMINI_API_KEY in backend/.env and optionally GEMINI_MODEL (default gemini-3.1-flash-lite).
+Keep .env private. Install both local models. Each POST /api/chat with
+`{"question":"When is rent due?"}` sends the question and up to five reranked
+text passages to Google Gemini. Only use documents authorized for this service.
+No chat history is retained by the app. The backend maps returned source IDs
+to PDF pages and snippets. It cannot guarantee every claim follows from the text.

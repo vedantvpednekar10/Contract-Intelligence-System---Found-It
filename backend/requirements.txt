@@ -6,3 +6,5 @@ uvicorn==0.58.0
 tokenizers==1.0.0
 onnxruntime==1.32.0
 numpy==2.5.5
+httpx==0.29.0
+python-dotenv==1.2.4
