@@ -49,7 +49,7 @@ class Upload(unittest.IsolatedAsyncioTestCase):
             self.assertEqual((await send(self.client, data)).status_code, status)
             self.assertIn("Alpha", self.session.pages[0].text)
 
-    async def test_late_upload(self):
+    async def start_delayed_upload(self):
         from app.api.documents import read_file
         started, release = asyncio.Event(), asyncio.Event()
 
@@ -62,6 +62,10 @@ class Upload(unittest.IsolatedAsyncioTestCase):
         with patch("app.api.documents.read_file", delay):
             old = asyncio.create_task(send(self.client, self.a))
             await asyncio.wait_for(started.wait(), 3)
+        return old, release
+
+    async def test_late_upload(self):
+        old, release = await self.start_delayed_upload()
         await send(self.client, self.b)
         release.set()
         self.assertEqual((await old).status_code, 409)
@@ -94,4 +98,27 @@ class Upload(unittest.IsolatedAsyncioTestCase):
         self.assertEqual((await self.client.get(url)).json(),
                          dict(filename="second.pdf", generation=2, page_count=1, word_count=2))
         self.session.expires = 0
+        self.assertEqual((await self.client.get(url)).status_code, 404)
+
+    async def test_delete(self):
+        url = "/api/documents/current"
+        await send(self.other, self.b)
+        key = self.client.cookies["doc_session"]
+        result = await self.client.delete(url)
+        self.assertEqual((result.status_code, result.content), (204, b""))
+        self.assertNotIn(key, manager.sessions)
+        self.assertNotIn("doc_session", self.client.cookies)
+        self.assertEqual((await self.client.get(url)).status_code, 404)
+        self.assertEqual((await self.client.delete(url)).status_code, 204)
+        self.assertEqual((await self.other.get(url)).status_code, 200)
+        self.assertEqual((await send(self.client, self.b)).json()["generation"], 1)
+        self.assertNotEqual(key, self.client.cookies["doc_session"])
+
+    async def test_delete_during_replacement(self):
+        url = "/api/documents/current"
+        old, release = await self.start_delayed_upload()
+        await self.client.delete(url)
+        release.set()
+        self.assertEqual((await old).status_code, 409)
+        self.assertFalse(manager.sessions)
         self.assertEqual((await self.client.get(url)).status_code, 404)

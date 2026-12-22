@@ -24,3 +24,10 @@ Scans may return zero words until OCR is added. Limits are 25 MiB per PDF,
 64 KiB multipart overhead, 500 pages and 200,000 words. Use trusted local
 samples during development. Parser memory and total sessions are uncapped.
 
+
+## Clear the active PDF
+
+In the same browser, use GET /api/documents/current to check the filename.
+DELETE /api/documents/current clears the session and returns 204 with an empty
+body, even if already cleared. GET then returns 404 until the next upload.
+The original file on your computer is unaffected.

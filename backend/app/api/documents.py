@@ -102,3 +102,18 @@ async def upload(request: Request, response: Response) -> Counts:
 
 
 
+
+@router.delete("/api/documents/current", status_code=204)
+async def delete_current_document(request: Request) -> Response:
+    """Clear this session and its PDF. Repeated deletes also return 204."""
+    key = request.cookies.get("doc_session")
+    if key:
+        # Uploads check session identity before publishing their results.
+        session = manager.sessions.pop(key, None)
+        if session:
+            session.pages = ()
+            session.filename = ""
+    response = Response(status_code=204, headers={"Cache-Control": "no-store"})
+    response.delete_cookie("doc_session", httponly=True, samesite="strict",
+                           secure=request.url.scheme == "https")
+    return response
