@@ -63,3 +63,34 @@ class Search(unittest.IsolatedAsyncioTestCase):
 
         with patch("app.api.search.to_thread", replace_before_return):
             self.assertEqual((await self.search("rent")).status_code, 409)
+
+    async def test_semantic(self):
+        if app.state.encoder is None:
+            self.skipTest("Download BGE first")
+        from app.session import manager
+        await self.upload("An orchard grows apples and pears.",
+                          "The tenant may terminate the lease with thirty days written notice.")
+        body = dict(mode="semantic", query="How can I end my rental agreement?", limit=1)
+        result = await self.client.post("/api/search", json=body)
+        self.assertEqual(result.status_code, 200)
+        hits = result.json()["results"]
+        self.assertEqual(len(hits), 1)
+        self.assertEqual(hits[0]["page"], 2)
+        session = manager.sessions[self.client.cookies["doc_session"]]
+        cache = session.index
+        self.assertEqual(cache[1].shape, (2, 384))
+        await self.client.post("/api/search", json=body)
+        self.assertIs(cache, session.index)
+        self.assertEqual((await self.other.post("/api/search", json=body)).status_code, 404)
+        await self.upload("New file")
+        self.assertIsNone(session.index)
+        response = await self.client.post("/api/search", json=body)
+        self.assertEqual(response.json()["results"][0]["snippet"], "New file")
+        await self.client.delete("/api/documents/current")
+        self.assertIsNone(session.index)
+
+    async def test_semantic_unavailable(self):
+        with patch.object(app.state, "encoder", None):
+            r = await self.client.post("/api/search", json=dict(mode="semantic", query="rent"))
+            self.assertEqual(r.status_code, 503)
+            self.assertEqual((await self.search("rent")).status_code, 200)

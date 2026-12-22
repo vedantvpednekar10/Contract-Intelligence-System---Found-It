@@ -1,4 +1,5 @@
 from asyncio import to_thread
+from typing import Literal
 
 from fastapi import APIRouter, HTTPException, Request, Response
 from pydantic import BaseModel, ConfigDict, Field
@@ -11,6 +12,7 @@ router = APIRouter()
 
 class SearchQuery(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
+    mode: Literal["exact", "semantic"] = "exact"
     query: str = Field(min_length=1, max_length=256, examples=["chess"])
     limit: int = Field(default=10, ge=1, le=100)
 
@@ -28,14 +30,28 @@ class SearchResults(BaseModel):
     results: list[Hit]
 
 
+class Passage(BaseModel):
+    page: int
+    snippet: str
+    score: float
+
+
+class RankedResults(BaseModel):
+    mode: Literal["semantic"] = "semantic"
+    filename: str
+    generation: int
+    results: list[Passage]
+
+
 @router.post("/api/search", responses={
     404: {"description": "No active document"},
     409: {"description": "Document changed during search"},
 })
-async def exact_search(body: SearchQuery, request: Request, response: Response) -> SearchResults:
+async def search(body: SearchQuery, request: Request, response: Response) -> SearchResults | RankedResults:
     """Find whole words or literal phrases, ignoring case and whitespace differences.
 
-    Returns non-overlapping matches in PDF order with one-based page numbers.
+    Set mode to semantic for passages ranked by cosine similarity (no cutoff).
+    Exact search returns non-overlapping matches in PDF order with one-based page numbers.
     The limit applies to returned snippets only. Phrases cannot span pages.
     """
     manager.expire()
@@ -44,10 +60,21 @@ async def exact_search(body: SearchQuery, request: Request, response: Response) 
     if not session or not session.pages:
         raise HTTPException(404, "No active document")
     generation = session.generation
-    total, hits = await to_thread(find_exact, session.pages, body.query, body.limit)
-    manager.expire()
-    if manager.sessions.get(key) is not session or session.generation != generation:
-        raise HTTPException(409, "Document changed during search")
+
+    def check():
+        manager.expire()
+        if manager.sessions.get(key) is not session or session.generation != generation:
+            raise HTTPException(409, "Document changed during search")
+
     response.headers["Cache-Control"] = "no-store"
+    if body.mode == "semantic":
+        encoder = request.app.state.encoder
+        if encoder is None:
+            raise HTTPException(503, "Install the BGE model and restart the backend")
+        results = await encoder.search(session, body.query, body.limit, check)
+        return RankedResults(filename=session.filename, generation=generation, results=results)
+
+    total, hits = await to_thread(find_exact, session.pages, body.query, body.limit)
+    check()
     return SearchResults(filename=session.filename, generation=generation,
                          total_matches=total, results=hits)

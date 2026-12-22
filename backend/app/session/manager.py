@@ -13,6 +13,7 @@ class Session:
     pages: tuple[Page, ...] = ()
     pending: int = 0
     filename: str = ""
+    index: tuple | None = None
 
 
 # Accessed only by the single server event loop.

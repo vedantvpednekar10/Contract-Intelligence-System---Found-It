@@ -40,3 +40,16 @@ matches and returns up to 5 snippets in PDF order, numbered from page 1.
 The default limit is 10 and the maximum is 100. Search ignores case and
 collapses whitespace. Punctuation is literal. A phrase cannot cross pages.
 Image-only pages need OCR, which is not enabled yet.
+
+## Semantic search
+
+From backend run `.\.venv\Scripts\python.exe download_model.py` before starting
+the server. This installs the Xenova quantized ONNX export of BAAI/bge-small-en-v1.5.
+The model is loaded once at startup. Inference runs locally on CPU.
+
+Upload a PDF and POST /api/search with
+`{"mode":"semantic","query":"How can I end my rental agreement?","limit":3}`.
+The first request embeds page-local passages of up to 100 words with 20 words
+of overlap. Vectors stay in session memory until replacement, expiry or deletion.
+Cosine scores rank passages and are not probabilities. Even unrelated questions
+can return passages. Omit mode to use exact search.
