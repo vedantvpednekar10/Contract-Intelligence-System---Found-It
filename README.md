@@ -2,7 +2,7 @@
 
 **Search a PDF, ask a question and jump to the words behind the answer.** Found It keeps the document and its sources side by side. Click a search result or a citation to open the matching page and highlight the passage.
 
-[Run locally](#run-locally) · [Try the sample](#try-the-sample) · [How it works](#how-it-works) · [API](#api) · [Testing](#testing)
+[Run locally](#run-locally) · [Try the sample](#try-the-sample) · [Search modes](#choose-a-search-mode) · [AI chat](#ai-chat-and-citations) · [How it works](#how-it-works) · [API](#api) · [Testing](#testing)
 
 ![Found It in Newsprint mode with options to upload a document or try the sample](docs/screenshots/home.png)
 
@@ -21,6 +21,66 @@ After [starting both servers](#run-locally), open [Found It](http://127.0.0.1:51
 Select a source to read its excerpt and see the corresponding words in the viewer. For a follow-up, the app uses the selected citation from the last answer, or its first citation by default. Uncheck **Use previous source** to change topics. **Clear chat** resets the conversation.
 
 ![Local topic lookup for reserve a desk, showing the selected source and matching PDF highlight](docs/screenshots/chat.png)
+
+## Choose a search mode
+
+Use **Exact** when you know the wording, **Semantic** when you know the idea, and **Hybrid** when both matter. For a closer comparison of the best hybrid matches, turn on **Rerank results**.
+
+The screenshots below use a four-page example service agreement. Early termination requires **60 days** of written notice. Declining renewal requires **45 days**. Searching for “notice” alone can bring up both clauses.
+
+### Semantic search
+
+**Query** — `How do I exit the deal?`
+
+The agreement says “end the agreement” on page 2. Semantic search uses the BGE embedding model to compare the meaning of the question with each passage, so the wording can differ. Select a result to jump to the matching page.
+
+![Semantic search finds the early termination clause on page 2 for the query How do I exit the deal](docs/screenshots/semantic.png)
+
+### Hybrid search
+
+**Query** — `written notice for termination`
+
+Choose **Hybrid** and clear **Rerank results**. BM25 finds passages containing the search terms. Semantic search finds related passages. Reciprocal rank fusion combines the two lists using each passage’s position in each list. Here, the termination clause appears first and the renewal clause appears second.
+
+<details>
+<summary>View hybrid results before reranking</summary>
+
+![Hybrid search with reranking disabled shows termination and renewal clauses side by side with the PDF](docs/screenshots/hybrid.png)
+
+</details>
+
+### Hybrid search with reranking
+
+Keep the same query, check **Rerank results** and search again. A MiniLM cross-encoder reads the query together with each of the top 30 hybrid passages and reorders them by relevance. Remaining results keep their hybrid order.
+
+This example has four passages, so all four were rescored. Page 2 remained first. The **Top 4 reranked** label confirms that the extra step ran even though the order stayed the same.
+
+<details>
+<summary>View the same search with reranking enabled</summary>
+
+![Hybrid search with Rerank results checked and all four passages rescored](docs/screenshots/reranked.png)
+
+</details>
+
+## AI chat and citations
+
+**Question** — When are invoices payable?
+
+**Answer** — Invoices are payable within 30 days of receipt.
+
+The next sentence gives a **10-day** deadline for disputing an invoice. Clicking **Page 1** highlights the payment rule so you can check which deadline applies.
+
+![AI chat answers the invoice question with a clickable page 1 source and highlights the payment deadline](docs/screenshots/ai-chat.png)
+
+*This screenshot uses local Qwen3 1.7B in a test session. The regular app uses Gemini for generated answers. The reading-room example above shows a local phrase lookup.*
+
+| Feature | How to use it |
+| --- | --- |
+| Multi-page answers | Ask two related questions together, such as `When are invoices due and how much notice is required for early termination?` The app searches each part separately and combines up to five passages. |
+| Follow-up questions | Select a citation and leave **Use previous source** checked. Ask `How long do I have to dispute it?` to reuse the selected excerpt as context. |
+| Evidence checks | The app checks generated claims against the retrieved text, including numbers, units and conflicting statements. It can also quote a source directly. |
+| Missing evidence | If the app cannot verify an answer, it can show related excerpts separately or decline to answer. Verify important details in the highlighted PDF. |
+
 
 ## Run locally
 
