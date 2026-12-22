@@ -128,3 +128,39 @@ class Search(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(coverage.rank("how can the king be safe")[0], 1)
         self.assertEqual(fuse([0, 1], [2, 1], 1), [(1, 2 / 62)])
         self.assertEqual(fuse([1, 2], [], 1), [(1, 1 / 61)])
+
+    async def test_cross_encoder(self):
+        if not app.state.encoder or not app.state.reranker:
+            self.skipTest("Install both models")
+        body = dict(query="When is rent due?", mode="hybrid", rerank=True, limit=1)
+        hits = [dict(page=1, snippet="Apples grow on trees.", score=1.0),
+                dict(page=2, snippet="Rent is due on the first of every month.", score=0.1)]
+        with patch.object(app.state.encoder, "search", return_value=hits) as retrieve:
+            result = await self.client.post("/api/search", json=body)
+            self.assertEqual(retrieve.call_args.args[2], 30)
+            self.assertTrue(result.json()["reranked"])
+            self.assertEqual([h["page"] for h in result.json()["results"]], [2])
+
+    async def test_rerank_options(self):
+        body = dict(query="rent", rerank=True)
+        self.assertEqual((await self.client.post("/api/search", json=body)).status_code, 422)
+        with patch.object(app.state, "reranker", None):
+            body["mode"] = "hybrid"
+            self.assertEqual((await self.client.post("/api/search", json=body)).status_code, 503)
+            if app.state.encoder:
+                body["rerank"] = False
+                self.assertFalse((await self.client.post("/api/search", json=body)).json()["reranked"])
+
+    async def test_replace_during_rerank(self):
+        if not app.state.encoder or not app.state.reranker:
+            self.skipTest("Install both models")
+
+        async def replace(func, query, hits):
+            await self.upload("Replacement document")
+            return [1.0] * len(hits)
+
+        body = dict(query="rent", mode="hybrid", rerank=True)
+        with patch("app.services.reranker.asyncio", wraps=asyncio) as runtime:
+            runtime.to_thread = replace
+            result = await self.client.post("/api/search", json=body)
+            self.assertEqual(result.status_code, 409)

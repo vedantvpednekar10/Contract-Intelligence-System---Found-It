@@ -13,6 +13,7 @@ router = APIRouter()
 class SearchQuery(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
     mode: Literal["exact", "semantic", "hybrid"] = "exact"
+    rerank: bool = False
     query: str = Field(min_length=1, max_length=256, examples=["chess"])
     limit: int = Field(default=10, ge=1, le=100)
 
@@ -37,6 +38,7 @@ class Passage(BaseModel):
 
 
 class RankedResults(BaseModel):
+    reranked: bool = False
     mode: Literal["semantic", "hybrid"] = "semantic"
     filename: str
     generation: int
@@ -52,9 +54,12 @@ async def search(body: SearchQuery, request: Request, response: Response) -> Sea
 
     Set mode to semantic for passages ranked by cosine similarity (no cutoff).
     Hybrid combines BM25 and semantic ranks. Its score is a reciprocal rank sum.
+    Set rerank=true with hybrid for cross-encoder scores (higher is better).
     Exact search returns non-overlapping matches in PDF order with one-based page numbers.
     The limit applies to returned snippets only. Phrases cannot span pages.
     """
+    if body.rerank and body.mode != "hybrid":
+        raise HTTPException(422, "Reranking requires hybrid mode")
     manager.expire()
     key = request.cookies.get("doc_session")
     session = manager.sessions.get(key)
@@ -72,8 +77,16 @@ async def search(body: SearchQuery, request: Request, response: Response) -> Sea
         encoder = request.app.state.encoder
         if encoder is None:
             raise HTTPException(503, "Install the BGE model and restart the backend")
-        results = await encoder.search(session, body.query, body.limit, check, hybrid=body.mode == "hybrid")
-        return RankedResults(mode=body.mode, filename=session.filename, generation=generation, results=results)
+        ranker = request.app.state.reranker
+        if body.rerank and ranker is None:
+            raise HTTPException(503, "Install the reranker and restart the backend")
+        candidates = max(30, body.limit) if body.rerank else body.limit
+        results = await encoder.search(session, body.query, candidates, check,
+                                       hybrid=body.mode == "hybrid")
+        if body.rerank:
+            results = await ranker.rank(body.query, results, body.limit, check)
+        return RankedResults(mode=body.mode, reranked=body.rerank,
+                             filename=session.filename, generation=generation, results=results)
 
     total, hits = await to_thread(find_exact, session.pages, body.query, body.limit)
     check()

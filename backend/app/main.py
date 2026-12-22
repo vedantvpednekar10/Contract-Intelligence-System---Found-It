@@ -6,6 +6,7 @@ from fastapi import FastAPI
 from app.api.documents import router
 from app.api.search import router as search_router
 from app.session import manager
+from app.services.reranker import Reranker, ROOT as RANK_ROOT
 from app.services.semantic import Encoder, ROOT
 
 
@@ -18,6 +19,9 @@ async def cleanup():
 @asynccontextmanager
 async def lifespan(app):
     app.state.encoder = Encoder() if (ROOT / 'model_quantized.onnx').is_file() and (ROOT / 'tokenizer.json').is_file() else None
+    app.state.reranker = None
+    if all((RANK_ROOT / f).is_file() for f in ("model.onnx", "tokenizer.json")):
+        app.state.reranker = Reranker()
     # Serialize PyMuPDF calls while keeping the HTTP loop available.
     with ThreadPoolExecutor(max_workers=1) as worker:
         app.state.worker = worker

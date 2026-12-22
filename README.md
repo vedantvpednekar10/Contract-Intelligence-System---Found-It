@@ -63,3 +63,14 @@ contributes 1/(60 + rank). Higher sums rank first. Scores are neither probabilit
 nor directly comparable to cosine scores. With no keyword hits, semantic order wins.
 Both indexes are in memory and cleared together on replacement, deletion or expiry.
 Keyword ranking favors more distinct query terms before using BM25 to break ties.
+
+## Optional cross-encoder
+
+With BGE installed, run `.\.venv\Scripts\python.exe download_reranker.py` from
+backend and restart the server. For POST /api/search try
+`{"mode":"hybrid","rerank":true,"query":"When is rent due?","limit":5}`.
+This scores the top 30 hybrid candidates (or the requested limit if higher)
+using MS MARCO MiniLM L6 v2 on CPU. The response includes reranked=true.
+Scores are raw model logits. Higher ranks first, negative scores are valid,
+and scores cannot be compared to hybrid or semantic scores. Omit rerank or
+use false for the original order. Exact and semantic modes reject rerank=true.
