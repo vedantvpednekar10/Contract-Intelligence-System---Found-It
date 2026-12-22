@@ -31,3 +31,12 @@ In the same browser, use GET /api/documents/current to check the filename.
 DELETE /api/documents/current clears the session and returns 204 with an empty
 body, even if already cleared. GET then returns 404 until the next upload.
 The original file on your computer is unaffected.
+
+## Exact search
+
+Upload a text PDF first. In the same Swagger session, execute POST /api/search
+with `{"query":"payment terms","limit":5}`. The response counts all non-overlapping
+matches and returns up to 5 snippets in PDF order, numbered from page 1.
+The default limit is 10 and the maximum is 100. Search ignores case and
+collapses whitespace. Punctuation is literal. A phrase cannot cross pages.
+Image-only pages need OCR, which is not enabled yet.
