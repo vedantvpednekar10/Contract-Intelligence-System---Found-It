@@ -93,3 +93,12 @@ left, with x increasing right and y increasing down. Apply page rotation and
 viewer scale when drawing. Page numbers start at 1. These rectangles cover the
 retrieved passage, not a selected sentence. After replacement, deletion or
 expiry, the link returns 404. Previous answers keep their IDs until then.
+
+## React upload screen
+
+With FastAPI running on 127.0.0.1:8000, open a separate terminal in frontend.
+Run `npm ci` then `npm run dev` and open http://127.0.0.1:5173.
+Vite forwards /api requests to the local backend. Swagger and the frontend
+share a session when opened on 127.0.0.1 in the same browser profile.
+Run `npm run build` to type-check and bundle. On Windows with Chrome installed,
+run `npm test` with both servers running to test uploads in an isolated session.

@@ -1,0 +1,27 @@
+@import '@fontsource/unifrakturmaguntia/latin-400.css';
+
+html[data-theme=press] {
+  --body: "Times New Roman", Times, serif;
+  --display: "Old English Text MT", "UnifrakturMaguntia", serif;
+}
+[data-theme=press] :is(.brand,h1,h1 em,h2,.panel-title h3,.mini-title) {
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: 1.07;
+  font-synthesis: none;
+}
+[data-theme=press] h1 {font-size:clamp(46px,5.75vw,84px)}
+[data-theme=press] .mini-title {font-size:30px}
+[data-theme=press] .panel-title h3 {font-size:24px}
+[data-theme=press] .active h3 {font: bold 19px var(--body)}
+[data-theme=press] .intro {font-size:19px;line-height:1.5}
+[data-theme=press] .modes button, [data-theme=press] .small {font-size:15px}
+[data-theme=press] :is(.workspace-link,.primary,.subtle) {font-size:16px}
+[data-theme=press] .formats {font-size:14px}
+@media(max-width:760px){
+  [data-theme=press] h1 {font-size:min(12vw,74px)}
+  [data-theme=press] .mini-title {font-size:25px}
+  [data-theme=press] .actions {gap:4px}
+  [data-theme=press] :is(.primary,.subtle) {font-size:15px}
+}
